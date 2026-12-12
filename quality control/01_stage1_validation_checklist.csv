@@ -1,0 +1,10 @@
+check_code,benchmark_ref,validation_item,passed,evidence,status
+C01,D01,16S rRNA V4 amplicon assay confirmed,True,All 70 manifest rows specify 16S V4 (515F-806R) amplicon.,PASS
+C02,B04 / D06,1-to-1 sample_id match between Metadata and FASTQ Manifest,True,70/70 sample_ids match in exact order with 0 unmatched IDs.,PASS
+C03,B02,All 70 Forward (R1) .fastq.gz files present and non-empty,True,70/70 R1 files verified on disk.,PASS
+C04,B03 / D03,All 70 Reverse (R2) .fastq.gz files present (paired-end layout),True,70/70 R2 files verified on disk.,PASS
+C05,D04,Gzip integrity & 4-line FASTQ syntax valid across all 140 files,True,140/140 files streamed cleanly with valid Phred+33 quality strings.,PASS
+C06,D03 / D06,Paired-end read counts & read IDs synchronized (R1 == R2 == SRA spots),True,"All 70 pairs synchronized; total raw read pairs = 2,861,410 (5,722,820 reads).",PASS
+C07,B05 / D07,"Valid clinical group labels (Crohn's, UC, nonIBD Control)",True,"Counts: {'CD': 32, 'nonIBD': 20, 'UC': 18} (50 IBD vs 20 Control).",PASS
+C08,D08,"No repeated subjects, single visit, single body site",True,"70 unique subjects, all Visit 1 (baseline), all Rectum biopsies.",PASS
+C09,D02 / Stage 1,5' PCR primers absent & raw uncleaned noise confirmed (N bases + R2 3' decay),True,0 reads carry 5' 515F/806R primer sequences; 21 raw reads contain N bases; mean R2 tail Q (201-250 bp) = 25.8 vs R1 head Q = 36.1.,PASS
