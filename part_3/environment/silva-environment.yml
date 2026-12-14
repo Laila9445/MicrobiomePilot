@@ -1,0 +1,8 @@
+﻿name: silvaenv
+channels:
+  - conda-forge
+dependencies:
+  - r-yaml
+  - r-base=4.3
+  - bioconductor-biostrings
+  - bioconductor-dada2

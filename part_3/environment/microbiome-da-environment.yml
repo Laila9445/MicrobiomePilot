@@ -1,0 +1,10 @@
+﻿name: microbiome_da
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.6
+  - zlib
+  - r-fs
+  - libuv
+  - pkg-config
+  - cmake
