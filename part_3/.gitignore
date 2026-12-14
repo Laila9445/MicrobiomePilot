@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+outputs/
+references/*.fa
+references/*.fasta
+references/*.fa.gz
+references/*.fasta.gz
+
+# Machine-specific environment snapshots and package inventories
+environment/microbiome-da-r-packages.csv
+environment/microbiome-da-explicit-linux.txt
+
+# Smoke-test sequence data: exclude until provenance is confirmed
+silva/test_inputs/*.fa
+
+# Installation logs
+environment/install_*.log
+
+# Backup files and editor history
+*.backup*
+*.bak
+*.before_*
+.Rhistory

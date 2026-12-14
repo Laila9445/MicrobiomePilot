@@ -1,0 +1,51 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# R temporary history
+.Rhistory
+.RData
+.Ruserdata
+
+# Logs and temporary backups
+*.log
+*.backup*
+*.bak
+*.before_safeguards.bak
+
+# Private or participant-level metadata
+/data/
+**/sample_metadata.csv
+**/analysis_metadata.csv
+**/sample_ids*.txt
+**/excluded_sample_ids*.txt
+**/sample_depth_retention_audit.csv
+
+# Large reference databases
+/references/
+
+# Deblur temporary staging and input files
+**/staging/
+**/input_fasta/
+
+# MaAsLin2 intermediate model objects and feature matrices
+**/native/features/
+**/native/fits/
+
+# Additional sample-level ID lists
+**/*sample_ids*.txt
+
+# Participant-level and sample-level analysis outputs
+**/run_info.json
+**/deblur_all_feature_table.tsv
+**/*.biom
+**/*distance_matrix*.csv
+**/*coordinates*.csv
+**/*sequencing_depth_values.csv
+**/*read_retention*.csv
+
+# Raw or intermediate sequence data
+**/*.seqs.fa
+**/*.fasta
+**/*.fastq
+**/*.fastq.gz

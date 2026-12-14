@@ -1,0 +1,34 @@
+project_root: ".."
+inputs:
+  manifest: "quality control/trimmed_fastq_manifest.csv"
+  metadata: "data/sample_metadata.csv"
+  mock_manifest: "mock data/mock_manifest.csv"
+  mock_expected_fasta: "mock data/source/expected-sequences.fasta"
+  mock_taxonomy: "mock data/source/taxonomy.tsv"
+outputs:
+  root: "outputs"
+deblur:
+  executable: "deblur"
+  vsearch_executable: "vsearch"
+  default_mode: "forward"
+  default_trim_length: 230
+  threads: 4
+  min_reads: 10
+  min_size: 2
+  mean_error: 0.005
+  indel_prob: 0.01
+  indel_max: 3
+taxonomy:
+  genus_database: "references/silva_nr99_v138.2_toGenus_trainset.fa.gz"
+  species_database: "references/silva_v138.2_assignSpecies.fa.gz"
+  min_bootstrap: 50
+differential_abundance:
+  group_column: "group"
+  reference_group: "Control"
+  prevalence_cutoff: 0.10
+  alpha: 0.05
+  ancombc2_adjustment: "holm"
+  maaslin2_adjustment: "BH"
+  maaslin2_normalization: "TSS"
+  maaslin2_transform: "LOG"
+  maaslin2_method: "LM"
