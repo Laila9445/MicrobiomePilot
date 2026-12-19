@@ -1,0 +1,9 @@
+{
+  "dataset_default": "pilot",
+  "maxee": 1.0,
+  "minsize": 8,
+  "unoise_alpha": 2.0,
+  "mapping_identity": 0.97,
+  "threads": 1,
+  "manifest": "quality control/trimmed_fastq_manifest.csv"
+}

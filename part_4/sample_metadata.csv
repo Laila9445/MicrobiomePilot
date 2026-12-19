@@ -1,0 +1,71 @@
+sample_id,subject_id,group,disease_status,sample_type,body_site,collection_timepoint,age_years,sex,treatment,study_id,sequencing_run_id,notes
+C3001CSC1,C3001,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),43,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704338,Cedars-Sinai | ExtID 206615 | SAMN08513966
+C3002CSC2,C3002,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),76,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704341,Cedars-Sinai | ExtID 206619 | SAMN08513969
+C3016CSC2,C3016,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),32,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704384,Cedars-Sinai | ExtID 206646 | SAMN08513988
+C3023CSC2,C3023,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),60,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704401,Cedars-Sinai | ExtID 206660 | SAMN08513996
+H4039CSC1,H4039,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),12,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704247,Cincinnati | ExtID 206769 | SAMN08514061
+M2008CSC2,M2008,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),30,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704288,MGH | ExtID 206538 | SAMN08514072
+P6016CSC3,P6016,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),16,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704239,MGH Pediatrics | ExtID 219654 | SAMN08514131
+P6028CSC1,P6028,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),9,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704390,MGH Pediatrics | ExtID 219675 | SAMN08514140
+C3006CSC1,C3006,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),32,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704361,Cedars-Sinai | ExtID 206630 | SAMN08513981
+C3032CSC1,C3032,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),42,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704404,Cedars-Sinai | ExtID 206676 | SAMN08514005
+C3037CSC1,C3037,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),46,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704254,Cedars-Sinai | ExtID 206684 | SAMN08514011
+H4010CSC1,H4010,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),13,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704294,Cincinnati | ExtID 206713 | SAMN08514029
+H4040CSC1,H4040,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),17,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704368,Cincinnati | ExtID 206770 | SAMN08514063
+H4044CSC2,H4044,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),16,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704284,Cincinnati | ExtID 224326 | SAMN08514068
+M2064CSC2,M2064,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),74,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704377,MGH | ExtID 215062 | SAMN08514109
+P6025CSC2,P6025,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),17,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704393,MGH Pediatrics | ExtID 219669 | SAMN08514139
+H4009CSC1,H4009,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),6,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704269,Cincinnati | ExtID 206711 | SAMN08514027
+H4013CSC1,H4013,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),8,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704296,Cincinnati | ExtID 206719 | SAMN08514031
+H4022CSC1,H4022,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),9,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704319,Cincinnati | ExtID 206739 | SAMN08514047
+H4024CSC1,H4024,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),11,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704328,Cincinnati | ExtID 206742 | SAMN08514051
+H4045CSC1,H4045,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),14,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704283,Cincinnati | ExtID 224324 | SAMN08514069
+M2041CSC1,M2041,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),55,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704306,MGH | ExtID 215008 | SAMN08514098
+M2060CSC1,M2060,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),62,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704300,MGH | ExtID 215056 | SAMN08514104
+M2072CSC1,M2072,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),51,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704373,MGH | ExtID 215074 | SAMN08514113
+C3017CSC1,C3017,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),45,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704383,Cedars-Sinai | ExtID 206648 | SAMN08513989
+C3031CSC2,C3031,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),NA,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704403,Cedars-Sinai | ExtID 206673 | SAMN08514004
+C3035CSC2,C3035,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),62,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704255,Cedars-Sinai | ExtID 206682 | SAMN08514010
+H4001CSC1,H4001,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),14,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704252,Cincinnati | ExtID 206695 | SAMN08514013
+H4004CSC1,H4004,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),14,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704251,Cincinnati | ExtID 206700 | SAMN08514014
+H4006CSC2,H4006,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),8,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704271,Cincinnati | ExtID 206701 | SAMN08514018
+H4007CSC2,H4007,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),15,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704273,Cincinnati | ExtID 206709 | SAMN08514020
+H4014CSC1,H4014,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),10,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704291,Cincinnati | ExtID 206720 | SAMN08514032
+H4017CSC2,H4017,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),16,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704317,Cincinnati | ExtID 206727 | SAMN08514039
+H4020CSC1,H4020,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),13,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704311,Cincinnati | ExtID 206734 | SAMN08514045
+H4028CSC2,H4028,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),13,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704246,Cincinnati | ExtID 206751 | SAMN08514054
+H4031CSC2,H4031,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),12,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704270,Cincinnati | ExtID 206755 | SAMN08514056
+H4038CSC1,H4038,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),15,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704412,Cincinnati | ExtID 206767 | SAMN08514059
+H4043CSC2,H4043,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),14,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704356,Cincinnati | ExtID 224328 | SAMN08514066
+M2014CSC1,M2014,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),30,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704280,MGH | ExtID 206548 | SAMN08514076
+M2021CSC1,M2021,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),26,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704264,MGH | ExtID 206562 | SAMN08514078
+M2025CSC1,M2025,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),43,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704260,MGH | ExtID 206570 | SAMN08514082
+M2027CSC2,M2027,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),41,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704324,MGH | ExtID 206605 | SAMN08514089
+M2028CSC2,M2028,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),24,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704326,MGH | ExtID 206609 | SAMN08514091
+M2034CSC1,M2034,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),22,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704323,MGH | ExtID 214995 | SAMN08514094
+M2068CSC1,M2068,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),19,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704376,MGH | ExtID 215075 | SAMN08514110
+P6005CSC1,P6005,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),11,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704347,MGH Pediatrics | ExtID 219633 | SAMN08514119
+P6024CSC1,P6024,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),16,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704410,MGH Pediatrics | ExtID 219668 | SAMN08514137
+P6033CSC1,P6033,Crohns,IBD (CD),biopsy,Rectum,Visit 1 (baseline),15,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704394,MGH Pediatrics | ExtID 219691 | SAMN08514142
+C3015CSC1,C3015,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),50,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704359,Cedars-Sinai | ExtID 206644 | SAMN08513985
+C3029CSC1,C3029,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),32,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704400,Cedars-Sinai | ExtID 206670 | SAMN08513999
+C3034CSC2,C3034,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),36,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704257,Cedars-Sinai | ExtID 206678 | SAMN08514008
+H4019CSC1,H4019,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),11,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704312,Cincinnati | ExtID 206732 | SAMN08514042
+H4035CSC1,H4035,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),16,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704389,Cincinnati | ExtID 206762 | SAMN08514057
+H4042CSC1,H4042,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),15,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704407,Cincinnati | ExtID 224330 | SAMN08514064
+M2026CSC3,M2026,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),21,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704259,MGH | ExtID 206572 | SAMN08514087
+M2069CSC1,M2069,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),29,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704374,MGH | ExtID 215080 | SAMN08514112
+P6012CSC1,P6012,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),16,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704351,MGH Pediatrics | ExtID 219643 | SAMN08514123
+P6013CSC1,P6013,Ulcerative_colitis,IBD (UC),biopsy,Rectum,Visit 1 (baseline),6,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704353,MGH Pediatrics | ExtID 219646 | SAMN08514125
+C3022CSC2,C3022,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),69,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704380,Cedars-Sinai | ExtID 206658 | SAMN08513994
+H4008CSC1,H4008,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),13,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704276,Cincinnati | ExtID 206704 | SAMN08514023
+H4016CSC1,H4016,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),10,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704299,Cincinnati | ExtID 206726 | SAMN08514036
+H4018CSC1,H4018,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),13,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704314,Cincinnati | ExtID 206730 | SAMN08514040
+H4023CSC1,H4023,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),16,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704330,Cincinnati | ExtID 206741 | SAMN08514049
+M2039CSC1,M2039,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),40,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704333,MGH | ExtID 215004 | SAMN08514096
+M2042CSC1,M2042,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),44,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704304,MGH | ExtID 215010 | SAMN08514100
+M2061CSC1,M2061,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),56,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704308,MGH | ExtID 215058 | SAMN08514106
+M2075CSC1,M2075,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),61,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704371,MGH | ExtID 222170 | SAMN08514115
+M2084CSC1,M2084,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),23,F,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704369,MGH | ExtID 224844 | SAMN08514117
+P6014CSC2,P6014,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),15,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704238,MGH Pediatrics | ExtID 219651 | SAMN08514128
+P6017CSC1,P6017,Control,nonIBD,biopsy,Rectum,Visit 1 (baseline),11,M,See HMP2 metadata,PRJNA398089 (HMP2),SRR6704241,MGH Pediatrics | ExtID 219656 | SAMN08514133

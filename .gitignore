@@ -49,3 +49,17 @@ __pycache__/
 **/*.fasta
 **/*.fastq
 **/*.fastq.gz
+
+# Member 4 required integration files
+!part_4/sample_metadata.csv
+!part_4/results/pilot/zotus_no_chimeras.fasta
+
+# Member 4 large intermediate files
+part_4/results/pilot/work/
+part_4/results/decompressed/
+part_4/results/pilot_limit1/
+part_4/gtdb/gtdb_ssu_db.*
+part_4/gtdb/gtdb_ssu_r232.fna
+part_4/gtdb/gtdb_taxonomy_r232.tsv
+part_4/LinDA_source/.git/
+MicrobiomePilot_Member4_UNOISE3.zip

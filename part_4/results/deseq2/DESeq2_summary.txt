@@ -1,0 +1,2 @@
+      Length        Class         Mode 
+        1341 DESeqDataSet           S4 
