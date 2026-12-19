@@ -91,3 +91,5 @@ ALDEx2 and LEfSe scripts default to the DADA2 feature table under `part_3/output
 Keep each method's native feature IDs, inputs, parameters, software versions, logs, and outputs. Do not treat different effect-size scales as interchangeable. Record explicit evidence for execution and distinguish completed, untested, and pending work. A script's presence or a result file's presence alone is not proof of a scientifically validated run.
 
 See [`part_3/README.md`](part_3/README.md), [`part_4/unoise3/README.md`](part_4/unoise3/README.md), and [`docs/compatibility-registry.csv`](docs/compatibility-registry.csv) for component notes.
+
+For the owner's stage-by-stage status and handoff checklist, see [`docs/PROJECT_HANDOVER.md`](docs/PROJECT_HANDOVER.md).
