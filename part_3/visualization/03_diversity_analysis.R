@@ -14,7 +14,7 @@ counts_df <- read.delim(
 )
 
 metadata <- read.csv(
-  "data/sample_metadata.csv",
+  "part_4/sample_metadata.csv",
   stringsAsFactors=FALSE
 )
 

@@ -33,7 +33,7 @@ counts_file <- file.path(
 )
 
 metadata_file <- file.path(
-  project, "data/sample_metadata.csv"
+  project, "part_4/sample_metadata.csv"
 )
 
 counts_df <- read.delim(
