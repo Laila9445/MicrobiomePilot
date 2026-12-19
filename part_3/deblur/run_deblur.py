@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 
 import argparse
+import csv
 import hashlib
 import json
+import math
 import shlex
 import shutil
 import subprocess
@@ -236,6 +238,182 @@ def validate_outputs(output_dir, expected_sample_ids):
         "partition_unexpected": len(unexpected_features),
         "partition_valid": True,
         "per_sample_count_valid": per_sample_count_valid
+    }
+
+
+
+def export_downstream_outputs(output_dir, base, expected_sample_ids):
+    """
+    Export a downstream-compatible feature table and processing statistics.
+    """
+
+    all_table = load_table(str(output_dir / "all.biom"))
+    hit_table = load_table(str(output_dir / "reference-hit.biom"))
+    nonhit_table = load_table(
+        str(output_dir / "reference-non-hit.biom")
+    )
+
+    sample_ids = list(all_table.ids(axis="sample"))
+    feature_ids = list(all_table.ids(axis="observation"))
+
+    if set(sample_ids) != set(expected_sample_ids):
+        raise RuntimeError(
+            "Cannot export: BIOM sample IDs do not match expected IDs."
+        )
+
+    # BIOM observation rows and sample columns.
+    dataframe = all_table.to_dataframe(dense=True)
+
+    feature_table_path = output_dir / "feature_table.tsv"
+
+    with feature_table_path.open(
+        "w", newline="", encoding="utf-8"
+    ) as handle:
+        writer = csv.writer(handle, delimiter="\t")
+        writer.writerow(["feature_id"] + sample_ids)
+
+        for feature_id in feature_ids:
+            values = []
+
+            for sample_id in sample_ids:
+                value = float(dataframe.loc[feature_id, sample_id])
+
+                if (
+                    not math.isfinite(value)
+                    or value < 0
+                    or not value.is_integer()
+                ):
+                    raise RuntimeError(
+                        "Invalid count for feature {} and sample {}: {}"
+                        .format(feature_id, sample_id, value)
+                    )
+
+                values.append(int(value))
+
+            writer.writerow([feature_id] + values)
+
+    # Read preparation statistics.
+    preparation_path = base / "preparation_stats.json"
+
+    if not preparation_path.is_file():
+        raise FileNotFoundError(
+            "Preparation statistics are missing: {}".format(
+                preparation_path
+            )
+        )
+
+    preparation_records = json.loads(
+        preparation_path.read_text(encoding="utf-8")
+    )
+
+    preparation_by_sample = {}
+
+    for record in preparation_records:
+        sample_id = record["sample_id"]
+
+        if sample_id in preparation_by_sample:
+            raise RuntimeError(
+                "Duplicate preparation-statistics sample: {}".format(
+                    sample_id
+                )
+            )
+
+        preparation_by_sample[sample_id] = record
+
+    if set(preparation_by_sample) != set(expected_sample_ids):
+        raise RuntimeError(
+            "Preparation-statistics sample IDs do not match "
+            "the selected Deblur samples."
+        )
+
+    nonhit_sample_ids = set(nonhit_table.ids(axis="sample"))
+
+    def sample_counts(table, sample_id):
+        values = table.data(sample_id, axis="sample")
+        total = float(values.sum())
+        feature_count = int((values > 0).sum())
+
+        if not math.isfinite(total) or total < 0 or not total.is_integer():
+            raise RuntimeError(
+                "Invalid sample count for {}: {}".format(
+                    sample_id, total
+                )
+            )
+
+        return int(total), feature_count
+
+    stats_path = output_dir / "processing_stats.tsv"
+
+    columns = [
+        "sample_id",
+        "mode",
+        "input_R1_reads",
+        "prepared_reads",
+        "length_counts",
+        "retained_reads",
+        "retained_features",
+        "reference_hit_reads",
+        "reference_non_hit_reads",
+        "retention_fraction"
+    ]
+
+    with stats_path.open(
+        "w", newline="", encoding="utf-8"
+    ) as handle:
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=columns,
+            delimiter="\t"
+        )
+        writer.writeheader()
+
+        for sample_id in sample_ids:
+            preparation = preparation_by_sample[sample_id]
+
+            retained_reads, retained_features = sample_counts(
+                all_table, sample_id
+            )
+            hit_reads, _ = sample_counts(hit_table, sample_id)
+
+            if sample_id in nonhit_sample_ids:
+                nonhit_reads, _ = sample_counts(
+                    nonhit_table, sample_id
+                )
+            else:
+                nonhit_reads = 0
+
+            prepared_reads = int(preparation["prepared_reads"])
+
+            if prepared_reads < 0:
+                raise RuntimeError(
+                    "Negative prepared read count for {}".format(sample_id)
+                )
+
+            retention_fraction = (
+                retained_reads / prepared_reads
+                if prepared_reads > 0
+                else ""
+            )
+
+            writer.writerow({
+                "sample_id": sample_id,
+                "mode": preparation["mode"],
+                "input_R1_reads": preparation["input_R1_reads"],
+                "prepared_reads": prepared_reads,
+                "length_counts": json.dumps(
+                    preparation["length_counts"],
+                    sort_keys=True
+                ),
+                "retained_reads": retained_reads,
+                "retained_features": retained_features,
+                "reference_hit_reads": hit_reads,
+                "reference_non_hit_reads": nonhit_reads,
+                "retention_fraction": retention_fraction
+            })
+
+    return {
+        "feature_table": feature_table_path,
+        "processing_stats": stats_path
     }
 
 
@@ -560,6 +738,40 @@ def main():
         validation = validate_outputs(output_dir, sample_ids)
 
         run_info["validation"] = validation
+
+        exported = export_downstream_outputs(
+            output_dir,
+            base,
+            sample_ids
+        )
+
+        run_info["method"] = "Deblur"
+        run_info["feature_type"] = "Deblur_ESV"
+        run_info["feature_type_note"] = (
+            "Deblur_ESV is a downstream integration convention."
+        )
+
+        run_info["output_contract_version"] = "1.0"
+        run_info["outputs"] = {}
+
+        output_files = [
+            output_dir / "all.biom",
+            output_dir / "all.seqs.fa",
+            output_dir / "reference-hit.biom",
+            output_dir / "reference-hit.seqs.fa",
+            output_dir / "reference-non-hit.biom",
+            output_dir / "reference-non-hit.seqs.fa",
+            exported["feature_table"],
+            exported["processing_stats"]
+        ]
+
+        for path in output_files:
+            run_info["outputs"][path.name] = {
+                "path": str(path.relative_to(run_dir)),
+                "size_bytes": path.stat().st_size,
+                "sha256": sha256_file(path)
+            }
+
         run_info["status"] = "COMPLETED"
         run_info["finished_at_utc"] = utc_now()
 

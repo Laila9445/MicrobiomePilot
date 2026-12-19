@@ -1,0 +1,13 @@
+Taxonomy visualization run
+Date: 2026-12-14 02:11:12.473306
+Features: 1816
+Samples: 70
+Total reads: 1547220
+Taxonomy: SILVA 138.2
+Classifier: DADA2 assignTaxonomy + addSpecies
+Minimum bootstrap: 50
+Relative abundance: per-sample counts divided by sample total
+Group composition: arithmetic mean of sample-level relative abundances
+Unclassified taxa retained using explicit rank/parent labels
+Heatmap: top 25 assigned genera; log10 transformation and row scaling for display only
+No samples or features removed from the primary count table.

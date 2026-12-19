@@ -1,0 +1,7 @@
+"model","contrast","ancom_features","maaslin_features","union_features","ancom_missing_taxonomy","maaslin_missing_taxonomy","both_significant","ancom_only_significant","maaslin_only_significant","direction_agreement_n"
+"adjusted","Crohns",169,321,321,0,0,0,2,0,113
+"adjusted","Ulcerative_colitis",169,321,321,0,0,0,2,0,109
+"unadjusted_complete","Crohns",169,321,321,0,0,0,5,1,110
+"unadjusted_complete","Ulcerative_colitis",169,321,321,0,0,0,3,0,103
+"unadjusted_all","Crohns",170,296,296,0,0,0,6,1,107
+"unadjusted_all","Ulcerative_colitis",170,296,296,0,0,0,3,0,104

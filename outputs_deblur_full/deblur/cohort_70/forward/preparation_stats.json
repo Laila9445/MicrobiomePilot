@@ -1,0 +1,702 @@
+[
+  {
+    "sample_id": "C3001CSC1",
+    "mode": "forward",
+    "input_R1_reads": 20532,
+    "prepared_reads": 20532,
+    "length_counts": {
+      "230": 20532
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3001CSC1.fasta"
+  },
+  {
+    "sample_id": "C3002CSC2",
+    "mode": "forward",
+    "input_R1_reads": 6702,
+    "prepared_reads": 6702,
+    "length_counts": {
+      "230": 6702
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3002CSC2.fasta"
+  },
+  {
+    "sample_id": "C3016CSC2",
+    "mode": "forward",
+    "input_R1_reads": 49731,
+    "prepared_reads": 49731,
+    "length_counts": {
+      "230": 49731
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3016CSC2.fasta"
+  },
+  {
+    "sample_id": "C3023CSC2",
+    "mode": "forward",
+    "input_R1_reads": 47114,
+    "prepared_reads": 47114,
+    "length_counts": {
+      "230": 47114
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3023CSC2.fasta"
+  },
+  {
+    "sample_id": "H4039CSC1",
+    "mode": "forward",
+    "input_R1_reads": 7703,
+    "prepared_reads": 7703,
+    "length_counts": {
+      "230": 7703
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4039CSC1.fasta"
+  },
+  {
+    "sample_id": "M2008CSC2",
+    "mode": "forward",
+    "input_R1_reads": 17695,
+    "prepared_reads": 17695,
+    "length_counts": {
+      "230": 17695
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2008CSC2.fasta"
+  },
+  {
+    "sample_id": "P6016CSC3",
+    "mode": "forward",
+    "input_R1_reads": 31852,
+    "prepared_reads": 31852,
+    "length_counts": {
+      "230": 31852
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6016CSC3.fasta"
+  },
+  {
+    "sample_id": "P6028CSC1",
+    "mode": "forward",
+    "input_R1_reads": 34187,
+    "prepared_reads": 34187,
+    "length_counts": {
+      "230": 34187
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6028CSC1.fasta"
+  },
+  {
+    "sample_id": "C3006CSC1",
+    "mode": "forward",
+    "input_R1_reads": 16077,
+    "prepared_reads": 16077,
+    "length_counts": {
+      "230": 16077
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3006CSC1.fasta"
+  },
+  {
+    "sample_id": "C3032CSC1",
+    "mode": "forward",
+    "input_R1_reads": 18642,
+    "prepared_reads": 18642,
+    "length_counts": {
+      "230": 18642
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3032CSC1.fasta"
+  },
+  {
+    "sample_id": "C3037CSC1",
+    "mode": "forward",
+    "input_R1_reads": 48847,
+    "prepared_reads": 48847,
+    "length_counts": {
+      "230": 48847
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3037CSC1.fasta"
+  },
+  {
+    "sample_id": "H4010CSC1",
+    "mode": "forward",
+    "input_R1_reads": 46404,
+    "prepared_reads": 46404,
+    "length_counts": {
+      "230": 46404
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4010CSC1.fasta"
+  },
+  {
+    "sample_id": "H4040CSC1",
+    "mode": "forward",
+    "input_R1_reads": 57708,
+    "prepared_reads": 57708,
+    "length_counts": {
+      "230": 57708
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4040CSC1.fasta"
+  },
+  {
+    "sample_id": "H4044CSC2",
+    "mode": "forward",
+    "input_R1_reads": 66580,
+    "prepared_reads": 66580,
+    "length_counts": {
+      "230": 66580
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4044CSC2.fasta"
+  },
+  {
+    "sample_id": "M2064CSC2",
+    "mode": "forward",
+    "input_R1_reads": 25548,
+    "prepared_reads": 25548,
+    "length_counts": {
+      "230": 25548
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2064CSC2.fasta"
+  },
+  {
+    "sample_id": "P6025CSC2",
+    "mode": "forward",
+    "input_R1_reads": 49896,
+    "prepared_reads": 49896,
+    "length_counts": {
+      "230": 49896
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6025CSC2.fasta"
+  },
+  {
+    "sample_id": "H4009CSC1",
+    "mode": "forward",
+    "input_R1_reads": 55349,
+    "prepared_reads": 55349,
+    "length_counts": {
+      "230": 55349
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4009CSC1.fasta"
+  },
+  {
+    "sample_id": "H4013CSC1",
+    "mode": "forward",
+    "input_R1_reads": 46767,
+    "prepared_reads": 46767,
+    "length_counts": {
+      "230": 46767
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4013CSC1.fasta"
+  },
+  {
+    "sample_id": "H4022CSC1",
+    "mode": "forward",
+    "input_R1_reads": 56690,
+    "prepared_reads": 56690,
+    "length_counts": {
+      "230": 56690
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4022CSC1.fasta"
+  },
+  {
+    "sample_id": "H4024CSC1",
+    "mode": "forward",
+    "input_R1_reads": 58299,
+    "prepared_reads": 58299,
+    "length_counts": {
+      "230": 58299
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4024CSC1.fasta"
+  },
+  {
+    "sample_id": "H4045CSC1",
+    "mode": "forward",
+    "input_R1_reads": 50322,
+    "prepared_reads": 50322,
+    "length_counts": {
+      "230": 50322
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4045CSC1.fasta"
+  },
+  {
+    "sample_id": "M2041CSC1",
+    "mode": "forward",
+    "input_R1_reads": 19717,
+    "prepared_reads": 19717,
+    "length_counts": {
+      "230": 19717
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2041CSC1.fasta"
+  },
+  {
+    "sample_id": "M2060CSC1",
+    "mode": "forward",
+    "input_R1_reads": 31830,
+    "prepared_reads": 31830,
+    "length_counts": {
+      "230": 31830
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2060CSC1.fasta"
+  },
+  {
+    "sample_id": "M2072CSC1",
+    "mode": "forward",
+    "input_R1_reads": 16069,
+    "prepared_reads": 16069,
+    "length_counts": {
+      "230": 16069
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2072CSC1.fasta"
+  },
+  {
+    "sample_id": "C3017CSC1",
+    "mode": "forward",
+    "input_R1_reads": 40578,
+    "prepared_reads": 40578,
+    "length_counts": {
+      "230": 40578
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3017CSC1.fasta"
+  },
+  {
+    "sample_id": "C3031CSC2",
+    "mode": "forward",
+    "input_R1_reads": 35608,
+    "prepared_reads": 35608,
+    "length_counts": {
+      "230": 35608
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3031CSC2.fasta"
+  },
+  {
+    "sample_id": "C3035CSC2",
+    "mode": "forward",
+    "input_R1_reads": 4978,
+    "prepared_reads": 4978,
+    "length_counts": {
+      "230": 4978
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3035CSC2.fasta"
+  },
+  {
+    "sample_id": "H4001CSC1",
+    "mode": "forward",
+    "input_R1_reads": 8513,
+    "prepared_reads": 8513,
+    "length_counts": {
+      "230": 8513
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4001CSC1.fasta"
+  },
+  {
+    "sample_id": "H4004CSC1",
+    "mode": "forward",
+    "input_R1_reads": 70767,
+    "prepared_reads": 70767,
+    "length_counts": {
+      "230": 70767
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4004CSC1.fasta"
+  },
+  {
+    "sample_id": "H4006CSC2",
+    "mode": "forward",
+    "input_R1_reads": 23551,
+    "prepared_reads": 23551,
+    "length_counts": {
+      "230": 23551
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4006CSC2.fasta"
+  },
+  {
+    "sample_id": "H4007CSC2",
+    "mode": "forward",
+    "input_R1_reads": 41075,
+    "prepared_reads": 41075,
+    "length_counts": {
+      "230": 41075
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4007CSC2.fasta"
+  },
+  {
+    "sample_id": "H4014CSC1",
+    "mode": "forward",
+    "input_R1_reads": 58863,
+    "prepared_reads": 58863,
+    "length_counts": {
+      "230": 58863
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4014CSC1.fasta"
+  },
+  {
+    "sample_id": "H4017CSC2",
+    "mode": "forward",
+    "input_R1_reads": 57471,
+    "prepared_reads": 57471,
+    "length_counts": {
+      "230": 57471
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4017CSC2.fasta"
+  },
+  {
+    "sample_id": "H4020CSC1",
+    "mode": "forward",
+    "input_R1_reads": 64812,
+    "prepared_reads": 64812,
+    "length_counts": {
+      "230": 64812
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4020CSC1.fasta"
+  },
+  {
+    "sample_id": "H4028CSC2",
+    "mode": "forward",
+    "input_R1_reads": 58879,
+    "prepared_reads": 58879,
+    "length_counts": {
+      "230": 58879
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4028CSC2.fasta"
+  },
+  {
+    "sample_id": "H4031CSC2",
+    "mode": "forward",
+    "input_R1_reads": 61076,
+    "prepared_reads": 61076,
+    "length_counts": {
+      "230": 61076
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4031CSC2.fasta"
+  },
+  {
+    "sample_id": "H4038CSC1",
+    "mode": "forward",
+    "input_R1_reads": 28478,
+    "prepared_reads": 28478,
+    "length_counts": {
+      "230": 28478
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4038CSC1.fasta"
+  },
+  {
+    "sample_id": "H4043CSC2",
+    "mode": "forward",
+    "input_R1_reads": 55278,
+    "prepared_reads": 55278,
+    "length_counts": {
+      "230": 55278
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4043CSC2.fasta"
+  },
+  {
+    "sample_id": "M2014CSC1",
+    "mode": "forward",
+    "input_R1_reads": 15006,
+    "prepared_reads": 15006,
+    "length_counts": {
+      "230": 15006
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2014CSC1.fasta"
+  },
+  {
+    "sample_id": "M2021CSC1",
+    "mode": "forward",
+    "input_R1_reads": 30091,
+    "prepared_reads": 30091,
+    "length_counts": {
+      "230": 30091
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2021CSC1.fasta"
+  },
+  {
+    "sample_id": "M2025CSC1",
+    "mode": "forward",
+    "input_R1_reads": 57626,
+    "prepared_reads": 57626,
+    "length_counts": {
+      "230": 57626
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2025CSC1.fasta"
+  },
+  {
+    "sample_id": "M2027CSC2",
+    "mode": "forward",
+    "input_R1_reads": 26834,
+    "prepared_reads": 26834,
+    "length_counts": {
+      "230": 26834
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2027CSC2.fasta"
+  },
+  {
+    "sample_id": "M2028CSC2",
+    "mode": "forward",
+    "input_R1_reads": 23531,
+    "prepared_reads": 23531,
+    "length_counts": {
+      "230": 23531
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2028CSC2.fasta"
+  },
+  {
+    "sample_id": "M2034CSC1",
+    "mode": "forward",
+    "input_R1_reads": 38920,
+    "prepared_reads": 38920,
+    "length_counts": {
+      "230": 38920
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2034CSC1.fasta"
+  },
+  {
+    "sample_id": "M2068CSC1",
+    "mode": "forward",
+    "input_R1_reads": 42691,
+    "prepared_reads": 42691,
+    "length_counts": {
+      "230": 42691
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2068CSC1.fasta"
+  },
+  {
+    "sample_id": "P6005CSC1",
+    "mode": "forward",
+    "input_R1_reads": 30824,
+    "prepared_reads": 30824,
+    "length_counts": {
+      "230": 30824
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6005CSC1.fasta"
+  },
+  {
+    "sample_id": "P6024CSC1",
+    "mode": "forward",
+    "input_R1_reads": 10639,
+    "prepared_reads": 10639,
+    "length_counts": {
+      "230": 10639
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6024CSC1.fasta"
+  },
+  {
+    "sample_id": "P6033CSC1",
+    "mode": "forward",
+    "input_R1_reads": 33149,
+    "prepared_reads": 33149,
+    "length_counts": {
+      "230": 33149
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6033CSC1.fasta"
+  },
+  {
+    "sample_id": "C3015CSC1",
+    "mode": "forward",
+    "input_R1_reads": 17374,
+    "prepared_reads": 17374,
+    "length_counts": {
+      "230": 17374
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3015CSC1.fasta"
+  },
+  {
+    "sample_id": "C3029CSC1",
+    "mode": "forward",
+    "input_R1_reads": 51796,
+    "prepared_reads": 51796,
+    "length_counts": {
+      "230": 51796
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3029CSC1.fasta"
+  },
+  {
+    "sample_id": "C3034CSC2",
+    "mode": "forward",
+    "input_R1_reads": 25235,
+    "prepared_reads": 25235,
+    "length_counts": {
+      "230": 25235
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3034CSC2.fasta"
+  },
+  {
+    "sample_id": "H4019CSC1",
+    "mode": "forward",
+    "input_R1_reads": 50386,
+    "prepared_reads": 50386,
+    "length_counts": {
+      "230": 50386
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4019CSC1.fasta"
+  },
+  {
+    "sample_id": "H4035CSC1",
+    "mode": "forward",
+    "input_R1_reads": 35943,
+    "prepared_reads": 35943,
+    "length_counts": {
+      "230": 35943
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4035CSC1.fasta"
+  },
+  {
+    "sample_id": "H4042CSC1",
+    "mode": "forward",
+    "input_R1_reads": 45944,
+    "prepared_reads": 45944,
+    "length_counts": {
+      "230": 45944
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4042CSC1.fasta"
+  },
+  {
+    "sample_id": "M2026CSC3",
+    "mode": "forward",
+    "input_R1_reads": 29334,
+    "prepared_reads": 29334,
+    "length_counts": {
+      "230": 29334
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2026CSC3.fasta"
+  },
+  {
+    "sample_id": "M2069CSC1",
+    "mode": "forward",
+    "input_R1_reads": 47530,
+    "prepared_reads": 47530,
+    "length_counts": {
+      "230": 47530
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2069CSC1.fasta"
+  },
+  {
+    "sample_id": "P6012CSC1",
+    "mode": "forward",
+    "input_R1_reads": 37012,
+    "prepared_reads": 37012,
+    "length_counts": {
+      "230": 37012
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6012CSC1.fasta"
+  },
+  {
+    "sample_id": "P6013CSC1",
+    "mode": "forward",
+    "input_R1_reads": 41306,
+    "prepared_reads": 41306,
+    "length_counts": {
+      "230": 41306
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6013CSC1.fasta"
+  },
+  {
+    "sample_id": "C3022CSC2",
+    "mode": "forward",
+    "input_R1_reads": 35763,
+    "prepared_reads": 35763,
+    "length_counts": {
+      "230": 35763
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/C3022CSC2.fasta"
+  },
+  {
+    "sample_id": "H4008CSC1",
+    "mode": "forward",
+    "input_R1_reads": 45100,
+    "prepared_reads": 45100,
+    "length_counts": {
+      "230": 45100
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4008CSC1.fasta"
+  },
+  {
+    "sample_id": "H4016CSC1",
+    "mode": "forward",
+    "input_R1_reads": 55514,
+    "prepared_reads": 55514,
+    "length_counts": {
+      "230": 55514
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4016CSC1.fasta"
+  },
+  {
+    "sample_id": "H4018CSC1",
+    "mode": "forward",
+    "input_R1_reads": 17985,
+    "prepared_reads": 17985,
+    "length_counts": {
+      "230": 17985
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4018CSC1.fasta"
+  },
+  {
+    "sample_id": "H4023CSC1",
+    "mode": "forward",
+    "input_R1_reads": 48780,
+    "prepared_reads": 48780,
+    "length_counts": {
+      "230": 48780
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/H4023CSC1.fasta"
+  },
+  {
+    "sample_id": "M2039CSC1",
+    "mode": "forward",
+    "input_R1_reads": 7087,
+    "prepared_reads": 7087,
+    "length_counts": {
+      "230": 7087
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2039CSC1.fasta"
+  },
+  {
+    "sample_id": "M2042CSC1",
+    "mode": "forward",
+    "input_R1_reads": 39040,
+    "prepared_reads": 39040,
+    "length_counts": {
+      "230": 39040
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2042CSC1.fasta"
+  },
+  {
+    "sample_id": "M2061CSC1",
+    "mode": "forward",
+    "input_R1_reads": 31193,
+    "prepared_reads": 31193,
+    "length_counts": {
+      "230": 31193
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2061CSC1.fasta"
+  },
+  {
+    "sample_id": "M2075CSC1",
+    "mode": "forward",
+    "input_R1_reads": 13930,
+    "prepared_reads": 13930,
+    "length_counts": {
+      "230": 13930
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2075CSC1.fasta"
+  },
+  {
+    "sample_id": "M2084CSC1",
+    "mode": "forward",
+    "input_R1_reads": 24901,
+    "prepared_reads": 24901,
+    "length_counts": {
+      "230": 24901
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/M2084CSC1.fasta"
+  },
+  {
+    "sample_id": "P6014CSC2",
+    "mode": "forward",
+    "input_R1_reads": 51339,
+    "prepared_reads": 51339,
+    "length_counts": {
+      "230": 51339
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6014CSC2.fasta"
+  },
+  {
+    "sample_id": "P6017CSC1",
+    "mode": "forward",
+    "input_R1_reads": 23326,
+    "prepared_reads": 23326,
+    "length_counts": {
+      "230": 23326
+    },
+    "staging_fasta": "/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/staging/P6017CSC1.fasta"
+  }
+]

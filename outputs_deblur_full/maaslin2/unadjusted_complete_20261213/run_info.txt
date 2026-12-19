@@ -1,0 +1,15 @@
+Analysis: unadjusted_complete
+Model: group
+Samples retained: 69
+Samples excluded: 1
+Features input: 1816
+Total counts: 1524498
+Minimum prevalence: 0.1
+Normalization: TSS
+Transformation: LOG
+Analysis method: LM
+Multiple testing correction: BH
+Reference group: Control
+Group counts: Control 20; Crohns 31; Ulcerative_colitis 18
+MaAsLin2 version: 1.28.0
+R version: R version 4.6.2 (2026-10-29)

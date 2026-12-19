@@ -1,0 +1,15 @@
+parameter	value
+run_timestamp_utc	2026-12-12 21:51:05 UTC
+input_fasta	/mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs_deblur_full/deblur/cohort_70/forward/runs/cohort_70_forward_full_cohort_20261212T193717898356Z/deblur_output/all.seqs.fa
+input_feature_count	1816
+input_fasta_md5	393299c17397625a8f6c35202b8d4aa2
+genus_database	/mnt/c/Users/nada4/Downloads/MicrobiomePilot/references/silva_nr99_v138.2_toGenus_trainset.fa.gz
+genus_database_md5	1764e2a36b4500ccb1c7d5261948a414
+species_database	/mnt/c/Users/nada4/Downloads/MicrobiomePilot/references/silva_v138.2_assignSpecies.fa.gz
+species_database_md5	62fd939bd1aa9832d2089847f9f0b87d
+reference_database_version	SILVA 138.2
+minimum_bootstrap	50
+R_version	R version 4.3.3 (2024-02-29)
+Biostrings_version	2.70.1
+DADA2_version	1.30.0
+yaml_version	2.3.10

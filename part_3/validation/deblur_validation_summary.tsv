@@ -1,0 +1,17 @@
+﻿metric    value
+sample_count    70
+trim_length    230
+all_features    1816
+reference_hit_features    1241
+reference_nonhit_features    575
+all_counts    1547220
+reference_hit_counts    1516667
+reference_nonhit_counts    30553
+samples_with_nonhit_reads    65
+samples_without_nonhit_reads    5
+partition_overlap    0
+partition_missing    0
+partition_unexpected    0
+partition_valid    true
+per_sample_count_valid    true
+return_code    0

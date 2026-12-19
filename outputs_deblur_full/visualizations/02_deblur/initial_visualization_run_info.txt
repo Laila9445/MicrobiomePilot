@@ -1,0 +1,15 @@
+MicrobiomePilot initial visualization run
+Run date: 2026-12-14
+R version: R version 4.6.2 (2026-10-29)
+Features: 1816
+Samples: 70
+Total reads: 1547220
+Control samples: 20
+Crohns samples: 32
+UC samples: 18
+Features detected in at least one sample: 1816
+Features detected in all samples: 0
+
+Figures use the saved full-cohort Deblur feature table.
+Relative abundance was calculated per sample by dividing
+each feature count by that sample's total count.

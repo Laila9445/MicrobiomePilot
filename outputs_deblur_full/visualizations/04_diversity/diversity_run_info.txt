@@ -1,0 +1,14 @@
+Run date: 2026-12-14 02:21:07.280065
+Features: 1816
+Samples: 70
+Total reads: 1547220
+Adjusted complete cases: 69
+Alpha: Observed features, Shannon, Simpson
+Alpha global tests: Kruskal-Wallis
+Alpha pairwise tests: Wilcoxon, BH adjustment
+Beta: Bray-Curtis on sample-level relative abundance
+Ordination: PCoA
+Primary PERMANOVA: group-only, 999 permutations
+Dispersion: PERMDISP, 999 permutations
+Adjusted PERMANOVA: group + age + sex
+No samples excluded from primary analysis.

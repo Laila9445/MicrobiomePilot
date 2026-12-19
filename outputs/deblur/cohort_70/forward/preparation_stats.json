@@ -1,0 +1,32 @@
+[
+  {
+    "sample_id": "C3001CSC1",
+    "mode": "forward",
+    "input_R1_reads": 20532,
+    "prepared_reads": 20532,
+    "length_counts": {
+      "230": 20532
+    },
+    "staging_fasta": "C:\\Users\\nada4\\Downloads\\MicrobiomePilot\\outputs\\deblur\\cohort_70\\forward\\staging\\C3001CSC1.fasta"
+  },
+  {
+    "sample_id": "C3002CSC2",
+    "mode": "forward",
+    "input_R1_reads": 6702,
+    "prepared_reads": 6702,
+    "length_counts": {
+      "230": 6702
+    },
+    "staging_fasta": "C:\\Users\\nada4\\Downloads\\MicrobiomePilot\\outputs\\deblur\\cohort_70\\forward\\staging\\C3002CSC2.fasta"
+  },
+  {
+    "sample_id": "C3016CSC2",
+    "mode": "forward",
+    "input_R1_reads": 49731,
+    "prepared_reads": 49731,
+    "length_counts": {
+      "230": 49731
+    },
+    "staging_fasta": "C:\\Users\\nada4\\Downloads\\MicrobiomePilot\\outputs\\deblur\\cohort_70\\forward\\staging\\C3016CSC2.fasta"
+  }
+]

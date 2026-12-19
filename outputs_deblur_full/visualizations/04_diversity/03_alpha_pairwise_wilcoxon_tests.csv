@@ -1,0 +1,10 @@
+"metric","group1","group2","p_adjusted_BH"
+"observed","Crohns","Control",0.0880461364210085
+"observed","Ulcerative_colitis","Control",0.619131835389408
+"observed","Ulcerative_colitis","Crohns",0.0785658351049956
+"shannon","Crohns","Control",0.592812359871958
+"shannon","Ulcerative_colitis","Control",0.965021658739289
+"shannon","Ulcerative_colitis","Crohns",0.654734031472265
+"simpson","Crohns","Control",0.847736432555463
+"simpson","Ulcerative_colitis","Control",0.847736432555463
+"simpson","Ulcerative_colitis","Crohns",0.847736432555463

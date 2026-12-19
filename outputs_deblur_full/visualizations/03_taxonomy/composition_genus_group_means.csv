@@ -1,0 +1,841 @@
+"group","taxon","mean_relative_abundance"
+"Control","Absiella",0
+"Control","Acidaminococcus",0.000490259321377887
+"Control","Acidovorax",2.62501640635254e-05
+"Control","Acinetobacter",0.00181451376540921
+"Control","Actinobacillus",0
+"Control","Actinomyces",2.10455301040114e-05
+"Control","Acutalibacter",0.00273792465880706
+"Control","Agathobacter",0.0193881574034816
+"Control","Agathobaculum",0.000753240664422159
+"Control","Aggregatibacter",8.09018022286456e-05
+"Control","Akkermansia",0.0197842463367145
+"Control","Alistipes",0.0198281588556613
+"Control","Alkanindiges",0
+"Control","Allisonella",7.35634116608517e-05
+"Control","Amedibacillus",0
+"Control","Anaerobutyricum",0.00613820831214908
+"Control","Anaerococcus",7.76579568116528e-05
+"Control","Anaerofilum",6.9139183469674e-05
+"Control","Anaerofustis",0
+"Control","Anaeroglobus",9.76800976800977e-06
+"Control","Anaeroplasma",0
+"Control","Anaerostipes",0.0219675463720415
+"Control","Anaerotignum",2.98775022408127e-06
+"Control","Anaerotruncus",4.58141434081645e-05
+"Control","Anoxybacillus",0
+"Control","Aquabacterium",1.71218217618355e-05
+"Control","Arcobacter",3.57767530609e-05
+"Control","Asaccharobacter",4.62582174975322e-05
+"Control","Bacteroides",0.331895403415423
+"Control","Barnesiella",0.00332290699037289
+"Control","Bifidobacterium",0.00533339269699854
+"Control","Bilophila",0.00398990653119773
+"Control","Blautia",0.0204823055579596
+"Control","Brachyspira",0
+"Control","Brevibacterium",0
+"Control","Bryocella",2.35425049225238e-05
+"Control","Burkholderia-Caballeronia-Paraburkholderia",0
+"Control","Butyribacter",2.97045472751226e-05
+"Control","Butyricicoccus",0
+"Control","Butyricimonas",0.00141961189354573
+"Control","CAG-196",0.00125204846972554
+"Control","CAG-352",0.00157433665542545
+"Control","CAG-56",0.00118965065681095
+"Control","CHKCI001",0
+"Control","Campylobacter",6.89376577929698e-05
+"Control","Candidatus Soleaferrea",5.44944611007852e-05
+"Control","Caproiciproducens",0
+"Control","Catenibacillus",3.66300366300366e-05
+"Control","Catenibacterium",2.75846849828975e-05
+"Control","Christensenella",4.88965674609642e-06
+"Control","Christensenellaceae R-7 group",0.0046663188195905
+"Control","Chryseobacterium",0
+"Control","Citricoccus",0
+"Control","Citrobacter",0
+"Control","Cloacibacillus",3.37891556686278e-05
+"Control","Cloacibacterium",1.7778148540752e-05
+"Control","Clostridioides",0.000105852380781514
+"Control","Clostridium",0.00411872885510239
+"Control","Colidextribacter",0.00224196232047986
+"Control","Collinsella",0.00121075075444156
+"Control","Coprobacter",0.00014804901209574
+"Control","Coprococcus",0.00618728743114017
+"Control","Corynebacterium",8.87493173757087e-05
+"Control","Cuneatibacter",3.58821629767842e-06
+"Control","Cutibacterium",0
+"Control","Cytophaga",0
+"Control","DTU089",2.37345713953128e-05
+"Control","Defluviitaleaceae UCG-011",8.25242718446602e-05
+"Control","Desulfovibrio",0.00167041284878432
+"Control","Dialister",0.00964148034558689
+"Control","Dielma",6.96294500862571e-06
+"Control","Dorea",0.0134510885182984
+"Control","Eggerthella",4.75199795727706e-05
+"Control","Eikenella",6.23735553377633e-05
+"Control","Eisenbergiella",0.000329033169559021
+"Control","Enhydrobacter",1.71218217618355e-05
+"Control","Enterocloster",0.0118573569565073
+"Control","Enterococcus",3.15524583817267e-05
+"Control","Epulopiscium",4.83808540833441e-06
+"Control","Erysipelotrichaceae UCG-003",0.00620680757134645
+"Control","Escherichia-Shigella",0.0306802409369181
+"Control","Eubacterium",3.99803896588837e-05
+"Control","Exiguobacterium",4.06643266843592e-05
+"Control","Extibacter",0.000125186193342423
+"Control","Ezakiella",0
+"Control","Facklamia",0
+"Control","Faecalibacterium",0.126247231802781
+"Control","Faecalicatena",5.37236290892355e-05
+"Control","Faecalicoccus",0
+"Control","Faecalimonas",0.00175719122404788
+"Control","Faecalitalea",0.000540698817340215
+"Control","Family XIII AD3011 group",0.00036945236066689
+"Control","Family XIII UCG-001",6.77697381928996e-05
+"Control","Fastidiosipila",0
+"Control","Fenollaria",0
+"Control","Finegoldia",5.60652612570391e-05
+"Control","Flavonifractor",0.00176011231322795
+"Control","Fournierella",5.10646503583336e-05
+"Control","Frisingicoccus",0.000139427291939998
+"Control","Fructilactobacillus",0.00019082386127935
+"Control","Fusicatenibacter",0.00778397064574181
+"Control","Fusobacterium",0.0015210948135367
+"Control","GCA-900066575",0.00430235276862421
+"Control","GCA-900066755",5.45242076226851e-05
+"Control","Gallibacterium",0
+"Control","Gemella",7.41442906694805e-05
+"Control","Gemmiger",0.0161106986004078
+"Control","Gleimia",0
+"Control","Granulicatella",0.000306707495213343
+"Control","HT002",0
+"Control","Haemophilus",0.00598410779337147
+"Control","Holdemanella",0.00036079702777599
+"Control","Holdemania",0.00019246979634254
+"Control","Howardella",0.000241816913108099
+"Control","Hoylesella",4.27376469614856e-05
+"Control","Hungatella",0.000124210697828702
+"Control","Hymenobacter",0
+"Control","Intestinibacter",0.00155429702218722
+"Control","Intestinimonas",0.00093392707098029
+"Control","Kallipyga",0
+"Control","Klebsiella",6.64972877295446e-05
+"Control","Lachnoanaerobaculum",0
+"Control","Lachnoclostridium",0.0130770241066762
+"Control","Lachnospira",0.00289551658612875
+"Control","Lachnospiraceae AC2044 group",0.000156395695600853
+"Control","Lachnospiraceae FCS020 group",0.000593686390944683
+"Control","Lachnospiraceae ND3007 group",0.00270676136379084
+"Control","Lachnospiraceae NK4A136 group",0.0138636492522
+"Control","Lachnospiraceae UCG-002",8.15921103976729e-05
+"Control","Lachnospiraceae UCG-003",1.788837653045e-05
+"Control","Lachnospiraceae UCG-004",0.00304688839630363
+"Control","Lachnospiraceae UCG-009",9.26784350723151e-05
+"Control","Lachnospiraceae UCG-010",0.00551807931857345
+"Control","Lachnotalea",4.3418478845246e-05
+"Control","Lacibacter",0
+"Control","Lacticaseibacillus",0
+"Control","Lactobacillus",1.05090588086931e-05
+"Control","Lactococcus",4.83808540833441e-06
+"Control","Lactonifactor",2.98775022408127e-06
+"Control","Lancefieldella",9.93798696136111e-06
+"Control","Lawsonella",4.76462731654855e-05
+"Control","Leyella",0
+"Control","Ligilactobacillus",0
+"Control","Longibaculum",7.89036659300698e-05
+"Control","Mannheimia",2.61988544623658e-05
+"Control","Marvinbryantia",0.000327623241064613
+"Control","Massilia",0
+"Control","Massiliomicrobiota",0.000148784333250353
+"Control","Massiliprevotella",0
+"Control","Mediterraneibacter",0.0299330367844088
+"Control","Megamonas",0.000359755128001272
+"Control","Megasphaera",0.00459025234460683
+"Control","Methanobrevibacter",0.000259384357255829
+"Control","Methylobacterium",2.23333928890477e-05
+"Control","Micrococcus",0.000235425049225238
+"Control","Mitsuokella",0
+"Control","Mogibacterium",0
+"Control","Monoglobus",0.000610386579091587
+"Control","Morganella",0.000323228114767293
+"Control","NK4A214 group",0.00136513164577026
+"Control","Negativibacillus",0.000137183564015903
+"Control","Neisseria",0
+"Control","Odoribacter",0.0016615617853519
+"Control","Oribacterium",0
+"Control","Oscillibacter",0.0014376938334415
+"Control","Oscillospira",7.82793850122725e-06
+"Control","Ottowia",0
+"Control","Oxalobacter",7.97321001435178e-06
+"Control","Paenibacillus",0
+"Control","Paludicola",2.08894714356369e-05
+"Control","Parabacteroides",0.0109085444703107
+"Control","Paracoccus",6.63470593271124e-05
+"Control","Paraprevotella",0.00360560983257209
+"Control","Pararhodobacter",0
+"Control","Parasutterella",0.00449356455193889
+"Control","Parvimonas",5.47873840135326e-05
+"Control","Peptococcus",0.000197537792359596
+"Control","Peptoniphilus",0.000116153654691778
+"Control","Peptostreptococcus",2.01670904388386e-05
+"Control","Phascolarctobacterium",0.00354452908143586
+"Control","Phocea",3.25977116406428e-06
+"Control","Porphyromonas",9.19489499429917e-06
+"Control","Prevotella",0.000133743134145861
+"Control","Prevotellaceae NK3B31 group",0
+"Control","Prevotellaceae UCG-003",0
+"Control","Proteus",7.85950842857206e-05
+"Control","Pseudarthrobacter",0.000111666964445239
+"Control","Pseudocitrobacter",0
+"Control","Pseudoflavonifractor",1.3288799502824e-05
+"Control","Pseudoleptotrichia",9.19489499429917e-06
+"Control","Pseudomonas",0.000701066789952242
+"Control","Ralstonia",0
+"Control","Rhodococcus",0
+"Control","Rikenellaceae RC9 gut group",2.39196300430553e-05
+"Control","Robinsoniella",0
+"Control","Romboutsia",0.000127494638873452
+"Control","Roseburia",0.0123162441809674
+"Control","Rothia",0.000344534460440066
+"Control","Ruminiclostridium",4.07471395508035e-05
+"Control","Ruminococcus",0.00504612673187895
+"Control","Ruthenibacterium",0.0010384484897996
+"Control","S5-A14a",3.32579486497273e-06
+"Control","Sarcina",0
+"Control","Schaalia",0.000228733862987667
+"Control","Segatella",0.00810503273205011
+"Control","Selenomonas",0
+"Control","Sellimonas",0.000489281364510998
+"Control","Senegalimassilia",2.12618933716047e-05
+"Control","Shuttleworthia",2.9200036443426e-05
+"Control","Slackia",0
+"Control","Solobacterium",2.94236639817573e-05
+"Control","Sphingobacterium",0
+"Control","Sphingobium",5.05963136971449e-05
+"Control","Sphingomonas",1.28413663213766e-05
+"Control","Staphylococcus",0.000404216471592743
+"Control","Stenotrophomonas",1.41313930838205e-05
+"Control","Streptococcus",0.00428654909697672
+"Control","Subdoligranulum",0
+"Control","Succiniclasticum",0.000502312230904162
+"Control","Sutterella",0.0109257828796336
+"Control","Tepidimonas",0.000127607279570306
+"Control","Terrisporobacter",0
+"Control","Thermicanus",3.28127050794067e-05
+"Control","Thomasclavelia",0.000777546747835971
+"Control","Turicibacter",0.000115022444839188
+"Control","Turicimonas",0
+"Control","Tyzzerella",6.11470457054781e-06
+"Control","UCG-002",0.0119857817047198
+"Control","UCG-003",0.00180912179308498
+"Control","UCG-004",8.86870765192096e-06
+"Control","UCG-005",0.00224157550554501
+"Control","UCG-008",0.000217934407058949
+"Control","UCG-009",4.20279431004485e-05
+"Control","Unclassified Genus (Anaerovoracaceae)",4.88965674609642e-06
+"Control","Unclassified Genus (Bacteroidetes vadinHA17)",0
+"Control","Unclassified Genus (Christensenellaceae)",0.000615107847366718
+"Control","Unclassified Genus (Coriobacteriales Incertae Sedis)",7.5294268270784e-05
+"Control","Unclassified Genus (Desulfovibrionaceae)",0.000116940413543826
+"Control","Unclassified Genus (Enterobacteriaceae)",0
+"Control","Unclassified Genus (Erysipelotrichaceae)",2.74544256534153e-05
+"Control","Unclassified Genus (Gastranaerophilaceae)",1.98759739227222e-05
+"Control","Unclassified Genus (Gemmatimonadaceae)",0
+"Control","Unclassified Genus (Lachnospiraceae)",0.0159624435346987
+"Control","Unclassified Genus (Marinifilaceae)",0
+"Control","Unclassified Genus (Microbacteriaceae)",0
+"Control","Unclassified Genus (Mitochondria)",0.0387352530884169
+"Control","Unclassified Genus (Muribaculaceae)",0.00621950175498673
+"Control","Unclassified Genus (Opitutaceae)",0
+"Control","Unclassified Genus (Oscillospiraceae)",5.93579491977473e-05
+"Control","Unclassified Genus (Paracaedibacteraceae)",4.59377871111694e-05
+"Control","Unclassified Genus (Pasteurellaceae)",3.22539027222294e-06
+"Control","Unclassified Genus (Pedosphaeraceae)",0
+"Control","Unclassified Genus (Peptococcaceae)",0.000137144220066783
+"Control","Unclassified Genus (Prevotellaceae)",0
+"Control","Unclassified Genus (Puniceicoccaceae)",0
+"Control","Unclassified Genus (Ruminococcaceae)",0.000458328792076643
+"Control","Unclassified Genus (SC-I-84)",0
+"Control","Unclassified Genus (Tannerellaceae)",0.000642749746196311
+"Control","Unclassified Genus (UCG-010)",8.54900608701441e-05
+"Control","Unclassified Genus (UCG-011)",0
+"Control","Unclassified Genus (Unknown parent)",0.0155778395299054
+"Control","Unclassified Genus (Veillonellaceae)",0
+"Control","Unclassified Genus ([Eubacterium] coprostanoligenes group)",0.00168134341840458
+"Control","Unclassified Genus (vadinBE97)",4.78392600861107e-05
+"Control","Veillonella",0.00287236464047431
+"Control","Victivallis",9.93798696136111e-06
+"Control","Zag_111",7.85813074654886e-05
+"Control","[Clostridium] innocuum group",0.000122325639327167
+"Control","[Clostridium] methylpentosum group",1.43689109657732e-05
+"Control","[Eubacterium] brachy group",6.51954232812856e-06
+"Control","[Eubacterium] eligens group",0.00178875559552506
+"Control","[Eubacterium] ruminantium group",0.000474562675114694
+"Control","[Eubacterium] siraeum group",0.00114224429130136
+"Control","[Eubacterium] sulci group",0
+"Control","[Eubacterium] ventriosum group",0.000935001797013734
+"Control","[Eubacterium] xylanophilum group",0.000860270724517912
+"Control","[Eubacterium] yurii group",0
+"Control","[Ruminococcus] gauvreauii group",0.0044668655134598
+"Control","[Ruminococcus] gnavus group",0.00937370849680568
+"Control","possible genus Sk018",0
+"Crohns","Absiella",0.000148459343852218
+"Crohns","Acidaminococcus",0.00580347198756498
+"Crohns","Acidovorax",8.27971233913702e-05
+"Crohns","Acinetobacter",0.000649774664276754
+"Crohns","Actinobacillus",2.16208300618461e-05
+"Crohns","Actinomyces",1.70035757247993e-05
+"Crohns","Acutalibacter",0.00155712522983874
+"Crohns","Agathobacter",0.00698185140839802
+"Crohns","Agathobaculum",0.000575180356992742
+"Crohns","Aggregatibacter",0.000151224198140163
+"Crohns","Akkermansia",0.0119180088222547
+"Crohns","Alistipes",0.0135316283039759
+"Crohns","Alkanindiges",5.52015211562594e-05
+"Crohns","Allisonella",9.52660120181738e-05
+"Crohns","Amedibacillus",2.52117789431222e-05
+"Crohns","Anaerobutyricum",0.00384644564093842
+"Crohns","Anaerococcus",0.000490114601566476
+"Crohns","Anaerofilum",1.64515990808853e-05
+"Crohns","Anaerofustis",1.9108608293127e-05
+"Crohns","Anaeroglobus",7.52558699578567e-06
+"Crohns","Anaeroplasma",0
+"Crohns","Anaerostipes",0.00589474171907442
+"Crohns","Anaerotignum",0
+"Crohns","Anaerotruncus",3.86792007085798e-05
+"Crohns","Anoxybacillus",2.53749930218207e-05
+"Crohns","Aquabacterium",3.02731852234565e-06
+"Crohns","Arcobacter",0
+"Crohns","Asaccharobacter",1.87500590418671e-05
+"Crohns","Bacteroides",0.284112672887973
+"Crohns","Barnesiella",0.000804842273192503
+"Crohns","Bifidobacterium",0.0014965320590471
+"Crohns","Bilophila",0.00612793210670404
+"Crohns","Blautia",0.0175680903876121
+"Crohns","Brachyspira",0
+"Crohns","Brevibacterium",0
+"Crohns","Bryocella",0
+"Crohns","Burkholderia-Caballeronia-Paraburkholderia",2.39921042337879e-05
+"Crohns","Butyribacter",0.00010199036363387
+"Crohns","Butyricicoccus",4.72720855183542e-05
+"Crohns","Butyricimonas",0.000238192968208491
+"Crohns","CAG-196",0.00178347568086898
+"Crohns","CAG-352",0.00043139580322631
+"Crohns","CAG-56",0.000312340670395351
+"Crohns","CHKCI001",0.000226121562952243
+"Crohns","Campylobacter",0.000160054489317748
+"Crohns","Candidatus Soleaferrea",7.88928616391561e-06
+"Crohns","Caproiciproducens",2.02210838500944e-05
+"Crohns","Catenibacillus",0
+"Crohns","Catenibacterium",0.000787137724354807
+"Crohns","Christensenella",4.03642469646086e-06
+"Crohns","Christensenellaceae R-7 group",0.00137606552317458
+"Crohns","Chryseobacterium",0.000241917122040073
+"Crohns","Citricoccus",0
+"Crohns","Citrobacter",0.000155634700023164
+"Crohns","Cloacibacillus",8.66231076182643e-05
+"Crohns","Cloacibacterium",0.000142781593210865
+"Crohns","Clostridioides",0
+"Crohns","Clostridium",0.00263215574364982
+"Crohns","Colidextribacter",0.00317425120181562
+"Crohns","Collinsella",0.00112080967883763
+"Crohns","Coprobacter",0.000989409411811637
+"Crohns","Coprococcus",0.0037260779491794
+"Crohns","Corynebacterium",0.00104364892333145
+"Crohns","Cuneatibacter",0
+"Crohns","Cutibacterium",1.84973915689359e-05
+"Crohns","Cytophaga",0
+"Crohns","DTU089",4.49838459034274e-05
+"Crohns","Defluviitaleaceae UCG-011",0
+"Crohns","Desulfovibrio",0.00155645370824499
+"Crohns","Dialister",0.0134111424870934
+"Crohns","Dielma",0.000144612558896931
+"Crohns","Dorea",0.0162187246105159
+"Crohns","Eggerthella",0.000139349785290437
+"Crohns","Eikenella",0.00102708699852759
+"Crohns","Eisenbergiella",0.00382898899413662
+"Crohns","Enhydrobacter",3.31881903143585e-06
+"Crohns","Enterocloster",0.0221921537979883
+"Crohns","Enterococcus",6.6843331115125e-06
+"Crohns","Epulopiscium",0.0016575124627501
+"Crohns","Erysipelotrichaceae UCG-003",0.00277899252749419
+"Crohns","Escherichia-Shigella",0.0602874114209241
+"Crohns","Eubacterium",1.86196565595985e-05
+"Crohns","Exiguobacterium",0
+"Crohns","Extibacter",0.000976747956302767
+"Crohns","Ezakiella",2.13224964880594e-05
+"Crohns","Facklamia",1.82535046728972e-05
+"Crohns","Faecalibacterium",0.096832341838994
+"Crohns","Faecalicatena",0.000219699067420779
+"Crohns","Faecalicoccus",2.61310624064783e-05
+"Crohns","Faecalimonas",0.00165886972264473
+"Crohns","Faecalitalea",0.000432242575459081
+"Crohns","Family XIII AD3011 group",0.000195128686992814
+"Crohns","Family XIII UCG-001",7.93150231109317e-05
+"Crohns","Fastidiosipila",1.2374729659752e-05
+"Crohns","Fenollaria",9.65446785339012e-05
+"Crohns","Finegoldia",8.44178660719685e-06
+"Crohns","Flavonifractor",0.00600917983450008
+"Crohns","Fournierella",4.9973680845418e-05
+"Crohns","Frisingicoccus",0.000504200131630914
+"Crohns","Fructilactobacillus",0
+"Crohns","Fusicatenibacter",0.00391326077878365
+"Crohns","Fusobacterium",0.0181753732452092
+"Crohns","GCA-900066575",0.000507350719608629
+"Crohns","GCA-900066755",4.29093984039217e-05
+"Crohns","Gallibacterium",0
+"Crohns","Gemella",0.000721827450411262
+"Crohns","Gemmiger",0.0103747450860464
+"Crohns","Gleimia",0.000210555867490174
+"Crohns","Granulicatella",0.000496316809463666
+"Crohns","HT002",0
+"Crohns","Haemophilus",0.0172524920200498
+"Crohns","Holdemanella",0.000954765651588811
+"Crohns","Holdemania",0.000236957173447397
+"Crohns","Howardella",7.77934936350778e-05
+"Crohns","Hoylesella",0.000313264173608178
+"Crohns","Hungatella",0.00137262188142326
+"Crohns","Hymenobacter",0
+"Crohns","Intestinibacter",0.000940999326207905
+"Crohns","Intestinimonas",0.00045790179943237
+"Crohns","Kallipyga",0
+"Crohns","Klebsiella",0.00158403635957016
+"Crohns","Lachnoanaerobaculum",7.09775597347143e-05
+"Crohns","Lachnoclostridium",0.0112511462779484
+"Crohns","Lachnospira",0.00281613524909918
+"Crohns","Lachnospiraceae AC2044 group",3.57990399273258e-05
+"Crohns","Lachnospiraceae FCS020 group",0.000195259724951407
+"Crohns","Lachnospiraceae ND3007 group",0.000305258900002944
+"Crohns","Lachnospiraceae NK4A136 group",0.0101355549544109
+"Crohns","Lachnospiraceae UCG-002",0
+"Crohns","Lachnospiraceae UCG-003",0
+"Crohns","Lachnospiraceae UCG-004",0.00830623401827634
+"Crohns","Lachnospiraceae UCG-009",0.00180965499263845
+"Crohns","Lachnospiraceae UCG-010",0.0074835928294921
+"Crohns","Lachnotalea",0
+"Crohns","Lacibacter",1.15648497381273e-05
+"Crohns","Lacticaseibacillus",0
+"Crohns","Lactobacillus",1.35719215563204e-05
+"Crohns","Lactococcus",0.000344077527458007
+"Crohns","Lactonifactor",1.36149956456763e-05
+"Crohns","Lancefieldella",3.97439089851678e-05
+"Crohns","Lawsonella",9.2352429743936e-05
+"Crohns","Leyella",0.00461813916889654
+"Crohns","Ligilactobacillus",0
+"Crohns","Longibaculum",0.0011058788582763
+"Crohns","Mannheimia",0.000150679852673883
+"Crohns","Marvinbryantia",0.000139679963620963
+"Crohns","Massilia",6.49067419931043e-06
+"Crohns","Massiliomicrobiota",0
+"Crohns","Massiliprevotella",0.00440712799905813
+"Crohns","Mediterraneibacter",0.0360834689593275
+"Crohns","Megamonas",0
+"Crohns","Megasphaera",0.00556887749388261
+"Crohns","Methanobrevibacter",0.000601635180871164
+"Crohns","Methylobacterium",0
+"Crohns","Micrococcus",0.000170681309279495
+"Crohns","Mitsuokella",0
+"Crohns","Mogibacterium",5.59829167885323e-06
+"Crohns","Monoglobus",0.000679050637552885
+"Crohns","Morganella",0.00151891977832289
+"Crohns","NK4A214 group",0.000243194951591018
+"Crohns","Negativibacillus",0.000665914907514963
+"Crohns","Neisseria",1.61355842728438e-05
+"Crohns","Odoribacter",0.00234253465906655
+"Crohns","Oribacterium",0.000153311529026983
+"Crohns","Oscillibacter",0.000911418400819884
+"Crohns","Oscillospira",0.000138346563582609
+"Crohns","Ottowia",0.000577484547380737
+"Crohns","Oxalobacter",1.33266319412714e-05
+"Crohns","Paenibacillus",7.19874493605529e-05
+"Crohns","Paludicola",1.91473818164679e-05
+"Crohns","Parabacteroides",0.0108653446678591
+"Crohns","Paracoccus",1.65940951571793e-05
+"Crohns","Paraprevotella",0.00154947325171703
+"Crohns","Pararhodobacter",0.000205857659519504
+"Crohns","Parasutterella",0.00735415053613294
+"Crohns","Parvimonas",0.000140345373396822
+"Crohns","Peptococcus",1.96661929646826e-05
+"Crohns","Peptoniphilus",2.33538157179637e-05
+"Crohns","Peptostreptococcus",0.000162054172014767
+"Crohns","Phascolarctobacterium",0.00353417586374264
+"Crohns","Phocea",5.65049405302991e-05
+"Crohns","Porphyromonas",0.000401011989390616
+"Crohns","Prevotella",0.000147697532091136
+"Crohns","Prevotellaceae NK3B31 group",0
+"Crohns","Prevotellaceae UCG-003",3.35926449787836e-05
+"Crohns","Proteus",6.50565222462727e-05
+"Crohns","Pseudarthrobacter",0
+"Crohns","Pseudocitrobacter",0
+"Crohns","Pseudoflavonifractor",0
+"Crohns","Pseudoleptotrichia",0.000140420757322195
+"Crohns","Pseudomonas",0.00133913820623705
+"Crohns","Ralstonia",0.000116525423728814
+"Crohns","Rhodococcus",5.04235578862445e-05
+"Crohns","Rikenellaceae RC9 gut group",1.53353263047294e-05
+"Crohns","Robinsoniella",5.94162943245556e-06
+"Crohns","Romboutsia",1.7972581299229e-05
+"Crohns","Roseburia",0.012864493640219
+"Crohns","Rothia",0.000501956651109973
+"Crohns","Ruminiclostridium",0
+"Crohns","Ruminococcus",0.00272109694091247
+"Crohns","Ruthenibacterium",0.000715445897226762
+"Crohns","S5-A14a",1.55028014474145e-05
+"Crohns","Sarcina",0
+"Crohns","Schaalia",0.00140217333546378
+"Crohns","Segatella",0.00392095771411162
+"Crohns","Selenomonas",0.000145569921095161
+"Crohns","Sellimonas",0.000464202975791572
+"Crohns","Senegalimassilia",5.05527096252359e-06
+"Crohns","Shuttleworthia",3.40692286726629e-05
+"Crohns","Slackia",2.29649581590693e-05
+"Crohns","Solobacterium",0.000143172935083441
+"Crohns","Sphingobacterium",1.29813483986209e-05
+"Crohns","Sphingobium",7.01852891633914e-05
+"Crohns","Sphingomonas",2.10816280638633e-05
+"Crohns","Staphylococcus",0.000519016428953141
+"Crohns","Stenotrophomonas",8.33099348372269e-06
+"Crohns","Streptococcus",0.00470393980112675
+"Crohns","Subdoligranulum",7.19196270506314e-05
+"Crohns","Succiniclasticum",5.84858486552091e-05
+"Crohns","Sutterella",0.0143142506175434
+"Crohns","Tepidimonas",0.000121599577120424
+"Crohns","Terrisporobacter",8.16439800607638e-05
+"Crohns","Thermicanus",0
+"Crohns","Thomasclavelia",0.00114322564507768
+"Crohns","Turicibacter",1.24521362087193e-05
+"Crohns","Turicimonas",0
+"Crohns","Tyzzerella",4.96398169674808e-05
+"Crohns","UCG-002",0.00431661634036417
+"Crohns","UCG-003",0.00145850636203884
+"Crohns","UCG-004",2.11996222226201e-05
+"Crohns","UCG-005",0.00182442381321706
+"Crohns","UCG-008",0
+"Crohns","UCG-009",2.75214264970253e-05
+"Crohns","Unclassified Genus (Anaerovoracaceae)",7.66241400992954e-05
+"Crohns","Unclassified Genus (Bacteroidetes vadinHA17)",0
+"Crohns","Unclassified Genus (Christensenellaceae)",0.000682278154948404
+"Crohns","Unclassified Genus (Coriobacteriales Incertae Sedis)",1.82535046728972e-06
+"Crohns","Unclassified Genus (Desulfovibrionaceae)",2.28456547564653e-05
+"Crohns","Unclassified Genus (Enterobacteriaceae)",9.1267523364486e-07
+"Crohns","Unclassified Genus (Erysipelotrichaceae)",6.87659537012587e-06
+"Crohns","Unclassified Genus (Gastranaerophilaceae)",0
+"Crohns","Unclassified Genus (Gemmatimonadaceae)",0
+"Crohns","Unclassified Genus (Lachnospiraceae)",0.0108200667218617
+"Crohns","Unclassified Genus (Marinifilaceae)",0
+"Crohns","Unclassified Genus (Microbacteriaceae)",0
+"Crohns","Unclassified Genus (Mitochondria)",0.0510946329786731
+"Crohns","Unclassified Genus (Muribaculaceae)",0.000429698031814505
+"Crohns","Unclassified Genus (Opitutaceae)",0.000271345875542692
+"Crohns","Unclassified Genus (Oscillospiraceae)",0.000123343542956515
+"Crohns","Unclassified Genus (Paracaedibacteraceae)",0
+"Crohns","Unclassified Genus (Pasteurellaceae)",0.000402629351113381
+"Crohns","Unclassified Genus (Pedosphaeraceae)",0
+"Crohns","Unclassified Genus (Peptococcaceae)",0.000173500368153033
+"Crohns","Unclassified Genus (Prevotellaceae)",8.72425421771775e-05
+"Crohns","Unclassified Genus (Puniceicoccaceae)",7.71040848030705e-05
+"Crohns","Unclassified Genus (Ruminococcaceae)",0.000395579068842044
+"Crohns","Unclassified Genus (SC-I-84)",0
+"Crohns","Unclassified Genus (Tannerellaceae)",0.000161765199973782
+"Crohns","Unclassified Genus (UCG-010)",0.000144547192828799
+"Crohns","Unclassified Genus (UCG-011)",0
+"Crohns","Unclassified Genus (Unknown parent)",0.0607983172087847
+"Crohns","Unclassified Genus (Veillonellaceae)",0.000387004744504692
+"Crohns","Unclassified Genus ([Eubacterium] coprostanoligenes group)",0.000467214296582424
+"Crohns","Unclassified Genus (vadinBE97)",1.01293860241485e-05
+"Crohns","Veillonella",0.00846017287048986
+"Crohns","Victivallis",1.41368652933223e-05
+"Crohns","Zag_111",3.88124199832809e-05
+"Crohns","[Clostridium] innocuum group",0.00063424982735982
+"Crohns","[Clostridium] methylpentosum group",6.11680692698596e-05
+"Crohns","[Eubacterium] brachy group",5.68258843441612e-05
+"Crohns","[Eubacterium] eligens group",0.000864446311299057
+"Crohns","[Eubacterium] ruminantium group",0.000216100687383501
+"Crohns","[Eubacterium] siraeum group",0.000259122601922547
+"Crohns","[Eubacterium] sulci group",1.49346856414613e-05
+"Crohns","[Eubacterium] ventriosum group",0.000464641528294594
+"Crohns","[Eubacterium] xylanophilum group",0.000607150050325226
+"Crohns","[Eubacterium] yurii group",0.000180084745762712
+"Crohns","[Ruminococcus] gauvreauii group",0.00074237291243963
+"Crohns","[Ruminococcus] gnavus group",0.0105363272997547
+"Crohns","possible genus Sk018",0
+"Ulcerative_colitis","Absiella",0
+"Ulcerative_colitis","Acidaminococcus",0
+"Ulcerative_colitis","Acidovorax",0
+"Ulcerative_colitis","Acinetobacter",0.000161073895339572
+"Ulcerative_colitis","Actinobacillus",0
+"Ulcerative_colitis","Actinomyces",6.52393290647854e-05
+"Ulcerative_colitis","Acutalibacter",0.00330915608107048
+"Ulcerative_colitis","Agathobacter",0.0158395407108177
+"Ulcerative_colitis","Agathobaculum",0.00164511247047565
+"Ulcerative_colitis","Aggregatibacter",0.000509610724311901
+"Ulcerative_colitis","Akkermansia",0.00736889024725607
+"Ulcerative_colitis","Alistipes",0.0158061712659445
+"Ulcerative_colitis","Alkanindiges",0
+"Ulcerative_colitis","Allisonella",3.64036141508129e-05
+"Ulcerative_colitis","Amedibacillus",7.11268684481212e-05
+"Ulcerative_colitis","Anaerobutyricum",0.00691204612987644
+"Ulcerative_colitis","Anaerococcus",0.000167137140707219
+"Ulcerative_colitis","Anaerofilum",2.93228529940824e-05
+"Ulcerative_colitis","Anaerofustis",1.81653042688465e-05
+"Ulcerative_colitis","Anaeroglobus",0
+"Ulcerative_colitis","Anaeroplasma",6.56555708751888e-05
+"Ulcerative_colitis","Anaerostipes",0.0118488121240581
+"Ulcerative_colitis","Anaerotignum",1.1649003864557e-05
+"Ulcerative_colitis","Anaerotruncus",0.000129182714160923
+"Ulcerative_colitis","Anoxybacillus",0
+"Ulcerative_colitis","Aquabacterium",0
+"Ulcerative_colitis","Arcobacter",0
+"Ulcerative_colitis","Asaccharobacter",7.03888211229e-06
+"Ulcerative_colitis","Bacteroides",0.291552861265865
+"Ulcerative_colitis","Barnesiella",0.000362637862665748
+"Ulcerative_colitis","Bifidobacterium",0.0085527244785955
+"Ulcerative_colitis","Bilophila",0.0060679690432003
+"Ulcerative_colitis","Blautia",0.0215205937178381
+"Ulcerative_colitis","Brachyspira",3.38677304699058e-05
+"Ulcerative_colitis","Brevibacterium",3.17229605020303e-05
+"Ulcerative_colitis","Bryocella",0
+"Ulcerative_colitis","Burkholderia-Caballeronia-Paraburkholderia",0
+"Ulcerative_colitis","Butyribacter",0.000118139495329447
+"Ulcerative_colitis","Butyricicoccus",2.8276775314701e-05
+"Ulcerative_colitis","Butyricimonas",0.000103078874739648
+"Ulcerative_colitis","CAG-196",0.000761878163514992
+"Ulcerative_colitis","CAG-352",0.000852434773690469
+"Ulcerative_colitis","CAG-56",0.00132283674077406
+"Ulcerative_colitis","CHKCI001",0
+"Ulcerative_colitis","Campylobacter",4.31436630048483e-05
+"Ulcerative_colitis","Candidatus Soleaferrea",2.36881097913391e-05
+"Ulcerative_colitis","Caproiciproducens",0.000116470030341014
+"Ulcerative_colitis","Catenibacillus",0
+"Ulcerative_colitis","Catenibacterium",5.39295787560603e-06
+"Ulcerative_colitis","Christensenella",2.17021595621688e-05
+"Ulcerative_colitis","Christensenellaceae R-7 group",0.00416336620887987
+"Ulcerative_colitis","Chryseobacterium",0
+"Ulcerative_colitis","Citricoccus",0.000105618926911703
+"Ulcerative_colitis","Citrobacter",0.0238789760492998
+"Ulcerative_colitis","Cloacibacillus",0.000123772288112764
+"Ulcerative_colitis","Cloacibacterium",0.000388493318547441
+"Ulcerative_colitis","Clostridioides",8.62873260096965e-05
+"Ulcerative_colitis","Clostridium",0.0035257462796649
+"Ulcerative_colitis","Colidextribacter",0.00300724319498035
+"Ulcerative_colitis","Collinsella",0.00214138770599114
+"Ulcerative_colitis","Coprobacter",0.000484420535321428
+"Ulcerative_colitis","Coprococcus",0.00969798491739342
+"Ulcerative_colitis","Corynebacterium",0.00131347164594823
+"Ulcerative_colitis","Cuneatibacter",5.05050505050505e-05
+"Ulcerative_colitis","Cutibacterium",1.09425951458648e-05
+"Ulcerative_colitis","Cytophaga",0.000105218855218855
+"Ulcerative_colitis","DTU089",2.82525729244605e-05
+"Ulcerative_colitis","Defluviitaleaceae UCG-011",0
+"Ulcerative_colitis","Desulfovibrio",0.000240594267841569
+"Ulcerative_colitis","Dialister",0.0118944085033318
+"Ulcerative_colitis","Dielma",0.000234011804717658
+"Ulcerative_colitis","Dorea",0.0224991841051541
+"Ulcerative_colitis","Eggerthella",0.000421504864541302
+"Ulcerative_colitis","Eikenella",5.99880023995201e-05
+"Ulcerative_colitis","Eisenbergiella",0.00174072512756191
+"Ulcerative_colitis","Enhydrobacter",0
+"Ulcerative_colitis","Enterocloster",0.0119176724092918
+"Ulcerative_colitis","Enterococcus",0.000829353622490518
+"Ulcerative_colitis","Epulopiscium",1.07859157512121e-05
+"Ulcerative_colitis","Erysipelotrichaceae UCG-003",0.00394896247655726
+"Ulcerative_colitis","Escherichia-Shigella",0.0225184330707759
+"Ulcerative_colitis","Eubacterium",0
+"Ulcerative_colitis","Exiguobacterium",0
+"Ulcerative_colitis","Extibacter",0.000603354116078877
+"Ulcerative_colitis","Ezakiella",0
+"Ulcerative_colitis","Facklamia",0
+"Ulcerative_colitis","Faecalibacterium",0.108896130824602
+"Ulcerative_colitis","Faecalicatena",0.000945129907910256
+"Ulcerative_colitis","Faecalicoccus",0
+"Ulcerative_colitis","Faecalimonas",0.00210058471728618
+"Ulcerative_colitis","Faecalitalea",0.000869597565761549
+"Ulcerative_colitis","Family XIII AD3011 group",0.00120806910300673
+"Ulcerative_colitis","Family XIII UCG-001",1.89472701172273e-05
+"Ulcerative_colitis","Fastidiosipila",0
+"Ulcerative_colitis","Fenollaria",5.91567209429581e-05
+"Ulcerative_colitis","Finegoldia",6.38815683611912e-05
+"Ulcerative_colitis","Flavonifractor",0.00286530387476144
+"Ulcerative_colitis","Fournierella",9.74565958792728e-05
+"Ulcerative_colitis","Frisingicoccus",0.00231944018105406
+"Ulcerative_colitis","Fructilactobacillus",0
+"Ulcerative_colitis","Fusicatenibacter",0.00697005164692852
+"Ulcerative_colitis","Fusobacterium",0.00109068516112122
+"Ulcerative_colitis","GCA-900066575",0.00109209529286121
+"Ulcerative_colitis","GCA-900066755",1.07859157512121e-05
+"Ulcerative_colitis","Gallibacterium",5.93225366316664e-05
+"Ulcerative_colitis","Gemella",0.000130085568460538
+"Ulcerative_colitis","Gemmiger",0.0145797274475081
+"Ulcerative_colitis","Gleimia",0
+"Ulcerative_colitis","Granulicatella",0.000279641553090117
+"Ulcerative_colitis","HT002",4.31436630048483e-05
+"Ulcerative_colitis","Haemophilus",0.00820179883237468
+"Ulcerative_colitis","Holdemanella",0.000421921879423642
+"Ulcerative_colitis","Holdemania",0.000346568201826382
+"Ulcerative_colitis","Howardella",0.000787866850502265
+"Ulcerative_colitis","Hoylesella",1.88753525646211e-05
+"Ulcerative_colitis","Hungatella",0.00177933466031823
+"Ulcerative_colitis","Hymenobacter",3.59623364886375e-05
+"Ulcerative_colitis","Intestinibacter",0.00131578463898724
+"Ulcerative_colitis","Intestinimonas",0.00121713227369788
+"Ulcerative_colitis","Kallipyga",8.2069463593986e-05
+"Ulcerative_colitis","Klebsiella",0.00439236653757733
+"Ulcerative_colitis","Lachnoanaerobaculum",0
+"Ulcerative_colitis","Lachnoclostridium",0.00840680341923009
+"Ulcerative_colitis","Lachnospira",0.00544725864027115
+"Ulcerative_colitis","Lachnospiraceae AC2044 group",0.000115436171990266
+"Ulcerative_colitis","Lachnospiraceae FCS020 group",0.000501982826874276
+"Ulcerative_colitis","Lachnospiraceae ND3007 group",0.000615037151542052
+"Ulcerative_colitis","Lachnospiraceae NK4A136 group",0.00617794270584517
+"Ulcerative_colitis","Lachnospiraceae UCG-002",1.45878920495988e-05
+"Ulcerative_colitis","Lachnospiraceae UCG-003",2.69647893780302e-06
+"Ulcerative_colitis","Lachnospiraceae UCG-004",0.00472952619482915
+"Ulcerative_colitis","Lachnospiraceae UCG-009",0.000168764645696542
+"Ulcerative_colitis","Lachnospiraceae UCG-010",0.00891425407178422
+"Ulcerative_colitis","Lachnotalea",0
+"Ulcerative_colitis","Lacibacter",8.6800619665084e-06
+"Ulcerative_colitis","Lacticaseibacillus",0.000272344372718105
+"Ulcerative_colitis","Lactobacillus",1.34823946890151e-05
+"Ulcerative_colitis","Lactococcus",2.61560753947837e-05
+"Ulcerative_colitis","Lactonifactor",1.90320319592738e-05
+"Ulcerative_colitis","Lancefieldella",2.14728725977767e-05
+"Ulcerative_colitis","Lawsonella",0.000141225995056608
+"Ulcerative_colitis","Leyella",0.00764764248912734
+"Ulcerative_colitis","Ligilactobacillus",0.000109409190371991
+"Ulcerative_colitis","Longibaculum",0.000128736878213831
+"Ulcerative_colitis","Mannheimia",0
+"Ulcerative_colitis","Marvinbryantia",6.04991285837911e-05
+"Ulcerative_colitis","Massilia",3.11048901330845e-05
+"Ulcerative_colitis","Massiliomicrobiota",9.66625966625967e-05
+"Ulcerative_colitis","Massiliprevotella",0.00151632659153778
+"Ulcerative_colitis","Mediterraneibacter",0.0401806155485079
+"Ulcerative_colitis","Megamonas",0
+"Ulcerative_colitis","Megasphaera",9.68340085605593e-05
+"Ulcerative_colitis","Methanobrevibacter",0.000451106041108354
+"Ulcerative_colitis","Methylobacterium",1.70192073911986e-05
+"Ulcerative_colitis","Micrococcus",2.18991021343413e-05
+"Ulcerative_colitis","Mitsuokella",0.00296689455329125
+"Ulcerative_colitis","Mogibacterium",0.000100688521208474
+"Ulcerative_colitis","Monoglobus",0.000810329388658842
+"Ulcerative_colitis","Morganella",1.11088893332445e-05
+"Ulcerative_colitis","NK4A214 group",0.000909257665286969
+"Ulcerative_colitis","Negativibacillus",0.000190183006239488
+"Ulcerative_colitis","Neisseria",5.39295787560603e-06
+"Ulcerative_colitis","Odoribacter",0.00117924694604969
+"Ulcerative_colitis","Oribacterium",2.59551495016611e-05
+"Ulcerative_colitis","Oscillibacter",0.00204401444254631
+"Ulcerative_colitis","Oscillospira",0.000167861512616098
+"Ulcerative_colitis","Ottowia",2.42683104402271e-05
+"Ulcerative_colitis","Oxalobacter",0
+"Ulcerative_colitis","Paenibacillus",8.73430943697572e-05
+"Ulcerative_colitis","Paludicola",3.48168331819558e-05
+"Ulcerative_colitis","Parabacteroides",0.0130857904571503
+"Ulcerative_colitis","Paracoccus",3.027815246358e-05
+"Ulcerative_colitis","Paraprevotella",0.000239752314285628
+"Ulcerative_colitis","Pararhodobacter",0
+"Ulcerative_colitis","Parasutterella",0.00786636276441221
+"Ulcerative_colitis","Parvimonas",7.85029934852235e-05
+"Ulcerative_colitis","Peptococcus",0.000235058644000251
+"Ulcerative_colitis","Peptoniphilus",0.000138727373604203
+"Ulcerative_colitis","Peptostreptococcus",7.45364987801471e-05
+"Ulcerative_colitis","Phascolarctobacterium",0.00791720199432998
+"Ulcerative_colitis","Phocea",1.47497925455041e-05
+"Ulcerative_colitis","Porphyromonas",0.00633615691413139
+"Ulcerative_colitis","Prevotella",0.000490767627117964
+"Ulcerative_colitis","Prevotellaceae NK3B31 group",0.004526747302274
+"Ulcerative_colitis","Prevotellaceae UCG-003",0
+"Ulcerative_colitis","Proteus",3.90000733845608e-05
+"Ulcerative_colitis","Pseudarthrobacter",0
+"Ulcerative_colitis","Pseudocitrobacter",8.21480542646576e-05
+"Ulcerative_colitis","Pseudoflavonifractor",8.88593574815306e-05
+"Ulcerative_colitis","Pseudoleptotrichia",0
+"Ulcerative_colitis","Pseudomonas",0.00155885692500312
+"Ulcerative_colitis","Ralstonia",0
+"Ulcerative_colitis","Rhodococcus",0
+"Ulcerative_colitis","Rikenellaceae RC9 gut group",0
+"Ulcerative_colitis","Robinsoniella",1.88753525646211e-05
+"Ulcerative_colitis","Romboutsia",0.00054664293063252
+"Ulcerative_colitis","Roseburia",0.0250499137429631
+"Ulcerative_colitis","Rothia",0.00047930260943343
+"Ulcerative_colitis","Ruminiclostridium",0
+"Ulcerative_colitis","Ruminococcus",0.00577128640436069
+"Ulcerative_colitis","Ruthenibacterium",0.00265681686437538
+"Ulcerative_colitis","S5-A14a",1.69844695921278e-05
+"Ulcerative_colitis","Sarcina",2.96612683158332e-05
+"Ulcerative_colitis","Schaalia",0.000308922972736431
+"Ulcerative_colitis","Segatella",0.0249618018850746
+"Ulcerative_colitis","Selenomonas",0
+"Ulcerative_colitis","Sellimonas",0.000544197488997129
+"Ulcerative_colitis","Senegalimassilia",3.99106780538894e-05
+"Ulcerative_colitis","Shuttleworthia",3.50542261914392e-05
+"Ulcerative_colitis","Slackia",7.58249993464963e-05
+"Ulcerative_colitis","Solobacterium",0
+"Ulcerative_colitis","Sphingobacterium",0
+"Ulcerative_colitis","Sphingobium",0
+"Ulcerative_colitis","Sphingomonas",0.000158238106815787
+"Ulcerative_colitis","Staphylococcus",0.000532300524681123
+"Ulcerative_colitis","Stenotrophomonas",7.35580669943704e-06
+"Ulcerative_colitis","Streptococcus",0.00234818973935292
+"Ulcerative_colitis","Subdoligranulum",0.000273070803724334
+"Ulcerative_colitis","Succiniclasticum",0.000155070607474
+"Ulcerative_colitis","Sutterella",0.00492920251057703
+"Ulcerative_colitis","Tepidimonas",8.33674012135055e-05
+"Ulcerative_colitis","Terrisporobacter",0.000217423836516016
+"Ulcerative_colitis","Thermicanus",0
+"Ulcerative_colitis","Thomasclavelia",0.00379603012384108
+"Ulcerative_colitis","Turicibacter",0.000149889470024865
+"Ulcerative_colitis","Turicimonas",2.69647893780302e-05
+"Ulcerative_colitis","Tyzzerella",0
+"Ulcerative_colitis","UCG-002",0.0133743218841771
+"Ulcerative_colitis","UCG-003",0.00201463673170818
+"Ulcerative_colitis","UCG-004",4.86263068319961e-06
+"Ulcerative_colitis","UCG-005",0.00341036601512444
+"Ulcerative_colitis","UCG-008",0.000152560672205793
+"Ulcerative_colitis","UCG-009",7.29908180929067e-05
+"Ulcerative_colitis","Unclassified Genus (Anaerovoracaceae)",9.72526136639922e-06
+"Ulcerative_colitis","Unclassified Genus (Bacteroidetes vadinHA17)",2.67376819499257e-05
+"Ulcerative_colitis","Unclassified Genus (Christensenellaceae)",0.00147890893478994
+"Ulcerative_colitis","Unclassified Genus (Coriobacteriales Incertae Sedis)",2.05785982866486e-05
+"Ulcerative_colitis","Unclassified Genus (Desulfovibrionaceae)",0
+"Ulcerative_colitis","Unclassified Genus (Enterobacteriaceae)",0.000806247202403102
+"Ulcerative_colitis","Unclassified Genus (Erysipelotrichaceae)",1.37626927728187e-05
+"Ulcerative_colitis","Unclassified Genus (Gastranaerophilaceae)",0
+"Ulcerative_colitis","Unclassified Genus (Gemmatimonadaceae)",1.78251212999504e-05
+"Ulcerative_colitis","Unclassified Genus (Lachnospiraceae)",0.0134602895683341
+"Ulcerative_colitis","Unclassified Genus (Marinifilaceae)",4.45628032498761e-05
+"Ulcerative_colitis","Unclassified Genus (Microbacteriaceae)",0.000131311141750378
+"Ulcerative_colitis","Unclassified Genus (Mitochondria)",0.0199993874515506
+"Ulcerative_colitis","Unclassified Genus (Muribaculaceae)",0.000134863476896173
+"Ulcerative_colitis","Unclassified Genus (Opitutaceae)",0
+"Ulcerative_colitis","Unclassified Genus (Oscillospiraceae)",0.000271375471618893
+"Ulcerative_colitis","Unclassified Genus (Paracaedibacteraceae)",0
+"Ulcerative_colitis","Unclassified Genus (Pasteurellaceae)",0
+"Ulcerative_colitis","Unclassified Genus (Pedosphaeraceae)",3.23577472536362e-05
+"Ulcerative_colitis","Unclassified Genus (Peptococcaceae)",9.17928561826435e-05
+"Ulcerative_colitis","Unclassified Genus (Prevotellaceae)",0.00524957181412167
+"Ulcerative_colitis","Unclassified Genus (Puniceicoccaceae)",0
+"Ulcerative_colitis","Unclassified Genus (Ruminococcaceae)",0.00141832968083809
+"Ulcerative_colitis","Unclassified Genus (SC-I-84)",1.71993783206527e-05
+"Ulcerative_colitis","Unclassified Genus (Tannerellaceae)",0.00018309482474443
+"Ulcerative_colitis","Unclassified Genus (UCG-010)",0.000245997201878033
+"Ulcerative_colitis","Unclassified Genus (UCG-011)",3.64036141508129e-05
+"Ulcerative_colitis","Unclassified Genus (Unknown parent)",0.0135439939970097
+"Ulcerative_colitis","Unclassified Genus (Veillonellaceae)",7.80765731856472e-05
+"Ulcerative_colitis","Unclassified Genus ([Eubacterium] coprostanoligenes group)",0.00416117557949334
+"Ulcerative_colitis","Unclassified Genus (vadinBE97)",1.00247611600654e-05
+"Ulcerative_colitis","Veillonella",0.00319802323627841
+"Ulcerative_colitis","Victivallis",0.000101918405127331
+"Ulcerative_colitis","Zag_111",0.000113606157293411
+"Ulcerative_colitis","[Clostridium] innocuum group",0.000700488334745644
+"Ulcerative_colitis","[Clostridium] methylpentosum group",1.18287603136883e-05
+"Ulcerative_colitis","[Eubacterium] brachy group",0.000109490066253766
+"Ulcerative_colitis","[Eubacterium] eligens group",0.00122640599480162
+"Ulcerative_colitis","[Eubacterium] ruminantium group",5.06823988169142e-05
+"Ulcerative_colitis","[Eubacterium] siraeum group",0.00324539226269403
+"Ulcerative_colitis","[Eubacterium] sulci group",6.04171197950651e-06
+"Ulcerative_colitis","[Eubacterium] ventriosum group",0.00105175232500867
+"Ulcerative_colitis","[Eubacterium] xylanophilum group",0.00204809248304672
+"Ulcerative_colitis","[Eubacterium] yurii group",0
+"Ulcerative_colitis","[Ruminococcus] gauvreauii group",0.00280583031910498
+"Ulcerative_colitis","[Ruminococcus] gnavus group",0.0103158578459086
+"Ulcerative_colitis","possible genus Sk018",0.000123222081396986

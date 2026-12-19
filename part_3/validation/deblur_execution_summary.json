@@ -1,0 +1,55 @@
+﻿{
+  "method": "Deblur",
+  "feature_type": "Deblur_ESV",
+  "dataset": "cohort_70",
+  "mode": "forward",
+  "run_type": "full_cohort",
+  "status": "COMPLETED",
+  "return_code": 0,
+  "sample_count": 70,
+  "trim_length": 230,
+  "started_at_utc": "2026-12-12T19:37:18.467813+00:00",
+  "finished_at_utc": "2026-12-12T19:44:45.004054+00:00",
+  "software": {
+    "deblur": "1.1.1",
+    "python": "3.8.20"
+  },
+  "parameters": {
+    "jobs_to_start": 4,
+    "threads_per_sample": 1,
+    "min_reads": 10,
+    "min_size": 2,
+    "mean_error": 0.005,
+    "indel_prob": 0.01,
+    "indel_max": 3
+  },
+  "aggregate_results": {
+    "all_features": 1816,
+    "reference_hit_features": 1241,
+    "reference_nonhit_features": 575,
+    "all_counts": 1547220,
+    "reference_hit_counts": 1516667,
+    "reference_nonhit_counts": 30553,
+    "samples_with_nonhit_reads": 65,
+    "samples_without_nonhit_reads": 5
+  },
+  "validation": {
+    "partition_overlap": 0,
+    "partition_missing": 0,
+    "partition_unexpected": 0,
+    "partition_valid": true,
+    "per_sample_count_valid": true
+  },
+  "validator_repair": {
+    "required": true,
+    "reason": "The original validator incorrectly required identical sample IDs in all BIOM tables. Deblur omits samples with zero reference-non-hit counts.",
+    "corrected_validation_passed": true,
+    "repaired_at_utc": "2026-12-12T20:53:39.170933+00:00"
+  },
+  "notes": [
+    "The complete BIOM table retained all 70 samples.",
+    "Five samples had zero reference-non-hit reads and were absent from that partition.",
+    "The feature type label Deblur_ESV is the downstream integration convention.",
+    "Execution was performed in a Linux/Conda environment."
+  ]
+}
