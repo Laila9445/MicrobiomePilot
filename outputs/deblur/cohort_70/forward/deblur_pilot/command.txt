@@ -1,0 +1,1 @@
+/home/nada/miniforge3/envs/deblurenv/bin/deblur workflow --seqs-fp /mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs/deblur/cohort_70/forward/staging --output-dir /mnt/c/Users/nada4/Downloads/MicrobiomePilot/outputs/deblur/cohort_70/forward/deblur_pilot -t 230 -O 4 --min-reads 10 --min-size 2 --mean-error 0.005 --indel-prob 0.01 --indel-max 3

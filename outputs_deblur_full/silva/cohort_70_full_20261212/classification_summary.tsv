@@ -1,0 +1,10 @@
+metric	value
+total_input_features	1816
+classified_features	1800
+unclassified_features	16
+classified_percent	99.12
+genus_assigned_features	1027
+genus_assigned_percent	56.55
+species_assigned_features	247
+species_assigned_percent	13.6
+minimum_bootstrap	50

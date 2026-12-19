@@ -1,0 +1,7 @@
+"model","contrast","features_in_union","ANCOM_significant","MaAsLin_significant","significant_in_both","ANCOM_only","MaAsLin_only","direction_agreement","ANCOM_robust_significant"
+"adjusted","Crohns",321,2,0,0,2,0,113,0
+"adjusted","Ulcerative_colitis",321,2,0,0,2,0,109,0
+"unadjusted_complete","Crohns",321,5,1,0,5,1,110,0
+"unadjusted_complete","Ulcerative_colitis",321,3,0,0,3,0,103,0
+"unadjusted_all","Crohns",296,6,1,0,6,1,107,0
+"unadjusted_all","Ulcerative_colitis",296,3,0,0,3,0,104,0

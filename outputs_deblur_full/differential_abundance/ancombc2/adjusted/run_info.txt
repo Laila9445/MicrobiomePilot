@@ -1,0 +1,19 @@
+Analysis: adjusted
+Formula: group + age_years + sex
+Samples before filtering: 70
+Samples analyzed: 69
+Samples excluded: 1
+Features analyzed: 1816
+Total counts: 1524498
+Prevalence cutoff: 0.1
+P-value adjustment: holm
+Group reference: Control
+Sex reference: F
+Group counts: Control=20; Crohns=31; Ulcerative_colitis=18
+Structural zeros: TRUE
+Negative lower-bound: TRUE
+Global test: TRUE
+Pairwise test: TRUE
+Dunnett test: TRUE
+ANCOMBC version: 2.16.0
+R version: R version 4.6.2 (2026-10-29)

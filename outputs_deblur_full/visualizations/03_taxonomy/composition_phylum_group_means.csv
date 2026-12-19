@@ -1,0 +1,58 @@
+"group","taxon","mean_relative_abundance"
+"Control","Acidobacteriota",2.35425049225238e-05
+"Control","Actinomycetota",0.00787076094417795
+"Control","Bacillota",0.468121225806346
+"Control","Bacteroidota",0.388021479598188
+"Control","Campylobacterota",0.00010471441085387
+"Control","Cyanobacteriota",0.00135050575111375
+"Control","Fusobacteriota",0.001530289708531
+"Control","Gemmatimonadota",0
+"Control","Methanobacteriota",0.000259384357255829
+"Control","Myxococcota",0
+"Control","Patescibacteria",0
+"Control","Pseudomonadota",0.102595883317047
+"Control","Spirochaetota",0
+"Control","Synergistota",3.37891556686278e-05
+"Control","Thermodesulfobacteriota",0.00577725979352587
+"Control","Unclassified Phylum (Bacteria)",4.88400488400488e-05
+"Control","Unclassified Phylum (Eukaryota)",0.00166586004158574
+"Control","Unclassified Phylum (Unknown parent)",0.00275444097818103
+"Control","Verrucomicrobiota",0.019842023583762
+"Crohns","Acidobacteriota",0
+"Crohns","Actinomycetota",0.00635232411238988
+"Crohns","Bacillota",0.405967460116005
+"Crohns","Bacteroidota",0.329409232236683
+"Crohns","Campylobacterota",0.000160054489317748
+"Crohns","Cyanobacteriota",0.00263688091995595
+"Crohns","Fusobacteriota",0.0183157940025314
+"Crohns","Gemmatimonadota",0
+"Crohns","Methanobacteriota",0.000601635180871164
+"Crohns","Myxococcota",0.000228102189781022
+"Crohns","Patescibacteria",0
+"Crohns","Pseudomonadota",0.210107778495381
+"Crohns","Spirochaetota",0
+"Crohns","Synergistota",8.66231076182643e-05
+"Crohns","Thermodesulfobacteriota",0.0077072314697055
+"Crohns","Unclassified Phylum (Bacteria)",0.00207271274625717
+"Crohns","Unclassified Phylum (Eukaryota)",0.00104439207301723
+"Crohns","Unclassified Phylum (Unknown parent)",0.00301905382656672
+"Crohns","Verrucomicrobiota",0.0122907250339179
+"Ulcerative_colitis","Acidobacteriota",0
+"Ulcerative_colitis","Actinomycetota",0.0138901003582088
+"Ulcerative_colitis","Bacillota",0.490562942849835
+"Ulcerative_colitis","Bacteroidota",0.374494855814909
+"Ulcerative_colitis","Campylobacterota",4.31436630048483e-05
+"Ulcerative_colitis","Cyanobacteriota",0.000956378688942494
+"Ulcerative_colitis","Fusobacteriota",0.00109068516112122
+"Ulcerative_colitis","Gemmatimonadota",1.78251212999504e-05
+"Ulcerative_colitis","Methanobacteriota",0.000451106041108354
+"Ulcerative_colitis","Myxococcota",0
+"Ulcerative_colitis","Patescibacteria",5.05050505050505e-05
+"Ulcerative_colitis","Pseudomonadota",0.101059843121931
+"Ulcerative_colitis","Spirochaetota",3.38677304699058e-05
+"Ulcerative_colitis","Synergistota",0.000123772288112764
+"Ulcerative_colitis","Thermodesulfobacteriota",0.00630856331104187
+"Ulcerative_colitis","Unclassified Phylum (Bacteria)",6.91972317339777e-05
+"Ulcerative_colitis","Unclassified Phylum (Eukaryota)",0.00089253524806835
+"Ulcerative_colitis","Unclassified Phylum (Unknown parent)",0.00244148715891046
+"Ulcerative_colitis","Verrucomicrobiota",0.0075131911607971
