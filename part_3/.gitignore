@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 outputs/
+outputs_deblur_full/
 references/*.fa
 references/*.fasta
 references/*.fa.gz

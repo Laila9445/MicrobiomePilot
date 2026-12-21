@@ -11,8 +11,9 @@ This directory contains Member 3's implementation of the microbiome analysis wor
 
 
 - `deblur/` — Deblur preparation and execution scripts.
-
+- `dada2/` — DADA2 sequence-processing runner.
 - `silva/` — SILVA taxonomy assignment.
+- `aldex2/` and `lefse/` — ALDEx2 and LEfSe differential-abundance runners.
 
 - `ancombc2/` — ANCOM-BC2 differential abundance and model comparison.
 
@@ -62,7 +63,7 @@ Expected inputs include:
 
 - A trimmed FASTQ manifest under `quality control/`.
 
-- Sample metadata at `data/sample_metadata.csv`.
+- Sample metadata at `part_4/sample_metadata.csv`.
 
 - SILVA reference databases under `references/`.
 
@@ -70,7 +71,7 @@ Expected inputs include:
 
 
 
-The metadata and sequencing-derived inputs are not included in this code-only package. Users must obtain authorized access to the required study data and reference databases separately.
+This repository currently tracks trimmed FASTQ files under `quality control/trimmed_fastq/` and sample metadata under `part_4/sample_metadata.csv`. These are research inputs, not example data; verify sharing authorization and use approved access controls. SILVA reference databases are not included and must be obtained from the documented source. The config also names `mock data/mock_manifest.csv`, which is not present in the tracked tree.
 
 
 
@@ -166,9 +167,7 @@ Consult the individual scripts and configuration files for their required argume
 
 ## Analysis and validation status
 
-
-
-The project includes completed full-cohort Deblur processing, SILVA taxonomy assignment, diversity analyses, ANCOM-BC2 and MaAsLin2 analyses, center-sensitivity analyses, and statistical method comparisons.
+This directory contains method implementations. Earlier project notes report completed full-cohort Deblur and SILVA runs and completed ANCOM-BC2/MaAsLin2 analyses, but their biological result files are not tracked in this repository tree. Verify the corresponding approved Drive outputs and execution evidence before treating those runs as independently confirmed. DADA2, ALDEx2, and LEfSe runners are present; their execution is not implied by their presence. The cross-method comparison script is available, but a consolidated benchmark result is not tracked here.
 
 
 
