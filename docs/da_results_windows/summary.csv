@@ -1,13 +1,19 @@
 denoiser,method,tested,significant,higher_in_IBD,higher_in_Control
 DADA2,ALDEx2,266,0,0,0
+DADA2,ANCOM-BC2,178,0,0,0
+DADA2,ANCOM-BC2 (no sensitivity filter),178,18,8,10
 DADA2,DESeq2,266,1,1,0
 DADA2,LinDA,266,0,0,0
 DADA2,MaAsLin2,239,0,0,0
 Mothur,ALDEx2,362,0,0,0
+Mothur,ANCOM-BC2,239,0,0,0
+Mothur,ANCOM-BC2 (no sensitivity filter),239,15,7,8
 Mothur,DESeq2,362,12,10,2
 Mothur,LinDA,362,1,0,1
 Mothur,MaAsLin2,332,1,0,1
 UNOISE3,ALDEx2,607,0,0,0
+UNOISE3,ANCOM-BC2,426,0,0,0
+UNOISE3,ANCOM-BC2 (no sensitivity filter),426,46,32,14
 UNOISE3,DESeq2,607,6,6,0
 UNOISE3,LinDA,607,1,0,1
 UNOISE3,MaAsLin2,559,0,0,0

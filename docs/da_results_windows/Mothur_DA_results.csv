@@ -192,7 +192,7 @@ Mothur,DESeq2,Otu0229,-0.0571957608648769,,False,Romboutsia,
 Mothur,DESeq2,Otu0232,1.6775406776227,,False,,
 Mothur,DESeq2,Otu0233,0.86148344347045,,False,UCG-003,
 Mothur,DESeq2,Otu0235,1.3208049919661,,False,,
-Mothur,DESeq2,Otu0236,-2.68859662820409,,False,,
+Mothur,DESeq2,Otu0236,-2.68859662820409,,False,Lachnospiraceae NK4A136 group,
 Mothur,DESeq2,Otu0238,3.23671820733455,,False,Anaerostipes,caccae
 Mothur,DESeq2,Otu0239,-1.78232051624003,,False,UCG-005,
 Mothur,DESeq2,Otu0240,1.73336581867286,,False,,
@@ -475,7 +475,7 @@ Mothur,LinDA,Otu0161,-0.629814883504339,0.777920123036742,False,Paraprevotella,
 Mothur,LinDA,Otu0194,-0.465722544467592,0.777920123036742,False,Acinetobacter,lwoffii
 Mothur,LinDA,Otu0206,-0.67181904468831,0.777920123036742,False,Clostridium,paraputrificum
 Mothur,LinDA,Otu0232,0.571482128647499,0.777920123036742,False,,
-Mothur,LinDA,Otu0236,-0.682369704796542,0.777920123036742,False,,
+Mothur,LinDA,Otu0236,-0.682369704796542,0.777920123036742,False,Lachnospiraceae NK4A136 group,
 Mothur,LinDA,Otu0244,0.622739035249893,0.777920123036742,False,Cloacibacterium,
 Mothur,LinDA,Otu0287,0.537399984213679,0.777920123036742,False,Dielma,fastidiosa
 Mothur,LinDA,Otu0309,0.477478348027744,0.777920123036742,False,Faecalibacterium,
@@ -846,7 +846,7 @@ Mothur,MaAsLin2,Otu0206,-0.559152115467602,0.772476155505304,False,Clostridium,p
 Mothur,MaAsLin2,Otu0215,0.656428508114577,0.772476155505304,False,Anaerococcus,vaginalis
 Mothur,MaAsLin2,Otu0226,0.512482024333582,0.772476155505304,False,Intestinimonas,
 Mothur,MaAsLin2,Otu0232,0.605298975340885,0.772476155505304,False,,
-Mothur,MaAsLin2,Otu0236,-0.770025797883677,0.772476155505304,False,,
+Mothur,MaAsLin2,Otu0236,-0.770025797883677,0.772476155505304,False,Lachnospiraceae NK4A136 group,
 Mothur,MaAsLin2,Otu0247,-0.536481388635435,0.772476155505304,False,Family XIII AD3011 group,
 Mothur,MaAsLin2,Otu0250,-0.470204361028946,0.772476155505304,False,,
 Mothur,MaAsLin2,Otu0280,0.597825177737479,0.772476155505304,False,Intestinimonas,butyriciproducens
@@ -1055,6 +1055,484 @@ Mothur,MaAsLin2,Otu0458,-0.0111522221946786,0.996450532776799,False,Bacteroides,
 Mothur,MaAsLin2,Otu0627,-0.00694319608987799,0.996450532776799,False,Bacteroides,
 Mothur,MaAsLin2,Otu0753,-0.0127841458954688,0.996450532776799,False,Cupriavidus,gilardii
 Mothur,MaAsLin2,Otu0868,0.00183968777575821,0.996450532776799,False,Bacillus,
+Mothur,ANCOM-BC2,Otu0001,-0.856909295301048,1.0,False,Bacteroides,vulgatus
+Mothur,ANCOM-BC2,Otu0002,-0.785669732914591,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0003,-0.566710535926118,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0004,0.521412550533466,1.0,False,Escherichia-Shigella,
+Mothur,ANCOM-BC2,Otu0005,-0.912462815020034,1.0,False,Mediterraneibacter,faecis
+Mothur,ANCOM-BC2,Otu0006,-0.657988196006515,1.0,False,Agathobacter,
+Mothur,ANCOM-BC2,Otu0007,-1.85509844056666,1.0,False,Bacteroides,massiliensis
+Mothur,ANCOM-BC2,Otu0008,0.137910979896581,1.0,False,Bacteroides,uniformis
+Mothur,ANCOM-BC2,Otu0009,-0.901958034626561,1.0,False,Akkermansia,muciniphila
+Mothur,ANCOM-BC2,Otu0010,-0.735268835953591,1.0,False,Roseburia,inulinivorans
+Mothur,ANCOM-BC2,Otu0011,-1.15603461400518,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0012,-0.804234774604709,1.0,False,Segatella,
+Mothur,ANCOM-BC2,Otu0013,-0.998919220487624,1.0,False,Anaerostipes,hadrus
+Mothur,ANCOM-BC2,Otu0014,-0.36013134356247,1.0,False,Dorea,longicatena
+Mothur,ANCOM-BC2,Otu0015,0.684811192707932,1.0,False,Fusobacterium,nucleatum
+Mothur,ANCOM-BC2,Otu0016,0.293329234514057,1.0,False,Dialister,invisus
+Mothur,ANCOM-BC2,Otu0017,-0.307988614989202,1.0,False,Blautia,
+Mothur,ANCOM-BC2,Otu0018,-0.588065663588446,1.0,False,Bacteroides,caccae
+Mothur,ANCOM-BC2,Otu0019,-0.027003109915497,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2,Otu0020,-0.272101251441088,1.0,False,[Ruminococcus] gnavus group,
+Mothur,ANCOM-BC2,Otu0021,-0.383147505455482,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2,Otu0022,0.273130280036596,1.0,False,Enterocloster,
+Mothur,ANCOM-BC2,Otu0023,-0.336990186777301,1.0,False,Parabacteroides,merdae
+Mothur,ANCOM-BC2,Otu0024,0.792145400414715,1.0,False,Lachnospiraceae UCG-004,
+Mothur,ANCOM-BC2,Otu0025,0.267753824094547,1.0,False,Parasutterella,excrementihominis
+Mothur,ANCOM-BC2,Otu0026,-0.305905510949037,1.0,False,Lachnoclostridium,
+Mothur,ANCOM-BC2,Otu0027,-1.02141766720134,1.0,False,Gemmiger,formicilis
+Mothur,ANCOM-BC2,Otu0028,-1.35099919847906,0.817447270952161,False,Sutterella,wadsworthensis
+Mothur,ANCOM-BC2,Otu0029,1.09110835671704,1.0,False,Citrobacter,
+Mothur,ANCOM-BC2,Otu0030,0.119468955710586,1.0,False,Alistipes,putredinis
+Mothur,ANCOM-BC2,Otu0032,-0.0351592594805532,1.0,False,Anaerobutyricum,
+Mothur,ANCOM-BC2,Otu0033,-0.325445316773052,1.0,False,Alistipes,
+Mothur,ANCOM-BC2,Otu0034,0.390746126262218,1.0,False,Haemophilus,
+Mothur,ANCOM-BC2,Otu0035,-0.4250552671781,1.0,False,Lachnoclostridium,edouardi
+Mothur,ANCOM-BC2,Otu0036,-0.766120116302017,1.0,False,Fusicatenibacter,saccharivorans
+Mothur,ANCOM-BC2,Otu0037,-0.286135995201341,1.0,False,Gemmiger,
+Mothur,ANCOM-BC2,Otu0039,0.190382456247567,1.0,False,Veillonella,
+Mothur,ANCOM-BC2,Otu0040,-0.548519351398153,1.0,False,Bilophila,wadsworthia
+Mothur,ANCOM-BC2,Otu0041,-0.837831680259577,1.0,False,UCG-002,
+Mothur,ANCOM-BC2,Otu0042,0.642627860828058,1.0,False,Sutterella,wadsworthensis
+Mothur,ANCOM-BC2,Otu0044,-0.295517557902016,1.0,False,Bifidobacterium,
+Mothur,ANCOM-BC2,Otu0045,-2.99157374139122,0.0006528707510482,False,,
+Mothur,ANCOM-BC2,Otu0047,1.11210190439415,0.500826766177151,False,Enterocloster,
+Mothur,ANCOM-BC2,Otu0049,-1.70193546662856,0.266377231004237,False,Megasphaera,massiliensis
+Mothur,ANCOM-BC2,Otu0050,-1.16705582451471,0.65873945324489,False,Erysipelotrichaceae UCG-003,bacterium
+Mothur,ANCOM-BC2,Otu0051,-0.0833499057085633,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0053,-0.630250042193824,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2,Otu0054,-0.0115942847232495,1.0,False,Coprococcus,comes
+Mothur,ANCOM-BC2,Otu0055,-0.617162932783414,1.0,False,Blautia,obeum
+Mothur,ANCOM-BC2,Otu0056,1.09443666434915,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2,Otu0057,0.379586972214595,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2,Otu0058,-1.64166493542348,0.0198245529769078,False,UCG-002,
+Mothur,ANCOM-BC2,Otu0059,0.991347614223189,1.0,False,,
+Mothur,ANCOM-BC2,Otu0060,-0.903657172334862,1.0,False,Blautia,massiliensis
+Mothur,ANCOM-BC2,Otu0061,0.454099434715293,1.0,False,Flavonifractor,plautii
+Mothur,ANCOM-BC2,Otu0062,0.060562801269887,1.0,False,Phascolarctobacterium,faecium
+Mothur,ANCOM-BC2,Otu0064,-0.00784629414682079,1.0,False,Lachnospiraceae NK4A136 group,bacterium
+Mothur,ANCOM-BC2,Otu0066,-0.360759325090042,1.0,False,Dorea,formicigenerans
+Mothur,ANCOM-BC2,Otu0067,-3.03390943310662,0.0136568921830703,False,,
+Mothur,ANCOM-BC2,Otu0068,3.97815961418804,3.83305896104303e-05,False,,
+Mothur,ANCOM-BC2,Otu0070,-0.787953162623257,1.0,False,Blautia,faecis
+Mothur,ANCOM-BC2,Otu0072,0.646187505671191,1.0,False,Eisenbergiella,tayi
+Mothur,ANCOM-BC2,Otu0073,-0.540504159907925,1.0,False,Ruminococcus,bromii
+Mothur,ANCOM-BC2,Otu0074,1.15608152243286,0.135524368968884,False,Lachnoclostridium,
+Mothur,ANCOM-BC2,Otu0076,-3.36240885122857,0.00959191314430127,False,,
+Mothur,ANCOM-BC2,Otu0077,-0.403848847482534,1.0,False,Roseburia,
+Mothur,ANCOM-BC2,Otu0078,-0.824642348732161,1.0,False,Coprococcus,catus
+Mothur,ANCOM-BC2,Otu0079,-0.0489297485258382,1.0,False,Odoribacter,splanchnicus
+Mothur,ANCOM-BC2,Otu0080,-0.241486294039331,1.0,False,Bacteroides,ovatus
+Mothur,ANCOM-BC2,Otu0081,-0.188296593546683,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2,Otu0082,-0.276329860671437,1.0,False,Lachnospira,pectinoschiza
+Mothur,ANCOM-BC2,Otu0084,0.83359117622392,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2,Otu0085,0.0652110193379158,1.0,False,UCG-003,
+Mothur,ANCOM-BC2,Otu0086,-0.113705164393366,1.0,False,,
+Mothur,ANCOM-BC2,Otu0089,0.247654074173354,1.0,False,Lachnospira,pectinoschiza
+Mothur,ANCOM-BC2,Otu0092,-1.47938784273709,0.87274541109804,False,,
+Mothur,ANCOM-BC2,Otu0093,0.568811376119038,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0094,-0.875093064701174,1.0,False,GCA-900066575,
+Mothur,ANCOM-BC2,Otu0096,-0.603215174778974,1.0,False,,
+Mothur,ANCOM-BC2,Otu0097,-0.341178062990388,1.0,False,,
+Mothur,ANCOM-BC2,Otu0098,-0.910540550579004,0.908960117702965,False,[Eubacterium] eligens group,
+Mothur,ANCOM-BC2,Otu0100,-0.732364139842304,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2,Otu0103,-0.651759005289432,1.0,False,Intestinibacter,bartlettii
+Mothur,ANCOM-BC2,Otu0104,-0.59306933677759,1.0,False,Agathobaculum,
+Mothur,ANCOM-BC2,Otu0105,-1.58762463983363,0.00430273856654515,False,Barnesiella,
+Mothur,ANCOM-BC2,Otu0106,0.958255250062066,1.0,False,Bacteroides,coprocola
+Mothur,ANCOM-BC2,Otu0107,-1.40021181627616,0.276933297200461,False,Lachnospiraceae ND3007 group,
+Mothur,ANCOM-BC2,Otu0108,0.610538788986574,1.0,False,Thomasclavelia,
+Mothur,ANCOM-BC2,Otu0111,0.00741147348244301,1.0,False,Parabacteroides,distasonis
+Mothur,ANCOM-BC2,Otu0112,-0.0952433074135031,1.0,False,Oscillibacter,
+Mothur,ANCOM-BC2,Otu0113,-0.212136660829874,1.0,False,Clostridium,
+Mothur,ANCOM-BC2,Otu0114,0.896003544205496,0.680001655378115,False,Desulfovibrio,piger
+Mothur,ANCOM-BC2,Otu0117,-0.411897450139351,1.0,False,Ruminococcus,bicirculans
+Mothur,ANCOM-BC2,Otu0118,-0.239781391331173,1.0,False,Ruthenibacterium,lactatiformans
+Mothur,ANCOM-BC2,Otu0119,0.068477315237877,1.0,False,[Eubacterium] xylanophilum group,
+Mothur,ANCOM-BC2,Otu0120,-0.743771897209674,1.0,False,,
+Mothur,ANCOM-BC2,Otu0121,0.44558003070203,1.0,False,UCG-002,
+Mothur,ANCOM-BC2,Otu0122,0.101531914773463,1.0,False,Faecalimonas,umbilicata
+Mothur,ANCOM-BC2,Otu0123,-0.0472778041054233,1.0,False,Clostridium,
+Mothur,ANCOM-BC2,Otu0124,0.328466563784982,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2,Otu0125,0.614648105756177,1.0,False,[Eubacterium] siraeum group,
+Mothur,ANCOM-BC2,Otu0126,-0.486650081993127,1.0,False,Bacteroides,eggerthii
+Mothur,ANCOM-BC2,Otu0128,-0.549302531366385,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2,Otu0130,-0.637446585202985,1.0,False,,
+Mothur,ANCOM-BC2,Otu0131,0.190723442644068,1.0,False,Blautia,stercoris
+Mothur,ANCOM-BC2,Otu0132,0.628523969695342,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2,Otu0133,0.0041643989992029,1.0,False,Collinsella,aerofaciens
+Mothur,ANCOM-BC2,Otu0135,-0.709243076507867,1.0,False,CAG-56,
+Mothur,ANCOM-BC2,Otu0136,0.310838102061052,1.0,False,UCG-005,
+Mothur,ANCOM-BC2,Otu0137,0.461182469058156,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2,Otu0138,1.7473375616662,0.000146649533523757,False,Frisingicoccus,
+Mothur,ANCOM-BC2,Otu0140,-0.422655044378398,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2,Otu0141,-0.164062794986501,1.0,False,,
+Mothur,ANCOM-BC2,Otu0143,-0.888957437032211,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2,Otu0145,-0.233374049753819,1.0,False,[Eubacterium] ventriosum group,
+Mothur,ANCOM-BC2,Otu0146,0.350016326386236,1.0,False,Monoglobus,
+Mothur,ANCOM-BC2,Otu0151,-0.387518578000137,1.0,False,NK4A214 group,
+Mothur,ANCOM-BC2,Otu0154,-0.0574560502898257,1.0,False,UCG-005,
+Mothur,ANCOM-BC2,Otu0155,-0.183295628552652,1.0,False,,
+Mothur,ANCOM-BC2,Otu0157,1.18268387750895,0.14230661882397,False,Ruminococcus,callidus
+Mothur,ANCOM-BC2,Otu0159,0.852072887674412,0.551597049246889,False,Lachnospiraceae UCG-009,
+Mothur,ANCOM-BC2,Otu0162,0.196525941989473,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2,Otu0164,0.697358907340272,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2,Otu0165,-0.258141142359828,1.0,False,Faecalitalea,
+Mothur,ANCOM-BC2,Otu0172,0.853788077084165,0.649950609197497,False,Eikenella,corrodens
+Mothur,ANCOM-BC2,Otu0174,0.197909975349244,1.0,False,Enterococcus,
+Mothur,ANCOM-BC2,Otu0175,-1.20381351052567,0.0321383184729244,False,Butyricimonas,
+Mothur,ANCOM-BC2,Otu0177,0.562921757597338,1.0,False,Negativibacillus,
+Mothur,ANCOM-BC2,Otu0178,0.737449116878411,1.0,False,Longibaculum,muris
+Mothur,ANCOM-BC2,Otu0179,0.527888028407912,1.0,False,[Clostridium] innocuum group,
+Mothur,ANCOM-BC2,Otu0180,1.0776426759626,0.0282507014327199,False,Megasphaera,micronuciformis
+Mothur,ANCOM-BC2,Otu0181,-0.72749886286137,1.0,False,Lachnospiraceae FCS020 group,
+Mothur,ANCOM-BC2,Otu0184,-0.429956468669677,1.0,False,UCG-005,
+Mothur,ANCOM-BC2,Otu0187,0.600886308133463,1.0,False,Faecalimonas,
+Mothur,ANCOM-BC2,Otu0188,0.408009406831936,1.0,False,,
+Mothur,ANCOM-BC2,Otu0190,0.753733802452136,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2,Otu0196,0.080995419685289,1.0,False,Intestinimonas,
+Mothur,ANCOM-BC2,Otu0197,-0.0725460467431701,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2,Otu0202,-0.267797682059358,1.0,False,Sellimonas,intestinalis
+Mothur,ANCOM-BC2,Otu0203,0.508453881052744,1.0,False,Lachnoclostridium,
+Mothur,ANCOM-BC2,Otu0204,-0.21181864996827,1.0,False,Acinetobacter,
+Mothur,ANCOM-BC2,Otu0206,-0.848630927910483,1.0,False,Clostridium,paraputrificum
+Mothur,ANCOM-BC2,Otu0212,0.120451638119565,1.0,False,Schaalia,odontolytica
+Mothur,ANCOM-BC2,Otu0215,1.44126617066605,0.00765088022798394,False,Anaerococcus,vaginalis
+Mothur,ANCOM-BC2,Otu0216,-0.0250946770879459,1.0,False,Staphylococcus,
+Mothur,ANCOM-BC2,Otu0219,0.61093236548782,1.0,False,,
+Mothur,ANCOM-BC2,Otu0222,0.398303962307614,1.0,False,Holdemania,filiformis
+Mothur,ANCOM-BC2,Otu0223,-0.32858710503074,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0225,-1.20289056691658,0.216037234398404,False,[Ruminococcus] gauvreauii group,
+Mothur,ANCOM-BC2,Otu0229,0.0507433667210163,1.0,False,Romboutsia,
+Mothur,ANCOM-BC2,Otu0231,-0.367673148675966,1.0,False,Eggerthella,lenta
+Mothur,ANCOM-BC2,Otu0233,0.943801318876728,0.0936993294831835,False,UCG-003,
+Mothur,ANCOM-BC2,Otu0234,0.594081305508369,1.0,False,Thomasclavelia,
+Mothur,ANCOM-BC2,Otu0236,-0.419988853175054,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2,Otu0239,-0.861601510960119,0.655385934600104,False,UCG-005,
+Mothur,ANCOM-BC2,Otu0241,-0.177337454314989,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2,Otu0242,0.325780081746255,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2,Otu0243,0.519476384123874,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2,Otu0247,-0.516598546853869,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2,Otu0251,0.514764397924888,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2,Otu0252,0.673416353573214,1.0,False,Gemella,
+Mothur,ANCOM-BC2,Otu0257,0.646963835319357,1.0,False,,
+Mothur,ANCOM-BC2,Otu0258,-0.343995870877091,1.0,False,,
+Mothur,ANCOM-BC2,Otu0259,0.217851908405551,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0264,0.494363503016797,1.0,False,Intestinimonas,massiliensis
+Mothur,ANCOM-BC2,Otu0271,-1.32123321636448,0.103260130631758,False,Coprococcus,eutactus
+Mothur,ANCOM-BC2,Otu0273,-0.914311892227156,0.0964252373840898,False,Alistipes,ihumii
+Mothur,ANCOM-BC2,Otu0274,-0.352807628354023,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2,Otu0278,0.657297971786561,1.0,False,,
+Mothur,ANCOM-BC2,Otu0287,1.45942479060089,0.000322057528931598,False,Dielma,fastidiosa
+Mothur,ANCOM-BC2,Otu0292,0.899259889688174,0.366271191706716,False,Butyribacter,
+Mothur,ANCOM-BC2,Otu0295,0.645314087081958,1.0,False,Peptostreptococcus,anaerobius
+Mothur,ANCOM-BC2,Otu0299,-1.07627240974064,0.0334165374236659,False,,
+Mothur,ANCOM-BC2,Otu0304,-0.0663395197599129,1.0,False,Tepidimonas,
+Mothur,ANCOM-BC2,Otu0305,-0.605495392736815,1.0,False,Parvimonas,micra
+Mothur,ANCOM-BC2,Otu0307,1.14884749133173,0.00174802553993304,False,Ottowia,
+Mothur,ANCOM-BC2,Otu0309,0.82953399225029,0.0880134676501806,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0310,0.286350770455166,1.0,False,Hungatella,
+Mothur,ANCOM-BC2,Otu0312,-0.774039684830649,0.266377231004237,False,Pseudoflavonifractor,capillosus
+Mothur,ANCOM-BC2,Otu0313,-0.562520890752826,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2,Otu0314,0.253861050039278,1.0,False,Anaerotruncus,colihominis
+Mothur,ANCOM-BC2,Otu0316,-0.486472352632324,1.0,False,Blautia,
+Mothur,ANCOM-BC2,Otu0318,-0.601778191014143,1.0,False,Agathobaculum,desmolans
+Mothur,ANCOM-BC2,Otu0319,0.914643236086043,0.263362613981231,False,,
+Mothur,ANCOM-BC2,Otu0320,0.840322939284843,1.0,False,Turicibacter,sanguinis
+Mothur,ANCOM-BC2,Otu0322,0.144060039513576,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0323,0.18502788856119,1.0,False,,
+Mothur,ANCOM-BC2,Otu0327,0.0604874410399795,1.0,False,UCG-009,
+Mothur,ANCOM-BC2,Otu0329,0.632295469051137,0.405710654314584,False,Enterocloster,
+Mothur,ANCOM-BC2,Otu0331,0.402874896146247,1.0,False,Oscillibacter,
+Mothur,ANCOM-BC2,Otu0334,-0.0850253128282699,1.0,False,Corynebacterium,
+Mothur,ANCOM-BC2,Otu0336,-0.705471878813371,1.0,False,Marvinbryantia,
+Mothur,ANCOM-BC2,Otu0342,0.879141716087971,0.0207732246734616,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2,Otu0343,-0.0302689678712215,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2,Otu0356,0.377020169841159,1.0,False,Family XIII UCG-001,
+Mothur,ANCOM-BC2,Otu0360,-0.556623342237672,1.0,False,Segatella,
+Mothur,ANCOM-BC2,Otu0365,0.42033065531927,1.0,False,Phocea,massiliensis
+Mothur,ANCOM-BC2,Otu0372,0.165525595342676,1.0,False,Peptoniphilus,
+Mothur,ANCOM-BC2,Otu0380,0.322474683582526,1.0,False,DTU089,
+Mothur,ANCOM-BC2,Otu0383,-0.297987394620951,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0393,-0.231706302715797,1.0,False,Candidatus Soleaferrea,
+Mothur,ANCOM-BC2,Otu0401,-0.419037109417028,1.0,False,,
+Mothur,ANCOM-BC2,Otu0410,-0.347496109578657,1.0,False,GCA-900066755,
+Mothur,ANCOM-BC2,Otu0416,-0.689912468585322,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2,Otu0417,0.364137212137934,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0421,-0.0514545284849591,1.0,False,Monoglobus,pectinilyticus
+Mothur,ANCOM-BC2,Otu0425,-0.043279539401912,1.0,False,,
+Mothur,ANCOM-BC2,Otu0426,-0.762112656804187,0.240789975563655,False,Asaccharobacter,
+Mothur,ANCOM-BC2,Otu0438,0.0699775370592088,1.0,False,Alistipes,
+Mothur,ANCOM-BC2,Otu0446,-0.596968855384238,1.0,False,Finegoldia,magna
+Mothur,ANCOM-BC2,Otu0452,-0.54630151606963,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2,Otu0453,0.0302917039481843,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0455,-0.306319669812804,1.0,False,Actinomyces,graevenitzii
+Mothur,ANCOM-BC2,Otu0456,0.222734189895589,1.0,False,Roseburia,
+Mothur,ANCOM-BC2,Otu0458,0.249015056642553,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0459,0.401209820081354,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0474,0.883073717624603,0.252959736883249,False,Sphingomonas,
+Mothur,ANCOM-BC2,Otu0481,0.53354848855496,1.0,False,Candidatus Soleaferrea,
+Mothur,ANCOM-BC2,Otu0482,-0.0959513463749058,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2,Otu0484,-1.08351427409845,0.000563115333487436,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0487,-0.254499773499229,1.0,False,Stenotrophomonas,
+Mothur,ANCOM-BC2,Otu0490,-0.79760224797846,1.0,False,Roseburia,
+Mothur,ANCOM-BC2,Otu0493,0.0669509870727609,1.0,False,UCG-005,
+Mothur,ANCOM-BC2,Otu0495,0.230411321480457,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0517,-0.315909199091611,1.0,False,,
+Mothur,ANCOM-BC2,Otu0527,-0.0340846251702344,1.0,False,Rothia,dentocariosa
+Mothur,ANCOM-BC2,Otu0534,0.446031189846523,1.0,False,Burkholderia-Caballeronia-Paraburkholderia,
+Mothur,ANCOM-BC2,Otu0542,-0.407010939451897,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2,Otu0556,-0.310110270675513,1.0,False,Ruminococcus,
+Mothur,ANCOM-BC2,Otu0574,-0.32010604186086,1.0,False,Anaerobutyricum,
+Mothur,ANCOM-BC2,Otu0584,-0.23523091749746,1.0,False,Defluviitaleaceae UCG-011,
+Mothur,ANCOM-BC2,Otu0585,-0.322695083343693,1.0,False,,
+Mothur,ANCOM-BC2,Otu0617,0.0101405349314932,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2,Otu0638,0.0243011734223026,1.0,False,,
+Mothur,ANCOM-BC2,Otu0655,-0.728516529904718,0.739526655714794,False,Agathobacter,
+Mothur,ANCOM-BC2,Otu0663,-0.268298191694167,1.0,False,Hydrotalea,flava
+Mothur,ANCOM-BC2,Otu0668,-0.0423534090279225,1.0,False,Yersinia,
+Mothur,ANCOM-BC2,Otu0707,0.0443488590444517,1.0,False,Gemmiger,
+Mothur,ANCOM-BC2,Otu0753,-0.209287169516343,1.0,False,Cupriavidus,gilardii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0001,-0.856909295301048,1.0,False,Bacteroides,vulgatus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0002,-0.785669732914591,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0003,-0.566710535926118,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0004,0.521412550533466,1.0,False,Escherichia-Shigella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0005,-0.912462815020034,1.0,False,Mediterraneibacter,faecis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0006,-0.657988196006515,1.0,False,Agathobacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0007,-1.85509844056666,1.0,False,Bacteroides,massiliensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0008,0.137910979896581,1.0,False,Bacteroides,uniformis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0009,-0.901958034626561,1.0,False,Akkermansia,muciniphila
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0010,-0.735268835953591,1.0,False,Roseburia,inulinivorans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0011,-1.15603461400518,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0012,-0.804234774604709,1.0,False,Segatella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0013,-0.998919220487624,1.0,False,Anaerostipes,hadrus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0014,-0.36013134356247,1.0,False,Dorea,longicatena
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0015,0.684811192707932,1.0,False,Fusobacterium,nucleatum
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0016,0.293329234514057,1.0,False,Dialister,invisus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0017,-0.307988614989202,1.0,False,Blautia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0018,-0.588065663588446,1.0,False,Bacteroides,caccae
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0019,-0.027003109915497,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0020,-0.272101251441088,1.0,False,[Ruminococcus] gnavus group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0021,-0.383147505455482,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0022,0.273130280036596,1.0,False,Enterocloster,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0023,-0.336990186777301,1.0,False,Parabacteroides,merdae
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0024,0.792145400414715,1.0,False,Lachnospiraceae UCG-004,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0025,0.267753824094547,1.0,False,Parasutterella,excrementihominis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0026,-0.305905510949037,1.0,False,Lachnoclostridium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0027,-1.02141766720134,1.0,False,Gemmiger,formicilis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0028,-1.35099919847906,0.817447270952161,False,Sutterella,wadsworthensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0029,1.09110835671704,1.0,False,Citrobacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0030,0.119468955710586,1.0,False,Alistipes,putredinis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0032,-0.0351592594805532,1.0,False,Anaerobutyricum,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0033,-0.325445316773052,1.0,False,Alistipes,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0034,0.390746126262218,1.0,False,Haemophilus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0035,-0.4250552671781,1.0,False,Lachnoclostridium,edouardi
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0036,-0.766120116302017,1.0,False,Fusicatenibacter,saccharivorans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0037,-0.286135995201341,1.0,False,Gemmiger,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0039,0.190382456247567,1.0,False,Veillonella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0040,-0.548519351398153,1.0,False,Bilophila,wadsworthia
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0041,-0.837831680259577,1.0,False,UCG-002,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0042,0.642627860828058,1.0,False,Sutterella,wadsworthensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0044,-0.295517557902016,1.0,False,Bifidobacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0045,-2.99157374139122,0.0006528707510482,True,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0047,1.11210190439415,0.500826766177151,False,Enterocloster,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0049,-1.70193546662856,0.266377231004237,False,Megasphaera,massiliensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0050,-1.16705582451471,0.65873945324489,False,Erysipelotrichaceae UCG-003,bacterium
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0051,-0.0833499057085633,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0053,-0.630250042193824,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0054,-0.0115942847232495,1.0,False,Coprococcus,comes
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0055,-0.617162932783414,1.0,False,Blautia,obeum
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0056,1.09443666434915,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0057,0.379586972214595,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0058,-1.64166493542348,0.0198245529769078,True,UCG-002,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0059,0.991347614223189,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0060,-0.903657172334862,1.0,False,Blautia,massiliensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0061,0.454099434715293,1.0,False,Flavonifractor,plautii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0062,0.060562801269887,1.0,False,Phascolarctobacterium,faecium
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0064,-0.00784629414682079,1.0,False,Lachnospiraceae NK4A136 group,bacterium
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0066,-0.360759325090042,1.0,False,Dorea,formicigenerans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0067,-3.03390943310662,0.0136568921830703,True,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0068,3.97815961418804,3.83305896104303e-05,True,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0070,-0.787953162623257,1.0,False,Blautia,faecis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0072,0.646187505671191,1.0,False,Eisenbergiella,tayi
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0073,-0.540504159907925,1.0,False,Ruminococcus,bromii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0074,1.15608152243286,0.135524368968884,False,Lachnoclostridium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0076,-3.36240885122857,0.00959191314430127,True,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0077,-0.403848847482534,1.0,False,Roseburia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0078,-0.824642348732161,1.0,False,Coprococcus,catus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0079,-0.0489297485258382,1.0,False,Odoribacter,splanchnicus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0080,-0.241486294039331,1.0,False,Bacteroides,ovatus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0081,-0.188296593546683,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0082,-0.276329860671437,1.0,False,Lachnospira,pectinoschiza
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0084,0.83359117622392,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0085,0.0652110193379158,1.0,False,UCG-003,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0086,-0.113705164393366,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0089,0.247654074173354,1.0,False,Lachnospira,pectinoschiza
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0092,-1.47938784273709,0.87274541109804,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0093,0.568811376119038,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0094,-0.875093064701174,1.0,False,GCA-900066575,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0096,-0.603215174778974,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0097,-0.341178062990388,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0098,-0.910540550579004,0.908960117702965,False,[Eubacterium] eligens group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0100,-0.732364139842304,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0103,-0.651759005289432,1.0,False,Intestinibacter,bartlettii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0104,-0.59306933677759,1.0,False,Agathobaculum,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0105,-1.58762463983363,0.00430273856654515,True,Barnesiella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0106,0.958255250062066,1.0,False,Bacteroides,coprocola
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0107,-1.40021181627616,0.276933297200461,False,Lachnospiraceae ND3007 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0108,0.610538788986574,1.0,False,Thomasclavelia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0111,0.00741147348244301,1.0,False,Parabacteroides,distasonis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0112,-0.0952433074135031,1.0,False,Oscillibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0113,-0.212136660829874,1.0,False,Clostridium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0114,0.896003544205496,0.680001655378115,False,Desulfovibrio,piger
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0117,-0.411897450139351,1.0,False,Ruminococcus,bicirculans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0118,-0.239781391331173,1.0,False,Ruthenibacterium,lactatiformans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0119,0.068477315237877,1.0,False,[Eubacterium] xylanophilum group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0120,-0.743771897209674,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0121,0.44558003070203,1.0,False,UCG-002,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0122,0.101531914773463,1.0,False,Faecalimonas,umbilicata
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0123,-0.0472778041054233,1.0,False,Clostridium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0124,0.328466563784982,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0125,0.614648105756177,1.0,False,[Eubacterium] siraeum group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0126,-0.486650081993127,1.0,False,Bacteroides,eggerthii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0128,-0.549302531366385,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0130,-0.637446585202985,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0131,0.190723442644068,1.0,False,Blautia,stercoris
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0132,0.628523969695342,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0133,0.0041643989992029,1.0,False,Collinsella,aerofaciens
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0135,-0.709243076507867,1.0,False,CAG-56,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0136,0.310838102061052,1.0,False,UCG-005,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0137,0.461182469058156,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0138,1.7473375616662,0.000146649533523757,True,Frisingicoccus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0140,-0.422655044378398,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0141,-0.164062794986501,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0143,-0.888957437032211,1.0,False,Mediterraneibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0145,-0.233374049753819,1.0,False,[Eubacterium] ventriosum group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0146,0.350016326386236,1.0,False,Monoglobus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0151,-0.387518578000137,1.0,False,NK4A214 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0154,-0.0574560502898257,1.0,False,UCG-005,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0155,-0.183295628552652,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0157,1.18268387750895,0.14230661882397,False,Ruminococcus,callidus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0159,0.852072887674412,0.551597049246889,False,Lachnospiraceae UCG-009,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0162,0.196525941989473,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0164,0.697358907340272,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0165,-0.258141142359828,1.0,False,Faecalitalea,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0172,0.853788077084165,0.649950609197497,False,Eikenella,corrodens
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0174,0.197909975349244,1.0,False,Enterococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0175,-1.20381351052567,0.0321383184729244,True,Butyricimonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0177,0.562921757597338,1.0,False,Negativibacillus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0178,0.737449116878411,1.0,False,Longibaculum,muris
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0179,0.527888028407912,1.0,False,[Clostridium] innocuum group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0180,1.0776426759626,0.0282507014327199,True,Megasphaera,micronuciformis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0181,-0.72749886286137,1.0,False,Lachnospiraceae FCS020 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0184,-0.429956468669677,1.0,False,UCG-005,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0187,0.600886308133463,1.0,False,Faecalimonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0188,0.408009406831936,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0190,0.753733802452136,1.0,False,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0196,0.080995419685289,1.0,False,Intestinimonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0197,-0.0725460467431701,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0202,-0.267797682059358,1.0,False,Sellimonas,intestinalis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0203,0.508453881052744,1.0,False,Lachnoclostridium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0204,-0.21181864996827,1.0,False,Acinetobacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0206,-0.848630927910483,1.0,False,Clostridium,paraputrificum
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0212,0.120451638119565,1.0,False,Schaalia,odontolytica
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0215,1.44126617066605,0.00765088022798394,True,Anaerococcus,vaginalis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0216,-0.0250946770879459,1.0,False,Staphylococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0219,0.61093236548782,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0222,0.398303962307614,1.0,False,Holdemania,filiformis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0223,-0.32858710503074,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0225,-1.20289056691658,0.216037234398404,False,[Ruminococcus] gauvreauii group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0229,0.0507433667210163,1.0,False,Romboutsia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0231,-0.367673148675966,1.0,False,Eggerthella,lenta
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0233,0.943801318876728,0.0936993294831835,False,UCG-003,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0234,0.594081305508369,1.0,False,Thomasclavelia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0236,-0.419988853175054,1.0,False,Lachnospiraceae NK4A136 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0239,-0.861601510960119,0.655385934600104,False,UCG-005,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0241,-0.177337454314989,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0242,0.325780081746255,1.0,False,Colidextribacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0243,0.519476384123874,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0247,-0.516598546853869,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0251,0.514764397924888,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0252,0.673416353573214,1.0,False,Gemella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0257,0.646963835319357,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0258,-0.343995870877091,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0259,0.217851908405551,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0264,0.494363503016797,1.0,False,Intestinimonas,massiliensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0271,-1.32123321636448,0.103260130631758,False,Coprococcus,eutactus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0273,-0.914311892227156,0.0964252373840898,False,Alistipes,ihumii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0274,-0.352807628354023,1.0,False,Christensenellaceae R-7 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0278,0.657297971786561,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0287,1.45942479060089,0.000322057528931598,True,Dielma,fastidiosa
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0292,0.899259889688174,0.366271191706716,False,Butyribacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0295,0.645314087081958,1.0,False,Peptostreptococcus,anaerobius
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0299,-1.07627240974064,0.0334165374236659,True,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0304,-0.0663395197599129,1.0,False,Tepidimonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0305,-0.605495392736815,1.0,False,Parvimonas,micra
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0307,1.14884749133173,0.00174802553993304,True,Ottowia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0309,0.82953399225029,0.0880134676501806,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0310,0.286350770455166,1.0,False,Hungatella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0312,-0.774039684830649,0.266377231004237,False,Pseudoflavonifractor,capillosus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0313,-0.562520890752826,1.0,False,Streptococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0314,0.253861050039278,1.0,False,Anaerotruncus,colihominis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0316,-0.486472352632324,1.0,False,Blautia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0318,-0.601778191014143,1.0,False,Agathobaculum,desmolans
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0319,0.914643236086043,0.263362613981231,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0320,0.840322939284843,1.0,False,Turicibacter,sanguinis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0322,0.144060039513576,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0323,0.18502788856119,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0327,0.0604874410399795,1.0,False,UCG-009,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0329,0.632295469051137,0.405710654314584,False,Enterocloster,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0331,0.402874896146247,1.0,False,Oscillibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0334,-0.0850253128282699,1.0,False,Corynebacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0336,-0.705471878813371,1.0,False,Marvinbryantia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0342,0.879141716087971,0.0207732246734616,True,Lachnospiraceae UCG-010,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0343,-0.0302689678712215,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0356,0.377020169841159,1.0,False,Family XIII UCG-001,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0360,-0.556623342237672,1.0,False,Segatella,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0365,0.42033065531927,1.0,False,Phocea,massiliensis
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0372,0.165525595342676,1.0,False,Peptoniphilus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0380,0.322474683582526,1.0,False,DTU089,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0383,-0.297987394620951,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0393,-0.231706302715797,1.0,False,Candidatus Soleaferrea,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0401,-0.419037109417028,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0410,-0.347496109578657,1.0,False,GCA-900066755,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0416,-0.689912468585322,1.0,False,Pseudomonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0417,0.364137212137934,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0421,-0.0514545284849591,1.0,False,Monoglobus,pectinilyticus
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0425,-0.043279539401912,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0426,-0.762112656804187,0.240789975563655,False,Asaccharobacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0438,0.0699775370592088,1.0,False,Alistipes,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0446,-0.596968855384238,1.0,False,Finegoldia,magna
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0452,-0.54630151606963,1.0,False,Family XIII AD3011 group,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0453,0.0302917039481843,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0455,-0.306319669812804,1.0,False,Actinomyces,graevenitzii
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0456,0.222734189895589,1.0,False,Roseburia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0458,0.249015056642553,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0459,0.401209820081354,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0474,0.883073717624603,0.252959736883249,False,Sphingomonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0481,0.53354848855496,1.0,False,Candidatus Soleaferrea,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0482,-0.0959513463749058,1.0,False,Acutalibacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0484,-1.08351427409845,0.000563115333487436,True,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0487,-0.254499773499229,1.0,False,Stenotrophomonas,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0490,-0.79760224797846,1.0,False,Roseburia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0493,0.0669509870727609,1.0,False,UCG-005,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0495,0.230411321480457,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0517,-0.315909199091611,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0527,-0.0340846251702344,1.0,False,Rothia,dentocariosa
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0534,0.446031189846523,1.0,False,Burkholderia-Caballeronia-Paraburkholderia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0542,-0.407010939451897,1.0,False,Faecalibacterium,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0556,-0.310110270675513,1.0,False,Ruminococcus,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0574,-0.32010604186086,1.0,False,Anaerobutyricum,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0584,-0.23523091749746,1.0,False,Defluviitaleaceae UCG-011,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0585,-0.322695083343693,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0617,0.0101405349314932,1.0,False,Bacteroides,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0638,0.0243011734223026,1.0,False,,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0655,-0.728516529904718,0.739526655714794,False,Agathobacter,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0663,-0.268298191694167,1.0,False,Hydrotalea,flava
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0668,-0.0423534090279225,1.0,False,Yersinia,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0707,0.0443488590444517,1.0,False,Gemmiger,
+Mothur,ANCOM-BC2 (no sensitivity filter),Otu0753,-0.209287169516343,1.0,False,Cupriavidus,gilardii
 Mothur,ALDEx2,Otu0001,-0.0291538935723948,1.0,False,Bacteroides,vulgatus
 Mothur,ALDEx2,Otu0002,-0.0705040631846279,1.0,False,Faecalibacterium,
 Mothur,ALDEx2,Otu0003,0.0170215871748,1.0,False,Bacteroides,
@@ -1244,7 +1722,7 @@ Mothur,ALDEx2,Otu0232,0.161564532496239,0.99491728437569,False,,
 Mothur,ALDEx2,Otu0233,0.00905539237310691,0.999488971893007,False,UCG-003,
 Mothur,ALDEx2,Otu0234,0.142732563451015,0.99972840555889,False,Thomasclavelia,
 Mothur,ALDEx2,Otu0235,0.136578813774612,0.993637300879817,False,,
-Mothur,ALDEx2,Otu0236,-0.108840972602974,0.99606129943497,False,,
+Mothur,ALDEx2,Otu0236,-0.108840972602974,0.99606129943497,False,Lachnospiraceae NK4A136 group,
 Mothur,ALDEx2,Otu0238,0.148420136800129,0.994641472338343,False,Anaerostipes,caccae
 Mothur,ALDEx2,Otu0239,-0.23621271677385,0.990682497643888,False,UCG-005,
 Mothur,ALDEx2,Otu0240,0.0369398574636083,1.0,False,,
