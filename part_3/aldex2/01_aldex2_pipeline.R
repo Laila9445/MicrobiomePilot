@@ -102,8 +102,9 @@ group_column <- "group"
 # Crohn's + UC = IBD
 # IBD vs Control
 
-ibd_labels <- c("Crohns", "UC")
+ibd_labels <- c("IBD", "Crohns", "Ulcerative_colitis", "UC", "CD")
 control_label <- "Control"
+control_labels <- c("Control", "control", "nonIBD")
 
 comparison_name <- "IBD_vs_Control"
 
@@ -153,15 +154,47 @@ random_seed <- 20261217
 
 
 # ---------------------------------------------------------------------------
-# 1.10 Output directory
+# 1.10 Output directory & CLI overrides
 # ---------------------------------------------------------------------------
-# Automatically separates the eight sequence/classifier combinations.
+# Automatically separates the eight sequence/classifier combinations, while
+# accepting CLI flags (--counts, --metadata, --taxonomy, --out, etc.) for
+# automated Stage 1 batch benchmarking.
 
-output_root <- file.path(
-  project_dir,
-  "part_3/outputs/differential_abundance/aldex2",
+cli_args <- commandArgs(trailingOnly = TRUE)
+get_cli_arg <- function(flag, default = NULL) {
+  idx <- match(flag, cli_args)
+  if (is.na(idx) || idx == length(cli_args)) default else cli_args[[idx + 1L]]
+}
+
+sequence_method <- toupper(get_cli_arg("--sequence-method", sequence_method))
+default_ftype <- switch(
   sequence_method,
-  taxonomy_classifier
+  MOTHUR = "OTU",
+  UNOISE3 = "ZOTU",
+  "ASV"
+)
+feature_type <- get_cli_arg("--feature-type", default_ftype)
+input_format <- get_cli_arg("--input-format", "FEATURES_BY_SAMPLES_CSV")
+feature_table_file <- get_cli_arg("--counts", feature_table_file)
+metadata_file <- get_cli_arg("--metadata", metadata_file)
+group_column <- get_cli_arg("--group-col", group_column)
+comparison_name <- get_cli_arg("--comparison", comparison_name)
+taxonomy_classifier <- toupper(get_cli_arg("--taxonomy-classifier", taxonomy_classifier))
+tax_cli <- get_cli_arg("--taxonomy", NULL)
+if (!is.null(tax_cli) && nzchar(tax_cli)) {
+  taxonomy_file <- tax_cli
+}
+prevalence_cutoff <- as.numeric(get_cli_arg("--prevalence", as.character(prevalence_cutoff)))
+mc_samples <- as.integer(get_cli_arg("--mc-samples", as.character(mc_samples)))
+
+output_root <- get_cli_arg(
+  "--out",
+  file.path(
+    project_dir,
+    "part_3/outputs/differential_abundance/aldex2",
+    sequence_method,
+    taxonomy_classifier
+  )
 )
 
 
@@ -213,11 +246,6 @@ if (!input_format %in% c(
   "MOTHUR_SHARED"
 )) {
   stop("Invalid input_format.")
-}
-
-if (sequence_method == "MOTHUR" &&
-    input_format != "MOTHUR_SHARED") {
-  stop("Mothur must use MOTHUR_SHARED input.")
 }
 
 if (sequence_method != "MOTHUR" &&
@@ -314,7 +342,7 @@ metadata$ALDEx2_Group[
 ] <- "IBD"
 
 metadata$ALDEx2_Group[
-  metadata[[group_column]] == control_label
+  metadata[[group_column]] %in% control_labels
 ] <- "Control"
 
 metadata <- metadata[
@@ -333,14 +361,19 @@ print(table(metadata$ALDEx2_Group))
 
 if (input_format == "FEATURES_BY_SAMPLES_CSV") {
 
-  # CSV structure:
+  # CSV or TSV structure:
   # feature_id, sample_1, sample_2, sample_3...
   #
   # First column contains feature IDs.
   # Remaining columns contain raw integer counts.
 
-  feature_data <- read.csv(
+  f_sep <- if (grepl("\\.tsv$", feature_table_file, ignore.case = TRUE)) "\t" else ","
+  feature_data <- read.table(
     feature_table_file,
+    header = TRUE,
+    sep = f_sep,
+    quote = "\"",
+    comment.char = "",
     check.names = FALSE,
     stringsAsFactors = FALSE
   )
@@ -862,8 +895,13 @@ if (!is.null(taxonomy_file)) {
     stop("Taxonomy file not found: ", taxonomy_file)
   }
 
-  taxonomy <- read.csv(
+  t_sep <- if (grepl("\\.tsv$", taxonomy_file, ignore.case = TRUE)) "\t" else ","
+  taxonomy <- read.table(
     taxonomy_file,
+    header = TRUE,
+    sep = t_sep,
+    quote = "\"",
+    comment.char = "",
     check.names = FALSE,
     stringsAsFactors = FALSE
   )

@@ -118,8 +118,9 @@ group_column <- "group"
 # Crohn's + UC = IBD
 # IBD vs Control
 
-ibd_labels <- c("Crohns", "UC")
+ibd_labels <- c("IBD", "Crohns", "Ulcerative_colitis", "UC", "CD")
 control_label <- "Control"
+control_labels <- c("Control", "control", "nonIBD")
 
 comparison_name <- "IBD_vs_Control"
 
@@ -231,15 +232,46 @@ plot_dpi <- 300
 
 
 # ---------------------------------------------------------------------------
-# 1.15 Output directory
+# 1.15 Output directory & CLI overrides
 # ---------------------------------------------------------------------------
-# Automatically separates all eight combinations.
+# Automatically separates all eight combinations, while accepting CLI flags
+# (--counts, --metadata, --taxonomy, --out, etc.) for automated benchmarking.
 
-output_root <- file.path(
-  project_dir,
-  "part_3/outputs/differential_abundance/lefse",
+cli_args <- commandArgs(trailingOnly = TRUE)
+get_cli_arg <- function(flag, default = NULL) {
+  idx <- match(flag, cli_args)
+  if (is.na(idx) || idx == length(cli_args)) default else cli_args[[idx + 1L]]
+}
+
+sequence_method <- toupper(get_cli_arg("--sequence-method", sequence_method))
+default_ftype <- switch(
   sequence_method,
-  taxonomy_classifier
+  MOTHUR = "OTU",
+  UNOISE3 = "ZOTU",
+  "ASV"
+)
+feature_type <- get_cli_arg("--feature-type", default_ftype)
+input_format <- get_cli_arg("--input-format", "FEATURES_BY_SAMPLES_CSV")
+feature_table_file <- get_cli_arg("--counts", feature_table_file)
+metadata_file <- get_cli_arg("--metadata", metadata_file)
+group_column <- get_cli_arg("--group-col", group_column)
+comparison_name <- get_cli_arg("--comparison", comparison_name)
+taxonomy_classifier <- toupper(get_cli_arg("--taxonomy-classifier", taxonomy_classifier))
+taxonomy_file <- get_cli_arg("--taxonomy", taxonomy_file)
+prevalence_cutoff <- as.numeric(get_cli_arg("--prevalence", as.character(prevalence_cutoff)))
+lda_threshold <- as.numeric(get_cli_arg("--lda-threshold", as.character(lda_threshold)))
+if ("--no-plots" %in% cli_args) {
+  generate_plots <- FALSE
+}
+
+output_root <- get_cli_arg(
+  "--out",
+  file.path(
+    project_dir,
+    "part_3/outputs/differential_abundance/lefse",
+    sequence_method,
+    taxonomy_classifier
+  )
 )
 
 
@@ -299,11 +331,6 @@ if (!input_format %in% c(
   "MOTHUR_SHARED"
 )) {
   stop("Invalid input_format.")
-}
-
-if (sequence_method == "MOTHUR" &&
-    input_format != "MOTHUR_SHARED") {
-  stop("Mothur must use MOTHUR_SHARED.")
 }
 
 if (sequence_method != "MOTHUR" &&
@@ -431,7 +458,7 @@ metadata$LEfSe_Group[
 ] <- "IBD"
 
 metadata$LEfSe_Group[
-  metadata[[group_column]] == control_label
+  metadata[[group_column]] %in% control_labels
 ] <- "Control"
 
 metadata <- metadata[
@@ -454,17 +481,22 @@ print(table(metadata$LEfSe_Group))
 
 if (input_format == "FEATURES_BY_SAMPLES_CSV") {
 
-  # Expected:
+  # Expected CSV or TSV:
   # feature_id, sample_1, sample_2, sample_3...
 
-  feature_data <- read.csv(
+  f_sep <- if (grepl("\\.tsv$", feature_table_file, ignore.case = TRUE)) "\t" else ","
+  feature_data <- read.table(
     feature_table_file,
+    header = TRUE,
+    sep = f_sep,
+    quote = "\"",
+    comment.char = "",
     check.names = FALSE,
     stringsAsFactors = FALSE
   )
 
   if (!feature_id_column %in% names(feature_data)) {
-    stop("Feature ID column is missing from feature table.")
+    names(feature_data)[1] <- feature_id_column
   }
 
   feature_ids <- trimws(
@@ -731,11 +763,20 @@ cat(
 # SECTION 10 - LOAD TAXONOMY
 # ============================================================================
 
-taxonomy <- read.delim(
+t_sep <- if (grepl("\\.csv$", taxonomy_file, ignore.case = TRUE)) "," else "\t"
+taxonomy <- read.table(
   taxonomy_file,
+  header = TRUE,
+  sep = t_sep,
+  quote = "\"",
+  comment.char = "",
   check.names = FALSE,
   stringsAsFactors = FALSE
 )
+
+if (!"Kingdom" %in% names(taxonomy) && "Domain" %in% names(taxonomy)) {
+  taxonomy$Kingdom <- taxonomy$Domain
+}
 
 if (!taxonomy_feature_id_column %in% names(taxonomy)) {
   stop("Taxonomy feature ID column is missing.")
@@ -758,10 +799,6 @@ if (anyNA(taxonomy[[taxonomy_feature_id_column]]) ||
 
 # Convert SILVA / GTDB native taxonomy columns into:
 # Kingdom, Phylum, Class, Order, Family, Genus, Species.
-#
-# TEAMMATE:
-# Adjust taxonomy_column_map in Section 1 if your native
-# taxonomy file uses different column names.
 
 standard_ranks <- names(taxonomy_column_map)
 
@@ -791,7 +828,9 @@ for (rank in standard_ranks) {
 
 }
 
-# Convert blank and unclassified assignments to NA.
+# Convert blank and bare unclassified assignments to NA, then propagate
+# <Ancestor>_unclassified across Kingdom..Genus for classified Kingdom features
+# so incomplete lower annotations do not force omission of Genus/Family clades.
 
 invalid_taxonomy_labels <- paste0(
   "^(|NA|N/A|unknown|unclassified|uncultured|",
@@ -815,6 +854,21 @@ for (rank in standard_ranks) {
       invalid_values
   ] <- NA_character_
 
+}
+
+has_k <- !is.na(taxonomy_clean$Kingdom) & nzchar(taxonomy_clean$Kingdom)
+taxonomy_clean <- taxonomy_clean[has_k, , drop = FALSE]
+clade_ranks <- intersect(c("Kingdom", "Phylum", "Class", "Order", "Family", "Genus"), standard_ranks)
+for (ri in seq_len(nrow(taxonomy_clean))) {
+  last_anc <- taxonomy_clean$Kingdom[ri]
+  for (rk in clade_ranks[-1]) {
+    val <- taxonomy_clean[[rk]][ri]
+    if (is.na(val) || !nzchar(val)) {
+      taxonomy_clean[[rk]][ri] <- paste0(last_anc, "_unclassified")
+    } else {
+      last_anc <- val
+    }
+  }
 }
 
 

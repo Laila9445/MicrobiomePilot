@@ -37,15 +37,20 @@ def count_fasta(path):
     return count
 
 
+def safe_vsearch_sample(sample_id):
+    return "".join(ch if ch.isalnum() or ch == "_" else "_" for ch in sample_id)
+
+
 def append_sample_label(source, destination, sample_id):
-    """Append FASTA records with VSEARCH-compatible sample labels."""
+    """Append FASTA records with VSEARCH-compatible alphanumeric sample labels."""
+    vlabel = safe_vsearch_sample(sample_id)
     with open(str(source), "rt") as src, open(str(destination), "a") as dst:
         for line in src:
             if line.startswith(">"):
                 header = line[1:].strip().split()[0]
                 # Replace any prior sample annotation to avoid duplicate labels.
                 header = header.split(";sample=")[0]
-                dst.write(">{0};sample={1};\n".format(header, sample_id))
+                dst.write(">{0};sample={1};\n".format(header, vlabel))
             else:
                 dst.write(line)
 
@@ -63,9 +68,11 @@ def load_samples(manifest, project_root, dataset, limit):
     if dataset == "pilot":
         rows = [r for r in rows if yes(r.get("included_in_pilot"))]
     elif dataset == "cohort_70":
-        rows = [r for r in rows if yes(r.get("metadata_match")) and yes(r.get("fastq_verified"))]
+        rows = [r for r in rows if yes(r.get("metadata_match", "Yes")) and yes(r.get("fastq_verified", "Yes"))]
+    elif dataset in ("mock_12", "all"):
+        rows = [r for r in rows if yes(r.get("fastq_verified", "Yes"))]
     else:
-        raise ValueError("dataset must be 'pilot' or 'cohort_70'")
+        raise ValueError("dataset must be 'pilot', 'cohort_70', 'mock_12', or 'all'")
 
     selected = []
     seen = set()
@@ -74,8 +81,10 @@ def load_samples(manifest, project_root, dataset, limit):
         if not sample or sample in seen:
             continue
         seen.add(sample)
-        r1 = project_root / (row.get("forward_path_or_URL") or "")
-        r2 = project_root / (row.get("reverse_path_or_URL") or "")
+        raw_r1 = row.get("forward_path_or_URL") or ""
+        raw_r2 = row.get("reverse_path_or_URL") or ""
+        r1 = Path(raw_r1) if Path(raw_r1).is_absolute() else (project_root / raw_r1)
+        r2 = Path(raw_r2) if Path(raw_r2).is_absolute() else (project_root / raw_r2)
         if not r1.is_file() or not r2.is_file():
             raise FileNotFoundError(
                 "FASTQ missing for {0}: R1={1}, R2={2}".format(sample, r1, r2)
@@ -94,7 +103,8 @@ def main():
     )
     parser.add_argument("--project-root", default=".", help="MicrobiomePilot repository root")
     parser.add_argument("--manifest", default="quality control/trimmed_fastq_manifest.csv")
-    parser.add_argument("--dataset", choices=("pilot", "cohort_70"), default="pilot")
+    parser.add_argument("--dataset", choices=("pilot", "cohort_70", "mock_12", "all"), default="pilot")
+    parser.add_argument("--out", default=None, help="Explicit output directory override")
     parser.add_argument("--limit", type=int, default=0, help="Process only first N selected samples")
     parser.add_argument("--vsearch", default="vsearch", help="VSEARCH executable")
     parser.add_argument("--threads", type=int, default=1)
@@ -102,6 +112,7 @@ def main():
     parser.add_argument("--minsize", type=int, default=8)
     parser.add_argument("--unoise-alpha", type=float, default=2.0)
     parser.add_argument("--map-id", type=float, default=0.97)
+    parser.add_argument("--keep-work", action="store_true", help="Retain temporary uncompressed FASTQs")
     parser.add_argument("--force", action="store_true", help="Replace this run's output directory")
     args = parser.parse_args()
 
@@ -112,7 +123,7 @@ def main():
     if not manifest.is_file():
         raise FileNotFoundError("Manifest not found: {0}".format(manifest))
 
-    vsearch_path = shutil.which(args.vsearch)
+    vsearch_path = shutil.which(args.vsearch) or shutil.which(args.vsearch + ".exe")
     if not vsearch_path:
         raise RuntimeError("VSEARCH executable not found: {0}".format(args.vsearch))
 
@@ -122,7 +133,7 @@ def main():
     run_name = args.dataset
     if args.limit:
         run_name += "_limit{0}".format(args.limit)
-    outdir = root / "part_4" / "results" / run_name
+    outdir = Path(args.out).resolve() if args.out else (root / "part_4" / "results" / run_name)
     if outdir.exists():
         if not args.force:
             raise RuntimeError(
@@ -232,12 +243,39 @@ def main():
         "--threads", str(args.threads)
     ], logs / "sample_abundance_mapping.log")
 
+    # Restore exact sample_id labels (e.g., Extreme_1 -> Extreme.1) and strip ;size= into clean FASTA
+    smap = {safe_vsearch_sample(s[0]): s[0] for s in samples}
+    tlines = table.read_text(encoding="utf-8").splitlines()
+    if tlines:
+        hdr = tlines[0].split("\t")
+        hdr = [hdr[0]] + [smap.get(c, c) for c in hdr[1:]]
+        tlines[0] = "\t".join(hdr)
+        table.write_text("\n".join(tlines) + "\n", encoding="utf-8")
+
+    zotus_stripped = outdir / "zotus_clean_headers.fasta"
+    with open(str(zotus_clean), "rt") as fin, open(str(zotus_stripped), "wt") as fout:
+        for ln in fin:
+            if ln.startswith(">"):
+                fout.write(">" + ln[1:].strip().split(";")[0].split()[0] + "\n")
+            else:
+                fout.write(ln)
+
     with open(str(outdir / "read_tracking.csv"), "wt", newline="") as handle:
         writer = csv.DictWriter(
             handle, fieldnames=("sample_id", "input_pairs", "merged_reads", "filtered_reads")
         )
         writer.writeheader()
         writer.writerows(tracking)
+
+    def _rel(p):
+        try:
+            return str(p.relative_to(root))
+        except ValueError:
+            return str(p)
+
+    filtered_total = count_fasta(combined)
+    if not args.keep_work and work.exists():
+        shutil.rmtree(str(work), ignore_errors=True)
 
     summary = {
         "component": "Member 4 - VSEARCH UNOISE3",
@@ -252,15 +290,16 @@ def main():
             "mapping_identity": args.map_id,
             "threads": args.threads
         },
-        "filtered_read_count": count_fasta(combined),
+        "filtered_read_count": filtered_total,
         "zotu_count_before_chimera_removal": count_fasta(zotus_raw),
         "zotu_count_after_chimera_removal": count_fasta(zotus_clean),
         "chimera_count": count_fasta(chimeras),
         "outputs": {
-            "zotu_table": str(table.relative_to(root)),
-            "zotu_sequences": str(zotus_clean.relative_to(root)),
-            "read_tracking": str((outdir / "read_tracking.csv").relative_to(root)),
-            "logs": str(logs.relative_to(root))
+            "zotu_table": _rel(table),
+            "zotu_sequences": _rel(zotus_clean),
+            "zotu_sequences_clean_headers": _rel(zotus_stripped),
+            "read_tracking": _rel(outdir / "read_tracking.csv"),
+            "logs": _rel(logs)
         }
     }
     with open(str(outdir / "run_summary.json"), "wt") as handle:

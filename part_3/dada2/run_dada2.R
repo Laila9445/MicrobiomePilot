@@ -39,29 +39,37 @@ suppressPackageStartupMessages({
 # 2. CONFIGURATION
 # ============================================================
 
+args <- commandArgs(trailingOnly = TRUE)
+get_arg <- function(flag, default = NULL) {
+  i <- match(flag, args)
+  if (is.na(i) || i == length(args)) default else args[[i + 1]]
+}
+
 PROJECT_DIR <- normalizePath(
-  ".",
+  get_arg("--project-root", "."),
   winslash = "/",
   mustWork = TRUE
 )
 
-MANIFEST_PATH <- file.path(
-  PROJECT_DIR,
-  "quality control",
-  "trimmed_fastq_manifest.csv"
+MANIFEST_PATH <- get_arg(
+  "--manifest",
+  file.path(PROJECT_DIR, "quality control", "trimmed_fastq_manifest.csv")
 )
 
-OUTPUT_DIR <- file.path(
-  PROJECT_DIR,
-  "part_3",
-  "outputs",
-  "dada2"
+DATASET_NAME <- get_arg("--dataset", "cohort_70")
+
+OUTPUT_DIR <- get_arg(
+  "--out",
+  file.path(PROJECT_DIR, "part_3", "outputs", "dada2")
 )
+
+THREADS_ARG <- suppressWarnings(as.integer(get_arg("--threads", "0")))
+MULTITHREAD_VAL <- if (!is.na(THREADS_ARG) && THREADS_ARG > 1L) THREADS_ARG else FALSE
 
 CHECKPOINT_DIR <- OUTPUT_DIR
 
 PARAMETERS <- list(
-  dataset = "cohort_70",
+  dataset = DATASET_NAME,
   method = "DADA2",
   input_type = "Previously trimmed paired-end FASTQ",
   additional_filtering = FALSE,
@@ -70,7 +78,7 @@ PARAMETERS <- list(
   merge_min_overlap = 20,
   merge_max_mismatch = 0,
   chimera_method = "consensus",
-  multithread = FALSE,
+  multithread = MULTITHREAD_VAL,
   feature_type = "ASV"
 )
 
@@ -249,8 +257,11 @@ tryCatch({
 
   manifest$sample_id <- trimws(as.character(manifest$sample_id))
 
-  if (nrow(manifest) != 70L) {
+  if (identical(DATASET_NAME, "cohort_70") && nrow(manifest) != 70L) {
     stop("Expected 70 cohort_70 samples; found ", nrow(manifest), ".")
+  }
+  if (nrow(manifest) < 1L) {
+    stop("Manifest contains zero samples.")
   }
 
   if (anyNA(manifest$sample_id) ||
@@ -303,7 +314,7 @@ tryCatch({
   }
 
   cat("Validated samples:", length(sample_names), "\n")
-  cat("All 140 paired FASTQ files exist and are non-empty.\n")
+  cat("All paired FASTQ files exist and are non-empty.\n")
 
 
   # ----------------------------------------------------------
@@ -329,27 +340,50 @@ tryCatch({
 
   cat("\n--- 4.3 ERROR LEARNING ---\n")
 
+  valid_err_model <- function(x) {
+    (is.matrix(x) && nrow(x) > 0 && ncol(x) > 0) ||
+      (is.list(x) && is.matrix(x$err_out) && nrow(x$err_out) > 0 && ncol(x$err_out) > 0)
+  }
+
+  err_fnFs <- fnFs
+  err_fnRs <- fnRs
+  if (length(sample_names) == 1L && input_forward[1] > 250000) {
+    sub_f <- file.path(OUTPUT_DIR, "_err_sub_R1.fastq.gz")
+    sub_r <- file.path(OUTPUT_DIR, "_err_sub_R2.fastq.gz")
+    sampler_f <- ShortRead::FastqSampler(fnFs[1], n = 250000L)
+    set.seed(20261221L)
+    ShortRead::writeFastq(ShortRead::yield(sampler_f), sub_f, mode = "w", compress = TRUE)
+    close(sampler_f)
+    sampler_r <- ShortRead::FastqSampler(fnRs[1], n = 250000L)
+    set.seed(20261221L)
+    ShortRead::writeFastq(ShortRead::yield(sampler_r), sub_r, mode = "w", compress = TRUE)
+    close(sampler_r)
+    err_fnFs <- sub_f
+    err_fnRs <- sub_r
+  }
+
   errF <- load_or_run(
     "forward_error_model.rds",
     "forward error model",
     function() learnErrors(
-      fnFs,
+      err_fnFs,
       nbases = PARAMETERS$error_learning_nbases,
-      multithread = FALSE
+      multithread = PARAMETERS$multithread
     ),
-    function(x) is.matrix(x) && nrow(x) > 0 && ncol(x) > 0
+    valid_err_model
   )
 
   errR <- load_or_run(
     "reverse_error_model.rds",
     "reverse error model",
     function() learnErrors(
-      fnRs,
+      err_fnRs,
       nbases = PARAMETERS$error_learning_nbases,
-      multithread = FALSE
+      multithread = PARAMETERS$multithread
     ),
-    function(x) is.matrix(x) && nrow(x) > 0 && ncol(x) > 0
+    valid_err_model
   )
+  unlink(c(file.path(OUTPUT_DIR, "_err_sub_R1.fastq.gz"), file.path(OUTPUT_DIR, "_err_sub_R2.fastq.gz")))
 
 
   # ----------------------------------------------------------
@@ -358,25 +392,25 @@ tryCatch({
 
   cat("\n--- 4.4 DEREPLICATION ---\n")
 
+  as_named_list <- function(obj, snames) {
+    if (length(snames) == 1L && !identical(class(obj)[1], "list")) {
+      obj <- list(obj)
+    }
+    names(obj) <- snames
+    obj
+  }
+
   derepFs <- load_or_run(
     "dereplicated_forward.rds",
     "forward dereplication",
-    function() {
-      x <- derepFastq(fnFs, verbose = TRUE)
-      names(x) <- sample_names
-      x
-    },
+    function() as_named_list(derepFastq(fnFs, verbose = TRUE), sample_names),
     function(x) validate_named_list(x, sample_names, "forward dereplication")
   )
 
   derepRs <- load_or_run(
     "dereplicated_reverse.rds",
     "reverse dereplication",
-    function() {
-      x <- derepFastq(fnRs, verbose = TRUE)
-      names(x) <- sample_names
-      x
-    },
+    function() as_named_list(derepFastq(fnRs, verbose = TRUE), sample_names),
     function(x) validate_named_list(x, sample_names, "reverse dereplication")
   )
 
@@ -390,24 +424,24 @@ tryCatch({
   dadaFs <- load_or_run(
     "denoised_forward.rds",
     "forward denoising",
-    function() dada(
+    function() as_named_list(dada(
       derepFs,
       err = errF,
       pool = PARAMETERS$pooling,
-      multithread = FALSE
-    ),
+      multithread = PARAMETERS$multithread
+    ), sample_names),
     function(x) validate_named_list(x, sample_names, "forward denoising")
   )
 
   dadaRs <- load_or_run(
     "denoised_reverse.rds",
     "reverse denoising",
-    function() dada(
+    function() as_named_list(dada(
       derepRs,
       err = errR,
       pool = PARAMETERS$pooling,
-      multithread = FALSE
-    ),
+      multithread = PARAMETERS$multithread
+    ), sample_names),
     function(x) validate_named_list(x, sample_names, "reverse denoising")
   )
 
@@ -421,7 +455,7 @@ tryCatch({
   mergers <- load_or_run(
     "merged_pairs.rds",
     "paired-end merging",
-    function() mergePairs(
+    function() as_named_list(mergePairs(
       dadaFs,
       derepFs,
       dadaRs,
@@ -429,7 +463,7 @@ tryCatch({
       minOverlap = PARAMETERS$merge_min_overlap,
       maxMismatch = PARAMETERS$merge_max_mismatch,
       verbose = TRUE
-    ),
+    ), sample_names),
     function(x) validate_named_list(x, sample_names, "paired-end merging")
   )
 
@@ -443,7 +477,11 @@ tryCatch({
   seqtab <- load_or_run(
     "sequence_table.rds",
     "sequence table construction",
-    function() makeSequenceTable(mergers),
+    function() {
+      st <- makeSequenceTable(mergers)
+      rownames(st) <- sample_names
+      st
+    },
     function(x) validate_sequence_table(x, sample_names)
   )
 
@@ -460,7 +498,7 @@ tryCatch({
     function() removeBimeraDenovo(
       seqtab,
       method = PARAMETERS$chimera_method,
-      multithread = FALSE,
+      multithread = PARAMETERS$multithread,
       verbose = TRUE
     ),
     function(x) validate_sequence_table(x, sample_names)
@@ -697,8 +735,11 @@ tryCatch({
   samples_processed <- nrow(seqtab_nochim)
   features_recovered <- ncol(seqtab_nochim)
 
-  if (samples_processed != 70L) {
+  if (identical(DATASET_NAME, "cohort_70") && samples_processed != 70L) {
     stop("Expected 70 samples in final output; found ", samples_processed)
+  }
+  if (samples_processed != nrow(manifest)) {
+    stop("Expected ", nrow(manifest), " samples in final output; found ", samples_processed)
   }
 
 

@@ -118,13 +118,20 @@ message("Starting DADA2 assignTaxonomy()...")
 message("Input features: ", length(ids))
 message("Minimum bootstrap: ", min_boot)
 
+threads_arg <- suppressWarnings(as.integer(get_arg("--threads", "1")))
+multithread_val <- if (.Platform$OS.type == "windows" || is.na(threads_arg) || threads_arg <= 1L) {
+  FALSE
+} else {
+  threads_arg
+}
+
 tax_result <- dada2::assignTaxonomy(
   seq_strings,
   genus_db,
   minBoot = min_boot,
   outputBootstraps = TRUE,
   tryRC = FALSE,
-  multithread = FALSE
+  multithread = multithread_val
 )
 
 if (is.null(tax_result$tax)) {
