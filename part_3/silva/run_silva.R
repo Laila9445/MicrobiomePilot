@@ -145,18 +145,19 @@ if (is.null(rownames(taxmat))) {
   stop_with("Taxonomy matrix has no feature IDs.")
 }
 
-if (!setequal(rownames(taxmat), ids)) {
-  stop_with("Taxonomy feature IDs do not match input FASTA IDs.")
+# assignTaxonomy() and addSpecies() name rows by DNA sequence, not FASTA ID.
+# Rows keep the input order, so verify that and rename after addSpecies().
+query <- unname(seq_strings)
+
+if (!identical(unname(rownames(taxmat)), query)) {
+  stop_with("Taxonomy rows do not match the input sequences.")
 }
 
-# Restore original input order explicitly.
-taxmat <- taxmat[ids, , drop = FALSE]
-
 if (!is.null(boot)) {
-  if (is.null(rownames(boot)) || !setequal(rownames(boot), ids)) {
-    stop_with("Bootstrap feature IDs do not match input FASTA IDs.")
+  if (!identical(unname(rownames(boot)), query)) {
+    stop_with("Bootstrap rows do not match the input sequences.")
   }
-  boot <- boot[ids, , drop = FALSE]
+  rownames(boot) <- ids
 }
 
 # ---- 5. Add species-level exact-match assignments ----
@@ -168,12 +169,11 @@ species_tax <- dada2::addSpecies(
   species_db
 )
 
-if (is.null(rownames(species_tax)) ||
-    !setequal(rownames(species_tax), ids)) {
-  stop_with("Species taxonomy feature IDs do not match input FASTA IDs.")
+if (!identical(unname(rownames(species_tax)), query)) {
+  stop_with("Species rows do not match the input sequences.")
 }
 
-species_tax <- species_tax[ids, , drop = FALSE]
+rownames(species_tax) <- ids
 
 ranks <- colnames(species_tax)
 

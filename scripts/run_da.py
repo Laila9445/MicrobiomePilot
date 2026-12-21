@@ -26,6 +26,8 @@ ap.add_argument("--denoisers", nargs="+", default=["DADA2", "Mothur", "Deblur", 
                 choices=["DADA2", "Mothur", "Deblur", "UNOISE3"])
 ap.add_argument("--drive", help="MicrobiomePilot Drive folder (needed for DADA2, Mothur and SILVA)")
 ap.add_argument("--rscript", default=os.environ.get("MM_RSCRIPT") or shutil.which("Rscript"))
+ap.add_argument("--only", nargs="+", choices=["gtdb", "silva", "DESeq2", "LinDA", "MaAsLin2", "ANCOM-BC2", "ALDEx2", "LEfSe"],
+                help="run only these steps and reuse earlier results for the rest")
 a = ap.parse_args()
 if not a.rscript:
     sys.exit("Rscript not found: pass --rscript <path to Rscript.exe>")
@@ -46,6 +48,9 @@ def run(den, step, cmd):
 def fresh(path):
     shutil.rmtree(path, ignore_errors=True)
     return path
+
+def wanted(step):
+    return not a.only or step in a.only
 
 def read_fasta(path):
     recs, head = {}, None
@@ -106,7 +111,10 @@ def taxonomy(den, seqs):
     pd.DataFrame({"alias_id": list(alias), "feature_id": list(alias.values())}).to_csv(idmap, index=False)
 
     gtdb = OUT / "taxonomy" / f"{den}_gtdb.tsv"
-    if shutil.which("blastn") and shutil.which("makeblastdb"):
+    if not wanted("gtdb"):
+        if gtdb.exists():
+            found["gtdb"] = gtdb
+    elif shutil.which("blastn") and shutil.which("makeblastdb"):
         if run(den, "gtdb", [sys.executable, "part_4/gtdb/classify_gtdb.py", "--fasta", fasta, "--id-map", idmap,
                              "--out", gtdb, "--blast-out", OUT / "taxonomy" / f"{den}_gtdb_blast.tsv"]):
             found["gtdb"] = gtdb
@@ -117,6 +125,10 @@ def taxonomy(den, seqs):
     if den == "Deblur":
         found["silva"] = REPO / DEBLUR_SILVA
         log_status(den, "silva", "EXISTING_VALID", "Nada's table")
+    elif not wanted("silva"):
+        previous = OUT / "taxonomy" / f"{den}_silva" / "taxonomy_silva.tsv"
+        if previous.exists():
+            found["silva"] = previous
     elif silva_db and silva_db.exists():
         odir = fresh(OUT / "taxonomy" / f"{den}_silva")
         # run_silva.R gets the real feature IDs as FASTA headers
@@ -134,15 +146,22 @@ def differential(den, counts, tax):
     d = OUT / den
     d.mkdir(parents=True, exist_ok=True)
     R, common = a.rscript, ["--counts", counts, "--metadata", META, "--prevalence", "0.10"]
+    steps = {
+        "DESeq2": ("deseq2", "IBD_vs_Control.csv", ["part_4/deseq2/run_deseq2.R", "--analysis", "unadjusted"]),
+        "LinDA": ("linda", "groupIBD.csv", ["part_4/linda/run_linda.R", "--analysis", "unadjusted"]),
+        "MaAsLin2": ("maaslin2", "maaslin2_results_with_original_ids.tsv", ["part_3/maaslin2/run_maaslin2.R", "--analysis", "unadjusted_all"]),
+        "ANCOM-BC2": ("ancombc2", "ancombc2_main_results.csv", ["part_3/ancombc2/run_ancombc2.R", "--analysis", "unadjusted_all", "--p-adjust", "holm"]),
+        "ALDEx2": ("aldex2", "native_results/aldex2_native_tests.csv", ["part_3/aldex2/01_aldex2_pipeline.R",
+                   "--sequence-method", den.upper(), "--feature-type", "OTU" if den == "Mothur" else "ASV",
+                   "--input-format", "FEATURES_BY_SAMPLES_CSV"]),
+    }
     ok = {}
-    ok["DESeq2"] = run(den, "DESeq2", [R, "part_4/deseq2/run_deseq2.R", *common, "--out", fresh(d / "deseq2"), "--analysis", "unadjusted"])
-    ok["LinDA"] = run(den, "LinDA", [R, "part_4/linda/run_linda.R", *common, "--out", fresh(d / "linda"), "--analysis", "unadjusted"])
-    ok["MaAsLin2"] = run(den, "MaAsLin2", [R, "part_3/maaslin2/run_maaslin2.R", *common, "--out", fresh(d / "maaslin2"), "--analysis", "unadjusted_all"])
-    ok["ANCOM-BC2"] = run(den, "ANCOM-BC2", [R, "part_3/ancombc2/run_ancombc2.R", *common, "--out", fresh(d / "ancombc2"), "--analysis", "unadjusted_all", "--p-adjust", "holm"])
-    ok["ALDEx2"] = run(den, "ALDEx2", [R, "part_3/aldex2/01_aldex2_pipeline.R", *common, "--out", fresh(d / "aldex2"),
-                       "--sequence-method", den.upper(), "--feature-type", "OTU" if den == "Mothur" else "ASV",
-                       "--input-format", "FEATURES_BY_SAMPLES_CSV"])
-    for db, path in tax.items():
+    for name, (folder, result, script) in steps.items():
+        if wanted(name):
+            ok[name] = run(den, name, [R, script[0], *common, "--out", fresh(d / folder), *script[1:]])
+        else:
+            ok[name] = (d / folder / result).exists()
+    for db, path in (tax.items() if wanted("LEfSe") else []):
         run(den, f"LEfSe_{db}", [R, "part_3/lefse/LEfSe.R", *common, "--out", fresh(d / f"lefse_{db}"),
             "--sequence-method", den.upper(), "--input-format", "FEATURES_BY_SAMPLES_CSV",
             "--taxonomy-classifier", db.upper(), "--taxonomy", path, "--lda-threshold", "2.0", "--no-plots"])
