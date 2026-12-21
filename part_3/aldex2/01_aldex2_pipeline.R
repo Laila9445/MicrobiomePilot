@@ -282,8 +282,9 @@ dir.create(
 
 log_file <- file.path(output_root, "execution.log")
 
-sink(log_file, split = TRUE)
-sink(log_file, type = "message", append = TRUE)
+log_con <- file(log_file, open = "wt")
+sink(log_con, split = TRUE)
+sink(log_con, type = "message")
 
 cat("\n============================================\n")
 cat("MICROBIOME MULTIVERSE - ALDEx2\n")
@@ -688,7 +689,7 @@ cat("\nStarting ALDEx2 CLR transformation...\n")
 
 aldex_clr <- ALDEx2::aldex.clr(
   reads = count_matrix,
-  conditions = conditions,
+  conds = as.character(conditions),
   mc.samples = mc_samples,
   denom = denominator,
   verbose = TRUE
@@ -1136,3 +1137,4 @@ cat("============================================\n")
 
 sink(type = "message")
 sink()
+close(log_con)
