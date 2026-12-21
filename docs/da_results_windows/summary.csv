@@ -5,6 +5,12 @@ DADA2,ANCOM-BC2 (no sensitivity filter),178,18,8,10
 DADA2,DESeq2,266,1,1,0
 DADA2,LinDA,266,0,0,0
 DADA2,MaAsLin2,239,0,0,0
+Deblur,ALDEx2,321,0,0,0
+Deblur,ANCOM-BC2,225,0,0,0
+Deblur,ANCOM-BC2 (no sensitivity filter),225,27,23,4
+Deblur,DESeq2,321,0,0,0
+Deblur,LinDA,321,1,0,1
+Deblur,MaAsLin2,296,0,0,0
 Mothur,ALDEx2,362,0,0,0
 Mothur,ANCOM-BC2,239,0,0,0
 Mothur,ANCOM-BC2 (no sensitivity filter),239,15,7,8

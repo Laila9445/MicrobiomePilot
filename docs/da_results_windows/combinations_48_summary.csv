@@ -1,0 +1,49 @@
+sequence_method,taxonomy,da_method,tested,significant,higher_in_IBD,higher_in_Control,tested_with_genus,significant_genera
+DADA2,SILVA,ALDEx2,266.0,0,0,0,234.0,
+DADA2,SILVA,ANCOM-BC2,178.0,0,0,0,162.0,
+DADA2,SILVA,DESeq2,266.0,1,1,0,234.0,Enterocloster
+DADA2,SILVA,LinDA,266.0,0,0,0,234.0,
+DADA2,SILVA,MaAsLin2,239.0,0,0,0,213.0,
+DADA2,SILVA,LEfSe,,10,5,5,,Dielma;Fusicatenibacter;GCA-900066575;Hungatella;Lachnospiraceae ND3007 group;Marvinbryantia;Romboutsia;Ruminococcus;UCG-002;[Clostridium] innocuum group
+DADA2,GTDB,ALDEx2,266.0,0,0,0,253.0,
+DADA2,GTDB,ANCOM-BC2,178.0,0,0,0,174.0,
+DADA2,GTDB,DESeq2,266.0,1,1,0,253.0,Brotaphodocola
+DADA2,GTDB,LinDA,266.0,0,0,0,253.0,
+DADA2,GTDB,MaAsLin2,239.0,0,0,0,227.0,
+DADA2,GTDB,LEfSe,,10,5,5,,Anthropogastromicrobium;CAXXOK01;Clostridium_AQ;Dielma;Fusicatenibacter;Gemmiger;Hominiventricola;Hungatella;Laedolimicola;Vescimonas
+Mothur,SILVA,ALDEx2,362.0,0,0,0,309.0,
+Mothur,SILVA,ANCOM-BC2,239.0,0,0,0,213.0,
+Mothur,SILVA,DESeq2,362.0,12,10,2,309.0,Acidaminococcus;Anaerostipes;Citrobacter;Enterocloster;Fusobacterium;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;Massiliprevotella;Sutterella
+Mothur,SILVA,LinDA,362.0,1,0,1,309.0,Lachnospiraceae ND3007 group
+Mothur,SILVA,MaAsLin2,332.0,1,0,1,285.0,Lachnospiraceae ND3007 group
+Mothur,SILVA,LEfSe,,20,6,14,,Akkermansia;Bifidobacterium;Christensenellaceae R-7 group;Fusicatenibacter;GCA-900066575;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;Lachnospiraceae_unclassified;NK4A214 group;Oscillospira;Solobacterium;[Clostridium] innocuum group;[Eubacterium] eligens group;[Ruminococcus] gauvreauii group
+Mothur,GTDB,ALDEx2,362.0,0,0,0,335.0,
+Mothur,GTDB,ANCOM-BC2,239.0,0,0,0,231.0,
+Mothur,GTDB,DESeq2,362.0,12,10,2,335.0,Acidaminococcus;Anaerostipes;Anthropogastromicrobium;Citrobacter_D;Enterocloster;Fusobacterium;Sutterella
+Mothur,GTDB,LinDA,362.0,1,0,1,335.0,Anthropogastromicrobium
+Mothur,GTDB,MaAsLin2,332.0,1,0,1,312.0,Anthropogastromicrobium
+Mothur,GTDB,LEfSe,,14,6,8,,Anthropogastromicrobium;Bifidobacterium;Bulleidia;Butyribacter;CAG-1024;CAMUXE01;Clostridium_AQ;Diplocloster;Fusicatenibacter;Hominiventricola;Laedolimicola;Oliverpabstia
+Deblur,SILVA,ALDEx2,321.0,0,0,0,267.0,
+Deblur,SILVA,ANCOM-BC2,225.0,0,0,0,187.0,
+Deblur,SILVA,DESeq2,321.0,0,0,0,267.0,
+Deblur,SILVA,LinDA,321.0,1,0,1,267.0,Lachnospiraceae ND3007 group
+Deblur,SILVA,MaAsLin2,296.0,0,0,0,247.0,
+Deblur,SILVA,LEfSe,,19,8,11,,Akkermansia;Clostridium;Corynebacterium;Fusicatenibacter;GCA-900066575;Hungatella;Lachnospiraceae ND3007 group;Marvinbryantia;NK4A214 group;UCG-002;Veillonellales-Selenomonadales_unclassified;[Clostridium] innocuum group
+Deblur,GTDB,ALDEx2,321.0,0,0,0,298.0,
+Deblur,GTDB,ANCOM-BC2,225.0,0,0,0,207.0,
+Deblur,GTDB,DESeq2,321.0,0,0,0,298.0,
+Deblur,GTDB,LinDA,321.0,1,0,1,298.0,Anthropogastromicrobium
+Deblur,GTDB,MaAsLin2,296.0,0,0,0,274.0,
+Deblur,GTDB,LEfSe,,21,13,8,,Anthropogastromicrobium;CAG-1024;CAXXOK01;Clostridium_AQ;Corynebacterium;Cuneatibacter;Fusicatenibacter;Gemmiger;Hominiventricola;Hungatella;Laedolimicola;Otoolea;Selenobaculum
+UNOISE3,SILVA,ALDEx2,607.0,0,0,0,544.0,
+UNOISE3,SILVA,ANCOM-BC2,426.0,0,0,0,382.0,
+UNOISE3,SILVA,DESeq2,607.0,6,6,0,544.0,Acidaminococcus;Citrobacter;Enterocloster;Fusobacterium;Lachnospiraceae UCG-009
+UNOISE3,SILVA,LinDA,607.0,1,0,1,544.0,Lachnospiraceae ND3007 group
+UNOISE3,SILVA,MaAsLin2,559.0,0,0,0,502.0,
+UNOISE3,SILVA,LEfSe,,17,9,8,,Bifidobacterium;Citrobacter;Fusicatenibacter;GCA-900066575;GCA-900066755;Hungatella;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;NK4A214 group;Selenomonadaceae_unclassified;Solobacterium;Sphingomonas;[Clostridium] innocuum group;[Eubacterium] eligens group
+UNOISE3,GTDB,ALDEx2,607.0,0,0,0,594.0,
+UNOISE3,GTDB,ANCOM-BC2,426.0,0,0,0,418.0,
+UNOISE3,GTDB,DESeq2,607.0,6,6,0,594.0,Acidaminococcus;Citrobacter_D;Enterocloster;Fusobacterium
+UNOISE3,GTDB,LinDA,607.0,1,0,1,594.0,Anthropogastromicrobium
+UNOISE3,GTDB,MaAsLin2,559.0,0,0,0,547.0,
+UNOISE3,GTDB,LEfSe,,19,8,11,,Anthropogastromicrobium;Bifidobacterium;Bulleidia;CAG-1024;Citrobacter_D;Clostridium_AQ;Coprococcus;Fusicatenibacter;Hominiventricola;Hungatella;JAZOXB01;Laedolimicola;Selenobaculum;Sphingomonas
