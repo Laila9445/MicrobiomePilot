@@ -25,7 +25,7 @@ taxonomy_file <- file.path(
   "taxonomy_silva.tsv"
 )
 
-metadata_file <- "data/sample_metadata.csv"
+metadata_file <- "part_4/sample_metadata.csv"
 
 counts_df <- read.delim(
   count_file,

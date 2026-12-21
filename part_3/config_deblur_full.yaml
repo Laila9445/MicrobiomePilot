@@ -1,7 +1,7 @@
 project_root: ".."
 inputs:
   manifest: "quality control/trimmed_fastq_manifest.csv"
-  metadata: "data/sample_metadata.csv"
+  metadata: "part_4/sample_metadata.csv"
   mock_manifest: "mock data/mock_manifest.csv"
   mock_expected_fasta: "mock data/source/expected-sequences.fasta"
   mock_taxonomy: "mock data/source/taxonomy.tsv"

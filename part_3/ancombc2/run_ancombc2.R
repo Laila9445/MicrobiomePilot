@@ -21,8 +21,8 @@ if (is.null(counts_file) || is.null(meta_file) ||
   )
 }
 
-if (!analysis %in% c("adjusted", "unadjusted_complete",
-                     "unadjusted_all")) {
+if (!analysis %in% c("adjusted", "adjusted_center",
+                     "unadjusted_complete", "unadjusted_all")) {
   stop("Invalid analysis mode.")
 }
 
@@ -116,7 +116,11 @@ meta <- meta[match(count_ids, meta$sample_id), , drop = FALSE]
 stopifnot(identical(meta$sample_id, count_ids))
 
 meta$group <- trimws(as.character(meta$group))
-allowed_groups <- c("Control", "Crohns", "Ulcerative_colitis")
+if (all(meta$group %in% c("Control", "IBD"))) {
+  allowed_groups <- c("Control", "IBD")
+} else {
+  allowed_groups <- c("Control", "Crohns", "Ulcerative_colitis")
+}
 
 if (anyNA(meta$group) || any(!meta$group %in% allowed_groups)) {
   stop("Unexpected or missing group labels.")
@@ -135,8 +139,13 @@ if (anyNA(meta$sex) || any(!meta$sex %in% c("F", "M"))) {
 }
 meta$sex <- factor(meta$sex, levels = c("F", "M"))
 
+if (analysis == "adjusted_center") {
+  if (!"center" %in% names(meta)) stop("Metadata must contain 'center' for adjusted_center.")
+  meta$center <- factor(trimws(as.character(meta$center)))
+}
+
 original_samples <- meta$sample_id
-if (analysis %in% c("adjusted", "unadjusted_complete")) {
+if (analysis %in% c("adjusted", "adjusted_center", "unadjusted_complete")) {
   keep <- !is.na(meta$age_years)
 } else {
   keep <- rep(TRUE, nrow(meta))
@@ -156,6 +165,8 @@ if (any(colSums(counts) == 0)) {
 
 if (analysis == "adjusted") {
   fix_formula <- "group + age_years + sex"
+} else if (analysis == "adjusted_center") {
+  fix_formula <- "group + age_years + sex + center"
 } else {
   fix_formula <- "group"
 }
@@ -205,6 +216,8 @@ tse <- TreeSummarizedExperiment::TreeSummarizedExperiment(
 message("Starting ANCOM-BC2...")
 message("This may take some time.")
 
+multi_group <- nlevels(meta$group) > 2L
+
 result <- ANCOMBC::ancombc2(
   data = tse,
   assay_name = "counts",
@@ -217,9 +230,9 @@ result <- ANCOMBC::ancombc2(
   struc_zero = TRUE,
   neg_lb = TRUE,
   alpha = 0.05,
-  global = TRUE,
-  pairwise = TRUE,
-  dunnet = TRUE,
+  global = multi_group,
+  pairwise = multi_group,
+  dunnet = multi_group,
   pseudo_sens = TRUE,
   n_cl = 1,
   verbose = TRUE

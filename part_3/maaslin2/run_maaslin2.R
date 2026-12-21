@@ -20,7 +20,7 @@ if (any(vapply(list(counts_file, meta_file, outdir, analysis),
   ))
 }
 
-valid_analyses <- c("adjusted", "unadjusted_complete", "unadjusted_all")
+valid_analyses <- c("adjusted", "adjusted_center", "unadjusted_complete", "unadjusted_all")
 if (!analysis %in% valid_analyses) stop("Invalid analysis mode.")
 if (!is.finite(min_prev) || min_prev < 0 || min_prev > 1)
   stop("--prevalence must be between 0 and 1.")
@@ -112,7 +112,12 @@ meta <- meta[match(sample_ids, meta$sample_id), , drop = FALSE]
 if (!identical(as.character(meta$sample_id), sample_ids))
   stop("Could not align metadata to count-table sample order.")
 
-expected_groups <- c("Control", "Crohns", "Ulcerative_colitis")
+meta$group <- trimws(as.character(meta$group))
+if (all(meta$group %in% c("Control", "IBD"))) {
+  expected_groups <- c("Control", "IBD")
+} else {
+  expected_groups <- c("Control", "Crohns", "Ulcerative_colitis")
+}
 
 if (anyNA(meta$group) || any(!meta$group %in% expected_groups))
   stop("Unexpected or missing group labels.")
@@ -129,11 +134,16 @@ if (anyNA(meta$sex) || any(!meta$sex %in% c("F", "M")))
 
 meta$sex <- factor(meta$sex, levels = c("F", "M"))
 
+if (analysis == "adjusted_center") {
+  if (!"center" %in% names(meta)) stop("Metadata must contain 'center' for adjusted_center.")
+  meta$center <- factor(trimws(as.character(meta$center)))
+}
+
 # ------------------------------------------------------------
 # 3. Select samples according to analysis design
 # ------------------------------------------------------------
 
-if (analysis %in% c("adjusted", "unadjusted_complete")) {
+if (analysis %in% c("adjusted", "adjusted_center", "unadjusted_complete")) {
   keep <- !is.na(meta$age_years) & !is.na(meta$sex)
 } else {
   keep <- rep(TRUE, nrow(meta))
@@ -157,6 +167,11 @@ if (analysis == "adjusted") {
   fixed_effects <- c("group", "age_years", "sex")
   reference <- c("group,Control", "sex,F")
   formula_text <- "group + age_years + sex"
+} else if (analysis == "adjusted_center") {
+  center_ref <- levels(meta$center)[1]
+  fixed_effects <- c("group", "age_years", "sex", "center")
+  reference <- c("group,Control", "sex,F", paste0("center,", center_ref))
+  formula_text <- "group + age_years + sex + center"
 } else {
   fixed_effects <- c("group")
   reference <- c("group,Control")
