@@ -191,7 +191,7 @@ def parse_native_count_da(da_method: str, out_dir: Path, target_contrast: str = 
             "p_value": pd.to_numeric(df[f"p_{col_suf}"], errors="coerce"),
             "q_value": pd.to_numeric(df[f"q_{col_suf}"], errors="coerce"),
             "passed_ss": df[f"passed_ss_{col_suf}"].astype(bool),
-            "significant": df[f"diff_{col_suf}"].astype(bool),
+            "significant": df[f"diff_robust_{col_suf}"].astype(bool),
             "significant_primary": df[f"diff_robust_{col_suf}"].astype(bool)
             if f"diff_robust_{col_suf}" in df.columns
             else df[f"diff_{col_suf}"].astype(bool),
