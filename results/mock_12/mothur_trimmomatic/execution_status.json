@@ -1,0 +1,11 @@
+{
+  "method": "Mothur",
+  "input": "Trimmomatic paired Mock-12 (2,012,642 pairs)",
+  "status": "SUCCESS",
+  "mode": "VSEARCH_MERGE_PLUS_MOTHUR_DGC",
+  "notes": "Merged via vsearch --fastq_mergepairs (1,725,304 merged; 1,725,296 screened 240-265bp, 0 N; 28,197 non-singleton unique seqs, 1,548,922 reads) -> Mothur chimera.vsearch -> cluster(dgc, 0.03) -> make.shared -> get.oturep",
+  "samples": 1,
+  "otus": 61,
+  "rep_sequences": 61,
+  "total_counts": 1548804
+}

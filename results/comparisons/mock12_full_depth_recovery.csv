@@ -1,5 +1,7 @@
 run,features,exact,near_97,unmatched,total_reads,pct_reads_exact,pct_reads_near_97,pct_reads_unmatched
-DADA2 (Full-Depth),28,23,1,4,1307474,99.977,0.003,0.019
-Mothur (Full-Depth),35,21,2,12,1203274,99.985,0.0,0.015
-UNOISE3 (Full-Depth),27,21,1,5,1319701,99.977,0.002,0.021
+DADA2 (Trimmed),28,23,1,4,1307474,99.977,0.003,0.019
+DADA2 (Trimmomatic),19,17,1,1,1710343,99.958,0.026,0.015
+Mothur (Trimmed),35,21,2,12,1203274,99.985,0.0,0.015
+Mothur (Trimmomatic),61,22,6,33,1548804,99.932,0.013,0.056
+UNOISE3 (Trimmed),27,21,1,5,1319701,99.977,0.002,0.021
 UNOISE3 (Trimmomatic),36,21,1,14,1591137,99.907,0.002,0.091

@@ -36,9 +36,11 @@
 ### Full-Depth (100% ID via `vsearch --usearch_global --strand both`)
 | run | features | exact | near_97 | unmatched | total_reads | pct_reads_exact | pct_reads_near_97 | pct_reads_unmatched |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DADA2 (Full-Depth) | 28 | 23 | 1 | 4 | 1307474 | 99.98 | 0.00 | 0.02 |
-| Mothur (Full-Depth) | 35 | 21 | 2 | 12 | 1203274 | 99.98 | 0 | 0.01 |
-| UNOISE3 (Full-Depth) | 27 | 21 | 1 | 5 | 1319701 | 99.98 | 0.00 | 0.02 |
+| DADA2 (Trimmed) | 28 | 23 | 1 | 4 | 1307474 | 99.98 | 0.00 | 0.02 |
+| DADA2 (Trimmomatic) | 19 | 17 | 1 | 1 | 1710343 | 99.96 | 0.03 | 0.01 |
+| Mothur (Trimmed) | 35 | 21 | 2 | 12 | 1203274 | 99.98 | 0 | 0.01 |
+| Mothur (Trimmomatic) | 61 | 22 | 6 | 33 | 1548804 | 99.93 | 0.01 | 0.06 |
+| UNOISE3 (Trimmed) | 27 | 21 | 1 | 5 | 1319701 | 99.98 | 0.00 | 0.02 |
 | UNOISE3 (Trimmomatic) | 36 | 21 | 1 | 14 | 1591137 | 99.91 | 0.00 | 0.09 |
 
 ### Subsampled (from `docs/mock_subsample/recovery_summary.csv`, incl. Mothur)

@@ -80,24 +80,23 @@ def main():
         ["QC Routing & Cohort Trimming", "70/70 trimmed PASS_UNCHANGED; raw PROCESS_REQUIRED", "DONE", "results/qc/qc_routing_summary.csv"],
         ["Mock-12 Trimmomatic / FastQC Audit", "2,012,642 pairs (98.64%), 0 Ns, 86.41% ≥20 bp overlap", "DONE", "results/qc/mock12_trimmomatic_fastqc_audit.json"],
         ["Area A — Cohort-70 Seq Processing", "DADA2, Mothur, Deblur, UNOISE3 standardized tables", "DONE (4/4)", "results/standardized_inputs/"],
-        ["Area B — Mock-12 Full-Depth", "DADA2 (99.98%), Mothur (99.99%), UNOISE3 (99.98%), Trimmo (99.91%)", "DONE (3/4 + Trimmo)", "results/comparisons/mock12_full_depth_recovery.csv"],
+        ["Area B — Mock-12 Full-Depth (3×2 Matrix)", "DADA2, Mothur & UNOISE3 on BOTH pipeline-trimmed & Trimmomatic reads (99.91–99.985% exact)", "DONE (6/6)", "results/comparisons/mock12_full_depth_recovery.csv"],
         ["Area B — Mock-12 Deblur", "Legacy Python 3.8 CLI isolated from R 4.3 / Py 3.11 env", "NOT_SUPPORTED", "results/mock_12/deblur/"],
         ["Taxonomy Classification", "SILVA v138.2 & GTDB r232 standalone TSVs", "DONE (8/8)", "docs/da_results_windows/*_taxonomy_*.tsv"],
         ["Area C — Core DA Multiverse", "4 seq × 2 tax × 6 DA methods (unadjusted, ≥10% prev)", "DONE (48/48)", "docs/da_results_windows/combinations_48_summary.csv"],
         ["Covariate & Subtype DA Sensitivity", "Age+Sex, Age+Sex+Center; CD & UC vs Control + 105 LEfSe files", "DONE (24 runs)", "docs/da_results_adjusted/"],
         ["Differential Abundance & Bench Plots", "8 DA figures + 2 benchmark figures (220 DPI, inspected)", "DONE (10/10)", "results/figures/{da,benchmark}/"],
         ["Reports & Compatibility Registry", "Updated DA_REPORT, 48-row registry, MD/HTML/PDF reports", "DONE", "docs/FINAL_PIPELINE_REPORT.{md,html,pdf}"],
-        ["GitHub Direct Sync", "Committed & pushed to main & stage1-multiverse-completion", "DONE", "Laila9445/MicrobiomePilot @ a28d02f"],
+        ["GitHub Direct Sync", "Committed & pushed to main & stage1-multiverse-completion", "DONE", "Laila9445/MicrobiomePilot @ main"],
     ], columns=["Deliverable", "Details / Key Metrics", "Status", "Primary Artifact Path"])
 
     # Remaining / optional items table
     todo_df = pd.DataFrame([
-        ["1", "Medium", "Fill 3 blank UNOISE3 ANCOM-BC2 center-adjusted cells", "Missing / did not converge in uploaded Windows run", "In docs/da_results_adjusted/summary.csv & da_05 plot, UNOISE3 ANCOM-BC2 has blank entries for IBD_adjusted_center, CD_adjusted_center, and UC_adjusted_center. Optional: re-run in Linux R (ANCOMBC 2.4+) to confirm convergence or record formal non-convergence."],
-        ["2", "Low", "Execute MicrobiomeMultiverse_Benchmark.ipynb", "Not executed (saved without outputs)", "Run jupyter nbconvert --to notebook --execute --inplace MicrobiomeMultiverse_Benchmark.ipynb so every cell has rendered inline outputs and figures."],
-        ["3", "Low", "Sync Google Drive presentation & PDF", "Out of sync with new DA plots & Mothur Mock-12", "Google Drive contains powerpoint and report/MicrobiomePilot_presentation_v4.pptx and MicrobiomePilot_report_with_all_figures.pdf uploaded before commit a28d02f. Update those with da_01–da_08, bench_02, and Deblur_taxonomy_GTDB.tsv."],
-        ["4", "Low (Optional)", "DADA2 & Mothur on Trimmomatic Mock-12 reads", "Not run (only UNOISE3 ran on Trimmomatic output)", "DADA2, Mothur, and UNOISE3 all ran on pipeline-trimmed Extreme.1. Only run DADA2/Mothur on Mock12/Trimmomatic/paired/ if you specifically want a full 3×2 Trimmomatic vs pipeline-trim comparison."],
-        ["5", "Environment Limit", "Fresh Deblur run on Mock-12", "NOT_SUPPORTED in active env", "Requires an isolated legacy Python 3.8 Conda env with Deblur CLI. Keep documented as NOT_SUPPORTED unless you want to spin up a separate legacy container."],
-        ["6", "Housekeeping", "Repo slimming / archive cleanup", "Optional cleanup", "part_4/da-adjusted-checkpoint7.patch (149k lines) and part_4/patch_csv_files.zip are already extracted into docs/. Keep for audit history or remove to reduce clone size. Also clean 4 stray mothur.*.logfile files at repo root."],
+        ["1", "Medium", "Fill 3 blank UNOISE3 ANCOM-BC2 center-adjusted cells", "Timed out (>10 min) on 1,361 features", "In docs/da_results_adjusted/summary.csv & da_05 plot, UNOISE3 ANCOM-BC2 has blank entries for IBD_adjusted_center, CD_adjusted_center, and UC_adjusted_center. Requires a longer-running dedicated compute job (>15 min) or recording formal non-convergence."],
+        ["2", "Low", "Execute MicrobiomeMultiverse_Benchmark.ipynb", "Not executed (cell 3 calls full pipeline)", "Cell 3 invokes pipeline.run_stage1_pipeline(force=False), which would re-run uncached steps from scratch. Point the notebook directly to docs/da_results_windows/ and results/comparisons/ if you want a fast (<10s) rendered notebook."],
+        ["3", "Low", "Sync Google Drive presentation & PDF", "Out of sync with final 6-way Mock-12 & DA plots", "Google Drive contains powerpoint and report/MicrobiomePilot_presentation_v4.pptx and MicrobiomePilot_report_with_all_figures.pdf. Update those with da_01–da_08, bench_02 (6-way), and Deblur_taxonomy_GTDB.tsv."],
+        ["4", "Environment Limit", "Fresh Deblur run on Mock-12", "NOT_SUPPORTED in active env", "Requires an isolated legacy Python 3.8 Conda env with Deblur CLI. Keep documented as NOT_SUPPORTED unless running inside a legacy container."],
+        ["5", "Housekeeping (Optional)", "Repo archive slimming", "Optional cleanup", "Stray mothur.*.logfile files at repo root were removed. part_4/da-adjusted-checkpoint7.patch (149k lines) and part_4/patch_csv_files.zip remain for audit history."],
     ], columns=["#", "Priority", "Item", "Current Status", "Exact Action Needed"])
 
     def fig_card(title: str, fp: Path, cap: str) -> str:
@@ -302,7 +301,8 @@ def main():
 
 <h2>4. Area B — Mock-12 (Extreme.1) Ground-Truth Recovery Benchmark</h2>
 <div class="callout">
-  <strong>Mothur Mock-12 Fix &amp; Completion (commit <code>a28d02f</code>):</strong> The earlier <code>mothur v1.48.5</code> <code>SIGSEGV</code> was caused by SRA <code>.1/.2</code> suffixes on Mock-12 FASTQ read headers. Patching <code>part_3/mothur/run_mothur.py</code> to normalize headers resolved the crash completely. Adding standard Mothur <code>split.abund(cutoff=1)</code> before <code>pre.cluster</code> reduced 57,436 unique sequences to 732 non-singletons (5 chimeras removed → <strong>35 OTUs</strong> at 0.03 cutoff), achieving <strong>99.985% exact read recovery</strong>.
+  <strong>Complete 3 × 2 Full-Depth Mock-12 Matrix (DADA2, Mothur, UNOISE3 × Pipeline-Trimmed &amp; Trimmomatic):</strong>
+  Both trimming strategies were benchmarked across all three runnable pipelines. <strong>Trimmomatic retains +20.6% to +30.8% more reads</strong> across every pipeline. <strong>DADA2 (Trimmomatic)</strong> achieved the cleanest precision overall (<strong>19 ASVs: 17 exact, 1 near, only 1 unmatched = 0.015% reads</strong> out of 1,710,343 reads). <strong>Mothur</strong> (with SRA header normalization + <code>split.abund=1</code>) achieved <strong>99.985% exact reads</strong> on pipeline-trimmed (35 OTUs, 12 unmatched) and <strong>99.932%</strong> on Trimmomatic (61 OTUs, 33 unmatched; merged via <code>vsearch --fastq_mergepairs</code> into Mothur DGC clustering).
 </div>
 
 <h3>4.1 Full-Depth QC Mock-12 Runs (Aligned via <code>vsearch --usearch_global --strand both</code>)</h3>

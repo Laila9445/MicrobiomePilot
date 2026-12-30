@@ -106,6 +106,8 @@ def decompress_if_needed(src: Path, dst: Path) -> Path:
                 if tok.endswith((".1", ".2", "/1", "/2")):
                     tok = tok[:-2]
                 fo.write(f"@{tok}\n")
+            elif i % 4 == 2 and line.startswith("+"):
+                fo.write("+\n")
             else:
                 fo.write(line)
     return dst

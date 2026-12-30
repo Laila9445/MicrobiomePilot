@@ -76,3 +76,5 @@ MicrobiomePilot_Member4_UNOISE3.zip
 quality control/trimmed_fastq/Extreme.1/
 **/__pycache__/
 results/mock_12/mothur/work/
+results/mock_12/mothur_trimmomatic/work/
+results/mock_12/dada2_trimmomatic/*.rds

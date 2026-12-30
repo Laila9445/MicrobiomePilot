@@ -1,0 +1,6 @@
+"file","path","exists","size_bytes","valid"
+"feature_table","results/mock_12/dada2_trimmomatic/feature_table.csv",TRUE,435,TRUE
+"representative_sequences","results/mock_12/dada2_trimmomatic/representative_sequences.fasta",TRUE,5223,TRUE
+"asv_mapping","results/mock_12/dada2_trimmomatic/asv_mapping.csv",TRUE,5631,TRUE
+"read_tracking","results/mock_12/dada2_trimmomatic/read_tracking.csv",TRUE,457,TRUE
+"processing_statistics","results/mock_12/dada2_trimmomatic/processing_statistics.csv",TRUE,402,TRUE

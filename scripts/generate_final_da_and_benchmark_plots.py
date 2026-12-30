@@ -556,9 +556,11 @@ def compute_mock_full_depth() -> pd.DataFrame:
     exp_fa = REPO / "mock data" / "source" / "expected-sequences.fasta"
     rows = []
     runs = [
-        ("DADA2 (Full-Depth)", REPO / "results/mock_12/dada2/representative_sequences.fasta", REPO / "results/mock_12/dada2/dada2_mock12_counts.tsv"),
-        ("Mothur (Full-Depth)", REPO / "results/mock_12/mothur/mothur_rep_clean.fasta", REPO / "results/mock_12/mothur/mothur_counts.tsv"),
-        ("UNOISE3 (Full-Depth)", REPO / "results/mock_12/unoise3/zotus_clean_headers.fasta", REPO / "results/mock_12/unoise3/unoise3_mock12_counts.tsv"),
+        ("DADA2 (Trimmed)", REPO / "results/mock_12/dada2/representative_sequences.fasta", REPO / "results/mock_12/dada2/dada2_mock12_counts.tsv"),
+        ("DADA2 (Trimmomatic)", REPO / "results/mock_12/dada2_trimmomatic/representative_sequences.fasta", REPO / "results/mock_12/dada2_trimmomatic/dada2_trimmomatic_counts.tsv"),
+        ("Mothur (Trimmed)", REPO / "results/mock_12/mothur/mothur_rep_clean.fasta", REPO / "results/mock_12/mothur/mothur_counts.tsv"),
+        ("Mothur (Trimmomatic)", REPO / "results/mock_12/mothur_trimmomatic/mothur_trimmomatic_rep_clean.fasta", REPO / "results/mock_12/mothur_trimmomatic/mothur_trimmomatic_counts.tsv"),
+        ("UNOISE3 (Trimmed)", REPO / "results/mock_12/unoise3/zotus_clean_headers.fasta", REPO / "results/mock_12/unoise3/unoise3_mock12_counts.tsv"),
         ("UNOISE3 (Trimmomatic)", REPO / "results/mock_12/unoise3_trimmomatic/zotus_clean_headers.fasta", REPO / "results/mock_12/unoise3_trimmomatic/unoise3_trimmomatic_counts.tsv"),
     ]
     tmp = Path("/tmp/mm_mock_b6.tsv")
@@ -647,7 +649,7 @@ def plot_mock_recovery():
     ax = axes[2]
     all_labels = list(full_df["run"]) + [f"{m} (sub)" for m in sub_df["method"]]
     all_pct = list(full_df["pct_reads_exact"]) + list(sub_df["pct_reads_exact"])
-    pal = ["#1F618D", "#117A65", "#7D3C98", "#A569BD", "#27AE60", "#2ECC71", "#F39C12", "#E67E22"]
+    pal = ["#1F618D", "#5499C7", "#117A65", "#48C9B0", "#7D3C98", "#A569BD", "#27AE60", "#58D68D", "#F39C12"]
     cols = pal[:len(all_labels)]
     b = ax.barh(all_labels[::-1], all_pct[::-1], color=cols[::-1], edgecolor="white")
     min_pct = min(all_pct) if all_pct else 98.0

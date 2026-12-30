@@ -1,0 +1,19 @@
+Analysis: adjusted_center
+Formula: group + age_years + sex + center
+Samples before filtering: 70
+Samples analyzed: 69
+Samples excluded: 1
+Features analyzed: 1361
+Total counts: 2261066
+Prevalence cutoff: 0.1
+P-value adjustment: BH
+Group reference: Control
+Sex reference: F
+Group counts: Control=20; IBD=49
+Structural zeros: TRUE
+Negative lower-bound: TRUE
+Global test: TRUE
+Pairwise test: TRUE
+Dunnett test: TRUE
+ANCOMBC version: 2.4.0
+R version: R version 4.3.3 (2024-02-29)

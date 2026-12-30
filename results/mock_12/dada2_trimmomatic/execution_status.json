@@ -1,0 +1,20 @@
+{
+  "method": "DADA2",
+  "dataset": "mock_12",
+  "status": "SUCCESS",
+  "reason": null,
+  "samples_processed": 1,
+  "features_recovered": 19,
+  "execution_started": "2026-12-30 04:39:14.39787",
+  "execution_finished": "2026-12-30 04:46:07.60336",
+  "output_paths": {
+    "feature_table": "results/mock_12/dada2_trimmomatic/feature_table.csv",
+    "representative_sequences": "results/mock_12/dada2_trimmomatic/representative_sequences.fasta",
+    "asv_mapping": "results/mock_12/dada2_trimmomatic/asv_mapping.csv",
+    "read_tracking": "results/mock_12/dada2_trimmomatic/read_tracking.csv",
+    "processing_statistics": "results/mock_12/dada2_trimmomatic/processing_statistics.csv",
+    "method_metadata": "results/mock_12/dada2_trimmomatic/method_metadata.json",
+    "execution_status": "results/mock_12/dada2_trimmomatic/execution_status.json",
+    "execution_log": "results/mock_12/dada2_trimmomatic/execution.log"
+  }
+}
