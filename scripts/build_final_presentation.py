@@ -12,11 +12,13 @@ for MicrobiomePilot (Microbiome Multiverse) presenting the full project story:
             DESeq2 Diagnostics (da_07), Adjusted/Subtype Sensitivity (da_05), ANCOM-BC2 Filter (da_08),
             Genus Consensus (da_06)
   - Master Scorecard (bench_09), Winner Per Stage
-  - Stages 2 & 3: MicroBioPilot-16S Autonomous Agent & Bacteria-Themed GUI
+  - Stages 2 Dashboard GUI: 2 dedicated showcase slides with 4 real browser screenshots
+  - Stage 3 Planned / Future Work: Autonomous AI Agent (not yet built)
   - Conclusions, Recommendations & Thank You
 
 Includes smooth XML fade transitions on every slide, speaker notes, custom vector
-bacterial/Petri-dish motifs, and aspect-ratio-safe placement of all 17 verified PNGs.
+bacterial/Petri-dish motifs, and aspect-ratio-safe placement of all 17 verified PNGs
+plus 4 real interactive dashboard GUI screenshots (21 embedded images total).
 """
 from __future__ import annotations
 
@@ -32,6 +34,7 @@ from pptx.oxml import parse_xml
 REPO = Path(__file__).resolve().parents[1]
 FIG_B = REPO / "results" / "figures" / "benchmark"
 FIG_D = REPO / "results" / "figures" / "da"
+FIG_GUI = REPO / "results" / "figures" / "gui_screenshots"
 OUT_PPTX = REPO / "docs" / "MicrobiomePilot_Final_Presentation.pptx"
 
 # Bio-luminescent Microbiome Palette
@@ -199,7 +202,7 @@ def add_header(slide, section: str, title: str, page_num: int, total_pages: int)
     # Footer
     add_rect(slide, Inches(0), Inches(7.14), SLIDE_W, Inches(0.36), fill=WHITE, line=BORDER, line_pt=0.5)
     add_text(slide, Inches(0.55), Inches(7.17), Inches(9.5), Inches(0.28),
-             "MicrobiomePilot • 16S rRNA Multiverse Benchmarking & Autonomous Agent  |  Laila9445/MicrobiomePilot",
+             "MicrobiomePilot • 16S rRNA Multiverse Benchmarking & Interactive Dashboard  |  Laila9445/MicrobiomePilot",
              size=9, color=SLATE_MUTED)
     add_text(slide, Inches(11.6), Inches(7.17), Inches(1.2), Inches(0.28),
              f"Slide {page_num} / {total_pages}", size=9, color=DARK_TEAL, bold=True, align=PP_ALIGN.RIGHT)
@@ -295,7 +298,7 @@ def build_deck():
     prs = Presentation()
     prs.slide_width = SLIDE_W
     prs.slide_height = SLIDE_H
-    TOTAL = 26
+    TOTAL = 27
     pn = 0
 
     # 1. TITLE SLIDE
@@ -305,9 +308,9 @@ def build_deck():
     draw_bacteria_motif(s, 10.55, 3.65, scale=1.28, light_on_dark=True)
     add_rect(s, Inches(0.75), Inches(1.05), Inches(3.8), Inches(0.38), fill=MID_TEAL, line=MINT_GLOW, line_pt=1.0, rounded=True)
     add_text(s, Inches(0.75), Inches(1.07), Inches(3.8), Inches(0.34), "16S rRNA MULTIVERSE BENCHMARK", size=10.5, color=MINT_GLOW, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
-    add_text(s, Inches(0.75), Inches(1.65), Inches(7.9), Inches(1.5), "MicrobiomePilot\nAutonomous 16S Multiverse Lab", size=38, color=WHITE, bold=True)
-    add_text(s, Inches(0.75), Inches(3.25), Inches(7.4), Inches(0.9),
-             "End-to-End Benchmarking of Sequence Processing, Dual Taxonomy, Differential Abundance, Mock-12 Ground Truth & an Autonomous BioAgent GUI",
+    add_text(s, Inches(0.75), Inches(1.65), Inches(8.1), Inches(1.5), "MicrobiomePilot\n16S Multiverse & Dashboard", size=38, color=WHITE, bold=True)
+    add_text(s, Inches(0.75), Inches(3.25), Inches(7.5), Inches(0.9),
+             "End-to-End Benchmarking of Sequence Processing, Dual Taxonomy, Differential Abundance, Mock-12 Ground Truth & an Interactive Bacteria-Themed Dashboard GUI",
              size=15, color=RGBColor(0xCC, 0xFB, 0xF1))
     add_rect(s, Inches(0.75), Inches(4.35), Inches(7.2), Inches(0.04), fill=MINT_GLOW)
     add_text(s, Inches(0.75), Inches(4.55), Inches(7.2), Inches(0.3), "PROJECT TEAM", size=10.5, color=MINT_GLOW, bold=True)
@@ -318,10 +321,10 @@ def build_deck():
         add_text(s, Inches(cx + 0.14), Inches(cy + 0.06), Inches(3.2), Inches(0.28), name, size=13, color=WHITE, bold=True)
         add_text(s, Inches(cx + 0.14), Inches(cy + 0.30), Inches(3.2), Inches(0.22), f"ID: {sid}", size=10, color=MINT_GLOW)
     add_text(s, Inches(0.75), Inches(6.72), Inches(11.8), Inches(0.35),
-             "Repository: github.com/Laila9445/MicrobiomePilot   •   December 2026   •   Stages 1, 2 & 3 Complete",
+             "Repository: github.com/Laila9445/MicrobiomePilot   •   December 2026   •   Stage 1 Benchmark & Stage 2 Dashboard  •  Stage 3 AI Agent (Future Work)",
              size=10, color=RGBColor(0x99, 0xF6, 0xE4))
     add_fade_transition(s)
-    set_notes(s, "Welcome! Today we present MicrobiomePilot — a complete 16S rRNA multiverse benchmarking framework paired with a bacteria-themed autonomous AI agent.")
+    set_notes(s, "Welcome! Today we present MicrobiomePilot — a complete 16S rRNA multiverse benchmarking framework paired with an interactive bacteria-themed dashboard GUI (autonomous AI agent planned as Stage 3 future work).")
 
     # 2. INTRODUCTION & PROBLEM
     pn += 1
@@ -338,7 +341,7 @@ def build_deck():
             "Run ALL compatible combinations on identical QC-validated datasets (4×2×6 = 48).",
             "Anchor accuracy with a Mock-12 ground-truth community (27 known strains).",
             "Explicitly test confounding (Age, Sex, Study Center) & sparse-count artefacts.",
-            "Wrap everything in a closed-loop MicroBioAgent-inspired autonomous GUI."
+            "Present verified results in an interactive bacteria-themed benchmarking dashboard (AI agent planned as Stage 3 future work)."
         ]),
     ]
     for idx, (hdr, col, pts) in enumerate(cards):
@@ -360,20 +363,20 @@ def build_deck():
     # 3. 3-STAGE ARCHITECTURE
     pn += 1
     s = prs.slides.add_slide(prs.slide_layouts[6])
-    add_header(s, "Architecture", "Three-Stage Modular Roadmap — From Pipeline to Autonomous Agent", pn, TOTAL)
+    add_header(s, "Architecture", "Three-Stage Roadmap — Benchmark, Dashboard GUI & Future Agent", pn, TOTAL)
     stages = [
-        ("STAGE 1", "Automated Benchmark Engine", DARK_TEAL,
+        ("STAGE 1  •  DONE", "Automated Benchmark Engine", DARK_TEAL,
          ["12 modular Python scripts (workflow/*.py)", "Hash-based caching (.mm_cache.json)", "48-row compatibility registry", "Executed Jupyter notebook & 18-page PDF"]),
-        ("STAGE 2", "Interactive Streamlit GUI", MID_TEAL,
-         ["Bacteria-themed multi-page web app", "Cohort-70 & Mock-12 visual labs", "Interactive 48-combo DA filtering", "One-click report & CSV downloads"]),
-        ("STAGE 3", "16S MicroBioPilot Agent", CYAN,
-         ["Skill registry (agent/registry.json)", "Closed-loop adaptive plan builder", "Async job queue + mid-run revision", "Grounded scientific critic & Q&A chat"]),
+        ("STAGE 2  •  DONE", "Interactive Dashboard GUI", MID_TEAL,
+         ["Bacteria-themed multi-page web dashboard", "Cohort-70 & Mock-12 visual labs", "Interactive 48-combo DA filtering", "Zero-install HTML & local Streamlit GUI"]),
+        ("STAGE 3  •  PLANNED", "Autonomous AI Agent (Future)", SLATE_MUTED,
+         ["LLM-driven natural-language planner", "Inspired by MicroBioAgent (HKBU, 2026)", "Automated mid-run hypothesis revision", "Not yet deployed — planned future work"]),
     ]
     for i, (st, ttl, col, pts) in enumerate(stages):
         sx = 0.55 + i * 4.18
         add_rect(s, Inches(sx), Inches(1.55), Inches(3.85), Inches(4.5), fill=WHITE, line=col, line_pt=1.8, rounded=True)
         add_rect(s, Inches(sx), Inches(1.55), Inches(3.85), Inches(0.85), fill=col)
-        add_text(s, Inches(sx + 0.15), Inches(1.62), Inches(3.55), Inches(0.28), st, size=10.5, color=MINT_GLOW, bold=True, align=PP_ALIGN.CENTER)
+        add_text(s, Inches(sx + 0.15), Inches(1.62), Inches(3.55), Inches(0.28), st, size=10.5, color=MINT_GLOW if i < 2 else RGBColor(0xE2, 0xE8, 0xF0), bold=True, align=PP_ALIGN.CENTER)
         add_text(s, Inches(sx + 0.15), Inches(1.90), Inches(3.55), Inches(0.42), ttl, size=15, color=WHITE, bold=True, align=PP_ALIGN.CENTER)
         add_bullets(s, Inches(sx + 0.2), Inches(2.65), Inches(3.45), Inches(2.9), pts, size=12.5, space_after=11)
         if i < 2:
@@ -381,8 +384,8 @@ def build_deck():
             arr.fill.solid(); arr.fill.fore_color.rgb = MINT_GLOW; arr.line.fill.background()
     add_rect(s, Inches(0.55), Inches(6.25), Inches(12.2), Inches(0.68), fill=SOFT_GREEN, line=MID_TEAL, line_pt=0.9, rounded=True)
     add_text(s, Inches(0.75), Inches(6.35), Inches(11.8), Inches(0.48),
-             "Core Principle: Inspired by MicroBioAgent (Li et al., 2026, HKBU), all 3 stages share one reproducible engine running 100% locally — patient FASTQ data never leaves disk.",
-             size=12, color=DARK_TEAL, bold=True, anchor=MSO_ANCHOR.MIDDLE)
+             "Status Transparency:  Stages 1 & 2 (benchmark engine + interactive Dashboard GUI) are complete & verified locally. Stage 3 (autonomous AI agent) is planned future work — no patient FASTQ ever leaves disk.",
+             size=11.5, color=DARK_TEAL, bold=True, anchor=MSO_ANCHOR.MIDDLE)
     add_fade_transition(s)
 
     # 4. DATASETS & GUARDRAILS
@@ -409,8 +412,8 @@ def build_deck():
     # 5. WORKFLOW & QC ROUTING
     pn += 1
     s = prs.slides.add_slide(prs.slide_layouts[6])
-    add_header(s, "Workflow & QC", "End-to-End Closed-Loop Workflow & Smart QC Routing", pn, TOTAL)
-    steps_w = ["1. Input\nGuardrails", "2. QC\nRouting", "3. Sequence\nProcessing", "4. SILVA &\nGTDB Tax.", "5. Mock-12\nCalibration", "6. DA Grid\n(48 + Adj.)", "7. 17 Plots\n& Critic", "8. Agent\n& Reports"]
+    add_header(s, "Workflow & QC", "End-to-End Benchmarking Workflow & Smart QC Routing", pn, TOTAL)
+    steps_w = ["1. Input\nGuardrails", "2. QC\nRouting", "3. Sequence\nProcessing", "4. SILVA &\nGTDB Tax.", "5. Mock-12\nCalibration", "6. DA Grid\n(48 + Adj.)", "7. 17 Plots\n& Critic", "8. Dashboard\n& Reports"]
     for i, st in enumerate(steps_w):
         sx = 0.52 + i * 1.56
         col = DARK_TEAL if i % 2 == 0 else MID_TEAL
@@ -624,35 +627,62 @@ def build_deck():
                       "Best Overall: DADA2 + SILVA v138.2 + Center-Adjusted ANCOM-BC2 / LinDA",
                       "Raw verified metrics shown inside every cell; colors scaled 0 (lowest) to 1 (highest) per row.", pn, TOTAL, side_panel=True)
 
-    # 21. STAGES 2 & 3: AGENT & GUI
+    # 24. STAGE 2 DASHBOARD GUI — OVERVIEW & COHORT-70 LAB (Real Screenshots)
     pn += 1
     s = prs.slides.add_slide(prs.slide_layouts[6])
-    add_header(s, "Stages 2 & 3", "MicroBioPilot-16S Autonomous Agent & Bacteria-Themed GUI", pn, TOTAL)
-    feats = [
-        ("Skill Registry (registry.json)", "Catalogs all 12 tools, CLI commands, compatibility rules (Deblur = fixed-length only, Mock-12 = no disease DA), and local privacy policy."),
-        ("Closed-Loop Adaptive Planner", "Builds a tailored plan from dataset + trim mode — auto-strips SRA/Trimmomatic headers and enables split.abund=1 for deep single-sample Mothur."),
-        ("Async Job Queue + Mid-Run Revision", "Runs long jobs in background threads with completion callbacks; users can revise pending steps mid-run without freezing the UI."),
-        ("Scientific Critic & Grounded Q&A", "Reads real CSV/JSON files (zero hallucination) to warn about 1.49×–1.65× Center confounding, DESeq2 sparsity & robust ANCOM-BC2 hits."),
-        ("Streamlit Local Web App", "Multi-page bacteria-themed dashboard (app/streamlit_app.py) with interactive 48-combo filtering, all 17 plots & PDF/CSV downloads."),
-        ("Instant HTML GUI Artifact", "Zero-install standalone GUI (docs/MicrobiomePilot_Agent_GUI.html) with animated Petri-dish hero, DAG inspector & live simulator."),
-    ]
-    for i, (t, d) in enumerate(feats):
-        fx = 0.55 + (i % 3) * 4.14
-        fy = 1.5 + (i // 3) * 2.15
-        add_rect(s, Inches(fx), Inches(fy), Inches(3.92), Inches(1.9), fill=WHITE, line=MID_TEAL, line_pt=1.0, rounded=True)
-        add_rect(s, Inches(fx), Inches(fy), Inches(3.92), Inches(0.45), fill=CYAN if i % 2 else MID_TEAL)
-        add_text(s, Inches(fx + 0.14), Inches(fy + 0.05), Inches(3.64), Inches(0.35), t, size=11.5, color=WHITE, bold=True, anchor=MSO_ANCHOR.MIDDLE)
-        add_text(s, Inches(fx + 0.14), Inches(fy + 0.56), Inches(3.64), Inches(1.2), d, size=11, color=SLATE_DARK)
-    add_rect(s, Inches(0.55), Inches(5.98), Inches(12.2), Inches(0.92), fill=SOFT_GREEN, line=DARK_TEAL, line_pt=1.0, rounded=True)
-    add_text(s, Inches(0.75), Inches(6.08), Inches(11.8), Inches(0.72),
-             "Inspired by MicroBioAgent (Zeming Li, Jingjing Wang, Chonghao Wang, Yi Ding & Lu Zhang — HKBU, bioRxiv 2026.11.17.767465v1).  Run locally:  py -m agent.microbio_agent --demo   |   py -m streamlit run app/streamlit_app.py",
+    add_header(s, "Stage 2 • Dashboard GUI", "Interactive Dashboard GUI — Overview & Cohort-70 Lab", pn, TOTAL)
+    # Left screenshot card: Overview
+    add_rect(s, Inches(0.48), Inches(1.32), Inches(6.05), Inches(4.55), fill=WHITE, line=MID_TEAL, line_pt=1.2, rounded=True)
+    fit_image(s, FIG_GUI / "gui_01_overview.png", 0.56, 1.40, 5.89, 4.02)
+    add_rect(s, Inches(0.48), Inches(5.48), Inches(6.05), Inches(0.42), fill=SOFT_GREEN)
+    add_text(s, Inches(0.58), Inches(5.52), Inches(5.85), Inches(0.34),
+             "Overview & 8-Stage Pipeline Map — Status badges, click-to-inspect scripts & KPI alerts",
+             size=9.5, color=DARK_TEAL, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+    # Right screenshot card: Cohort-70 Lab
+    add_rect(s, Inches(6.78), Inches(1.32), Inches(6.05), Inches(4.55), fill=WHITE, line=MID_TEAL, line_pt=1.2, rounded=True)
+    fit_image(s, FIG_GUI / "gui_02_cohort70.png", 6.86, 1.40, 5.89, 4.02)
+    add_rect(s, Inches(6.78), Inches(5.48), Inches(6.05), Inches(0.42), fill=SOFT_GREEN)
+    add_text(s, Inches(6.88), Inches(5.52), Inches(5.85), Inches(0.34),
+             "Cohort-70 Lab — PERMANOVA Center vs Subtype bars & Bray-Curtis concordance matrix",
+             size=9.5, color=DARK_TEAL, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+    # Bottom explanatory bar
+    add_rect(s, Inches(0.48), Inches(6.05), Inches(12.35), Inches(0.90), fill=SOFT_GREEN, line=DARK_TEAL, line_pt=0.9, rounded=True)
+    add_text(s, Inches(0.68), Inches(6.14), Inches(11.95), Inches(0.72),
+             "Real Browser Screenshots — Interactive Local Dashboard GUI:  Delivered as both a zero-install HTML dashboard (docs/MicrobiomePilot_Agent_GUI.html) and a local Streamlit web app (app/streamlit_app.py).  Note: We do NOT deploy an autonomous AI agent yet — the AI agent is planned as Stage 3 (Future Work).",
              size=11, color=DARK_TEAL, bold=True, anchor=MSO_ANCHOR.MIDDLE)
+    set_notes(s, "These are actual browser screenshots of the MicrobiomePilot interactive dashboard GUI — Overview tab (left) and Cohort-70 Lab tab (right). The autonomous AI agent is planned as Stage 3 future work.")
     add_fade_transition(s)
 
-    # 22. CONCLUSIONS & RECOMMENDATIONS
+    # 25. STAGE 2 DASHBOARD GUI — MOCK-12 & DA MULTIVERSE EXPLORER (Real Screenshots)
     pn += 1
     s = prs.slides.add_slide(prs.slide_layouts[6])
-    add_header(s, "Conclusions", "Key Scientific Conclusions & Best-Practice Recommendations", pn, TOTAL)
+    add_header(s, "Stage 2 • Dashboard GUI", "Interactive Dashboard GUI — Mock-12 Lab & DA Multiverse Explorer", pn, TOTAL)
+    # Left screenshot card: Mock-12
+    add_rect(s, Inches(0.48), Inches(1.32), Inches(6.05), Inches(4.55), fill=WHITE, line=MID_TEAL, line_pt=1.2, rounded=True)
+    fit_image(s, FIG_GUI / "gui_03_mock12.png", 0.56, 1.40, 5.89, 4.02)
+    add_rect(s, Inches(0.48), Inches(5.48), Inches(6.05), Inches(0.42), fill=SOFT_GREEN)
+    add_text(s, Inches(0.58), Inches(5.52), Inches(5.85), Inches(0.34),
+             "Mock-12 Ground-Truth Lab — 3×2 recovery table & interactive genus confusion matrix",
+             size=9.5, color=DARK_TEAL, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+    # Right screenshot card: DA Multiverse
+    add_rect(s, Inches(6.78), Inches(1.32), Inches(6.05), Inches(4.55), fill=WHITE, line=MID_TEAL, line_pt=1.2, rounded=True)
+    fit_image(s, FIG_GUI / "gui_04_da_multiverse.png", 6.86, 1.40, 5.89, 4.02)
+    add_rect(s, Inches(6.78), Inches(5.48), Inches(6.05), Inches(0.42), fill=SOFT_GREEN)
+    add_text(s, Inches(6.88), Inches(5.52), Inches(5.85), Inches(0.34),
+             "DA Multiverse (48/48) — Live filtering by sequence processor & taxonomy database",
+             size=9.5, color=DARK_TEAL, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+    # Bottom explanatory bar
+    add_rect(s, Inches(0.48), Inches(6.05), Inches(12.35), Inches(0.90), fill=SOFT_GREEN, line=DARK_TEAL, line_pt=0.9, rounded=True)
+    add_text(s, Inches(0.68), Inches(6.14), Inches(11.95), Inches(0.72),
+             "Interactive Exploration & Reproducibility:  Users can filter all 48 DA combinations, switch Mock-12 confusion matrices (DADA2, Mothur, UNOISE3), and inspect Cohort-70 PERMANOVA & Bray-Curtis metrics locally with zero patient data leaving the machine.   Launch locally:  py -m streamlit run app/streamlit_app.py",
+             size=11, color=DARK_TEAL, bold=True, anchor=MSO_ANCHOR.MIDDLE)
+    set_notes(s, "Additional real screenshots from the Mock-12 Ground-Truth Lab (left) and DA Multiverse 48/48 Explorer (right). All metrics reflect verified pipeline outputs.")
+    add_fade_transition(s)
+
+    # 26. CONCLUSIONS & RECOMMENDATIONS
+    pn += 1
+    s = prs.slides.add_slide(prs.slide_layouts[6])
+    add_header(s, "Conclusions", "Key Scientific Conclusions, Best Practices & Future Work", pn, TOTAL)
     concs = [
         ("1. Choose DADA2 + SILVA v138.2 for Precision", "Best Cohort-70 retention (90.72%), highest Mock-12 exact ratio (82.1%), F1=0.818 (trimmed) and 1.000 precision / 1 unmatched ASV (Trimmomatic). Always cross-check with GTDB r232 to account for modern genus splits."),
         ("2. Never Trust Unfiltered Single-Method DA", "Raw ANCOM-BC2 flags 15–46 hits per pipeline, yet 0 survive unadjusted sensitivity filtering. DESeq2 flags sparse extreme |log₂FC| > 10 hits. LEfSe lacks FDR correction."),
@@ -660,22 +690,26 @@ def build_deck():
         ("4. Report Consensus Biomarkers", "Anthropogastromicrobium (GTDB) / Lachnospiraceae ND3007 group (SILVA) is our most reproducible IBD-depleted signal across pipelines and methods, alongside Agathobacter/Roseburia & Blautia_A acetigignens."),
     ]
     for i, (h, b) in enumerate(concs):
-        cy = 1.48 + i * 1.32
-        add_rect(s, Inches(0.55), Inches(cy), Inches(12.2), Inches(1.14), fill=WHITE, line=BORDER, line_pt=1.0, rounded=True)
-        add_rect(s, Inches(0.55), Inches(cy), Inches(0.14), Inches(1.14), fill=DARK_TEAL if i % 2 == 0 else MID_TEAL)
-        add_text(s, Inches(0.85), Inches(cy + 0.1), Inches(11.6), Inches(0.36), h, size=14.5, color=DARK_TEAL, bold=True)
-        add_text(s, Inches(0.85), Inches(cy + 0.48), Inches(11.6), Inches(0.56), b, size=12, color=SLATE_DARK)
+        cy = 1.40 + i * 1.18
+        add_rect(s, Inches(0.55), Inches(cy), Inches(12.2), Inches(1.04), fill=WHITE, line=BORDER, line_pt=1.0, rounded=True)
+        add_rect(s, Inches(0.55), Inches(cy), Inches(0.14), Inches(1.04), fill=DARK_TEAL if i % 2 == 0 else MID_TEAL)
+        add_text(s, Inches(0.85), Inches(cy + 0.08), Inches(11.6), Inches(0.32), h, size=13.5, color=DARK_TEAL, bold=True)
+        add_text(s, Inches(0.85), Inches(cy + 0.42), Inches(11.6), Inches(0.54), b, size=11.5, color=SLATE_DARK)
+    add_rect(s, Inches(0.55), Inches(6.18), Inches(12.2), Inches(0.76), fill=SOFT_AMBER, line=AMBER, line_pt=1.0, rounded=True)
+    add_text(s, Inches(0.78), Inches(6.28), Inches(11.75), Inches(0.56),
+             "Future Work (Stage 3 — Planned):  Integrate an autonomous LLM-based AI agent (inspired by MicroBioAgent, HKBU 2026) on top of the current interactive Dashboard GUI for natural-language planning and automated mid-run revision.",
+             size=11.5, color=SLATE_DARK, bold=True, anchor=MSO_ANCHOR.MIDDLE)
     add_fade_transition(s)
 
-    # 23. THANK YOU / TEAM & Q&A
+    # 27. THANK YOU / TEAM & Q&A
     pn += 1
     s = prs.slides.add_slide(prs.slide_layouts[6])
     set_bg(s, DARK_TEAL)
     draw_bacteria_motif(s, 10.6, 3.7, scale=1.22, light_on_dark=True)
     add_text(s, Inches(0.85), Inches(1.5), Inches(7.8), Inches(1.0), "Thank You!", size=48, color=WHITE, bold=True)
-    add_text(s, Inches(0.85), Inches(2.5), Inches(7.6), Inches(0.7),
-             "Questions & Discussion  •  MicrobiomePilot (Stages 1, 2 & 3 Complete)",
-             size=18, color=MINT_GLOW)
+    add_text(s, Inches(0.85), Inches(2.5), Inches(8.2), Inches(0.7),
+             "Questions & Discussion  •  Stage 1 Benchmark & Stage 2 Dashboard Complete  •  Stage 3 Agent Planned",
+             size=15, color=MINT_GLOW)
     add_rect(s, Inches(0.85), Inches(3.38), Inches(7.0), Inches(0.04), fill=MINT_GLOW)
     for i, (name, sid) in enumerate(TEAM):
         cx = 0.85 + (i % 2) * 3.55
@@ -683,12 +717,11 @@ def build_deck():
         add_rect(s, Inches(cx), Inches(cy), Inches(3.35), Inches(0.68), fill=RGBColor(0x09, 0x62, 0x4A), line=MINT_GLOW, line_pt=0.8, rounded=True)
         add_text(s, Inches(cx + 0.15), Inches(cy + 0.08), Inches(3.05), Inches(0.3), name, size=14, color=WHITE, bold=True)
         add_text(s, Inches(cx + 0.15), Inches(cy + 0.36), Inches(3.05), Inches(0.24), f"Student ID: {sid}", size=10.5, color=MINT_GLOW)
-    add_text(s, Inches(0.85), Inches(5.85), Inches(7.8), Inches(0.95),
-             "GitHub: https://github.com/Laila9445/MicrobiomePilot\nAll 17 figures, 8/8 Cohort-70 taxonomies, 12/12 Mock-12 evaluations, 48/48 DA combos,\n18-page PDF report, Streamlit GUI, and autonomous Agent verified & pushed.",
+    add_text(s, Inches(0.85), Inches(5.85), Inches(8.0), Inches(0.95),
+             "GitHub: https://github.com/Laila9445/MicrobiomePilot\nAll 17 figures, 8/8 Cohort-70 taxonomies, 12/12 Mock-12 evaluations, 48/48 DA combos,\n18-page PDF report, and interactive Dashboard GUI (with 4 live screenshots) verified & pushed.",
              size=11.5, color=RGBColor(0xCC, 0xFB, 0xF1))
     add_fade_transition(s)
 
-    # Fix slide count footer label accuracy (actual slides built = pn)
     prs.save(str(OUT_PPTX))
     print(f"PPTX SAVED: {OUT_PPTX} | Slides: {len(prs.slides)} | Size: {OUT_PPTX.stat().st_size / 1024 / 1024:.2f} MB")
 
