@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "quality control/trimmed_mock_12_manifest.csv": "1f9ac581d5717129b65378a5a36a55ce",
+    "part_4/unoise3/run_unoise3.py": "99014d0298440fba1ad49d25e4c6d1fe"
+  },
+  "params_md5": "b2e5c43793ee4e17b7a841b1b81f6cfc",
+  "params": {
+    "maxee": 1.0,
+    "minsize": 8,
+    "unoise_alpha": 2.0,
+    "map_id": 0.97
+  },
+  "status": "SUCCESS",
+  "runtime_s": 147.43,
+  "versions": {},
+  "message": "previous cache state: MISSING",
+  "finished_at": "2026-12-21T17:40:51+0000",
+  "features": 27,
+  "total_counts": 1319701
+}

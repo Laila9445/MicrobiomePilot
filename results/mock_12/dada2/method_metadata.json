@@ -1,0 +1,53 @@
+{
+  "method": "DADA2",
+  "dataset": "mock_12",
+  "feature_type": "ASV",
+  "input_type": "Previously trimmed paired-end FASTQ",
+  "input_manifest": "/home/antigravity/MicrobiomePilot/quality control/trimmed_mock_12_manifest.csv",
+  "samples_processed": 1,
+  "features_recovered": 28,
+  "input_forward_reads": 1340061,
+  "input_reverse_reads": 1340061,
+  "merged_read_pairs": 1313308,
+  "nonchim_read_pairs": 1307474,
+  "overall_nonchim_retention_percent": 97.5682,
+  "software": {
+    "R": "R version 4.3.3 (2024-02-29)",
+    "dada2": "1.30.0",
+    "Biostrings": "2.70.1",
+    "ShortRead": "1.60.0",
+    "jsonlite": "2.0.0",
+    "Bioconductor": null
+  },
+  "parameters": {
+    "dataset": "mock_12",
+    "method": "DADA2",
+    "input_type": "Previously trimmed paired-end FASTQ",
+    "additional_filtering": false,
+    "error_learning_nbases": 100000000,
+    "pooling": false,
+    "merge_min_overlap": 20,
+    "merge_max_mismatch": 0,
+    "chimera_method": "consensus",
+    "multithread": 4,
+    "feature_type": "ASV"
+  },
+  "primers": {
+    "forward": "GTGCCAGCMGCCGCGGTAA",
+    "reverse": "GGACTACHVGGGTWTCTAAT",
+    "target_region": "16S V4 (515F-806R)"
+  },
+  "checkpoint_policy": "Existing cohort_70 RDS checkpoints are reused when present. Checkpoint files must correspond to the manifest and parameters recorded for this completed cohort_70 run.",
+  "execution_started": "2026-12-21 17:46:22.07081",
+  "execution_finished": "2026-12-21 17:50:01.947678",
+  "output_files": {
+    "feature_table": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/feature_table.csv",
+    "representative_sequences": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/representative_sequences.fasta",
+    "asv_mapping": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/asv_mapping.csv",
+    "read_tracking": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/read_tracking.csv",
+    "processing_statistics": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/processing_statistics.csv",
+    "method_metadata": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/method_metadata.json",
+    "execution_status": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/execution_status.json",
+    "execution_log": "/home/antigravity/MicrobiomePilot/results/mock_12/dada2/execution.log"
+  }
+}

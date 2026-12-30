@@ -1,0 +1,12 @@
+"metric","value"
+"Samples processed",1
+"Input forward reads",1340061
+"Input reverse reads",1340061
+"Denoised forward reads",1339598
+"Denoised reverse reads",1334568
+"Merged read pairs",1313308
+"Non-chimeric read pairs",1307474
+"Chimeric reads removed",5834
+"Initial unique merged sequences",29
+"Final non-chimeric ASVs",28
+"Overall non-chimeric retention from input forward reads (%)",97.5682450276517

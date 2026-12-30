@@ -1,0 +1,4 @@
+run,features,exact,near_97,unmatched,total_reads,pct_reads_exact,pct_reads_near_97,pct_reads_unmatched
+DADA2 (Full-Depth),28,23,1,4,1307474,99.977,0.003,0.019
+UNOISE3 (Full-Depth),27,21,1,5,1319701,99.977,0.002,0.021
+UNOISE3 (Trimmomatic),36,21,1,14,1591137,99.907,0.002,0.091

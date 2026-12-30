@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "quality control/trimmed_mock_12_manifest.csv": "1f9ac581d5717129b65378a5a36a55ce",
+    "part_3/dada2/run_dada2.R": "69f6e0121b6d0d9d4247b89d4dad23ae"
+  },
+  "params_md5": "eecaf3f34705f23914a0f5aa2be8cc95",
+  "params": {
+    "minOverlap": 20,
+    "maxMismatch": 0,
+    "chimera": "consensus"
+  },
+  "status": "SUCCESS",
+  "runtime_s": 237.29,
+  "versions": {},
+  "message": "previous cache state: MISSING",
+  "finished_at": "2026-12-21T17:50:02+0000",
+  "features": 28,
+  "total_counts": 1307474
+}

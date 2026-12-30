@@ -1,0 +1,326 @@
+"feature_id","Kingdom","Phylum","Class","Order","Family","Genus","Species"
+"Otu0001","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","vulgatus"
+"Otu0002","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0003","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0004","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Escherichia-Shigella",NA
+"Otu0005","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter","faecis"
+"Otu0006","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"Otu0007","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","massiliensis"
+"Otu0008","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","uniformis"
+"Otu0009","Bacteria","Verrucomicrobiota","Verrucomicrobiia","Verrucomicrobiales","Akkermansiaceae","Akkermansia","muciniphila"
+"Otu0010","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia","inulinivorans"
+"Otu0011","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0012","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Segatella",NA
+"Otu0013","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerostipes","hadrus"
+"Otu0014","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Dorea","longicatena"
+"Otu0015","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium","nucleatum"
+"Otu0016","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Dialister","invisus"
+"Otu0017","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"Otu0018","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","caccae"
+"Otu0019","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"Otu0020","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Ruminococcus] gnavus group",NA
+"Otu0021","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"Otu0022","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"Otu0023","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Tannerellaceae","Parabacteroides","merdae"
+"Otu0024","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"Otu0025","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Parasutterella","excrementihominis"
+"Otu0026","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"Otu0027","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger","formicilis"
+"Otu0028","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Sutterella","wadsworthensis"
+"Otu0029","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Citrobacter",NA
+"Otu0030","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","putredinis"
+"Otu0031","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0032","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"Otu0033","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes",NA
+"Otu0034","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Pasteurellaceae","Haemophilus",NA
+"Otu0035","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium","edouardi"
+"Otu0036","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Fusicatenibacter","saccharivorans"
+"Otu0037","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger",NA
+"Otu0038","Bacteria","Pseudomonadota","Alphaproteobacteria","Alphaproteobacteria_unclassified","Alphaproteobacteria_unclassified","Alphaproteobacteria_unclassified",NA
+"Otu0039","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Veillonella",NA
+"Otu0040","Bacteria","Thermodesulfobacteriota","Desulfovibrionia","Desulfovibrionales","Desulfovibrionaceae","Bilophila","wadsworthia"
+"Otu0041","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"Otu0042","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Sutterella","wadsworthensis"
+"Otu0044","Bacteria","Actinomycetota","Actinobacteria","Bifidobacteriales","Bifidobacteriaceae","Bifidobacterium",NA
+"Otu0045","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0046","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"Otu0047","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"Otu0049","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Megasphaera","massiliensis"
+"Otu0050","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Erysipelotrichaceae UCG-003","bacterium"
+"Otu0051","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0052","Bacteria","Bacillota","Negativicutes","Acidaminococcales","Acidaminococcaceae","Acidaminococcus","intestini"
+"Otu0053","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"Otu0054","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Coprococcus","comes"
+"Otu0055","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","obeum"
+"Otu0056","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"Otu0057","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"Otu0058","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"Otu0059","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0060","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","massiliensis"
+"Otu0061","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Flavonifractor","plautii"
+"Otu0062","Bacteria","Bacillota","Negativicutes","Acidaminococcales","Acidaminococcaceae","Phascolarctobacterium","faecium"
+"Otu0064","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group","bacterium"
+"Otu0066","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Dorea","formicigenerans"
+"Otu0067","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0068","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0070","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","faecis"
+"Otu0071","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Porphyromonadaceae","Porphyromonas",NA
+"Otu0072","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Eisenbergiella","tayi"
+"Otu0073","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus","bromii"
+"Otu0074","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"Otu0076","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"Otu0077","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia",NA
+"Otu0078","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Coprococcus","catus"
+"Otu0079","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Marinifilaceae","Odoribacter","splanchnicus"
+"Otu0080","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","ovatus"
+"Otu0081","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"Otu0082","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospira","pectinoschiza"
+"Otu0084","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"Otu0085","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-003",NA
+"Otu0086","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0088","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0089","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospira","pectinoschiza"
+"Otu0092","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0093","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0094","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","GCA-900066575",NA
+"Otu0095","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0096","Bacteria","Bacillota","Clostridia","Clostridia UCG-014","Clostridia UCG-014_unclassified","Clostridia UCG-014_unclassified",NA
+"Otu0097","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0098","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] eligens group",NA
+"Otu0100","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"Otu0101","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0103","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Intestinibacter","bartlettii"
+"Otu0104","Bacteria","Bacillota","Clostridia","Oscillospirales","Butyricicoccaceae","Agathobaculum",NA
+"Otu0105","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Barnesiellaceae","Barnesiella",NA
+"Otu0106","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","coprocola"
+"Otu0107","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae ND3007 group",NA
+"Otu0108","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Thomasclavelia",NA
+"Otu0109","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"Otu0111","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Tannerellaceae","Parabacteroides","distasonis"
+"Otu0112","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillibacter",NA
+"Otu0113","Bacteria","Bacillota","Clostridia","Clostridiales","Clostridiaceae","Clostridium",NA
+"Otu0114","Bacteria","Thermodesulfobacteriota","Desulfovibrionia","Desulfovibrionales","Desulfovibrionaceae","Desulfovibrio","piger"
+"Otu0117","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus","bicirculans"
+"Otu0118","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruthenibacterium","lactatiformans"
+"Otu0119","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] xylanophilum group",NA
+"Otu0120","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0121","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"Otu0122","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Faecalimonas","umbilicata"
+"Otu0123","Bacteria","Bacillota","Clostridia","Clostridiales","Clostridiaceae","Clostridium",NA
+"Otu0124","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"Otu0125","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","[Eubacterium] siraeum group",NA
+"Otu0126","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","eggerthii"
+"Otu0128","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"Otu0130","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0131","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","stercoris"
+"Otu0132","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"Otu0133","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Coriobacteriaceae","Collinsella","aerofaciens"
+"Otu0135","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","CAG-56",NA
+"Otu0136","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0137","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"Otu0138","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Frisingicoccus",NA
+"Otu0140","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"Otu0141","Bacteria","Bacillota","Clostridia","Oscillospirales","[Eubacterium] coprostanoligenes group","[Eubacterium] coprostanoligenes group_unclassified",NA
+"Otu0143","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"Otu0144","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Selenomonadaceae","Selenomonadaceae_unclassified",NA
+"Otu0145","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] ventriosum group",NA
+"Otu0146","Bacteria","Bacillota","Clostridia","Monoglobales","Monoglobaceae","Monoglobus",NA
+"Otu0149","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","CAG-352",NA
+"Otu0151","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","NK4A214 group",NA
+"Otu0154","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0155","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0157","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus","callidus"
+"Otu0158","Bacteria","Actinomycetota","Actinobacteria","Mycobacteriales","Corynebacteriaceae","Corynebacterium",NA
+"Otu0159","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-009",NA
+"Otu0162","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"Otu0164","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"Otu0165","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Faecalitalea",NA
+"Otu0166","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Barnesiellaceae","Coprobacter","fastidiosus"
+"Otu0170","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0172","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Neisseriaceae","Eikenella","corrodens"
+"Otu0174","Bacteria","Bacillota","Bacilli","Lactobacillales","Enterococcaceae","Enterococcus",NA
+"Otu0175","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Marinifilaceae","Butyricimonas",NA
+"Otu0177","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Negativibacillus",NA
+"Otu0178","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Longibaculum","muris"
+"Otu0179","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","[Clostridium] innocuum group",NA
+"Otu0180","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Megasphaera","micronuciformis"
+"Otu0181","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae FCS020 group",NA
+"Otu0184","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0185","Archaea","Methanobacteriota","Methanobacteria","Methanobacteriales","Methanobacteriaceae","Methanobrevibacter",NA
+"Otu0187","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Faecalimonas",NA
+"Otu0188","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Pasteurellaceae","Pasteurellaceae_unclassified",NA
+"Otu0190","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"Otu0191","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Segatella",NA
+"Otu0192","Bacteria","Actinomycetota","Actinobacteria","Micrococcales","Micrococcaceae","Rothia","mucilaginosa"
+"Otu0194","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","lwoffii"
+"Otu0196","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Intestinimonas",NA
+"Otu0197","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA
+"Otu0201","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0202","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Sellimonas","intestinalis"
+"Otu0203","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"Otu0204","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA
+"Otu0205","Bacteria","Bacillota","Clostridia","Oscillospirales","[Eubacterium] coprostanoligenes group","[Eubacterium] coprostanoligenes group_unclassified",NA
+"Otu0206","Bacteria","Bacillota","Clostridia","Clostridiales","Clostridiaceae","Clostridium","paraputrificum"
+"Otu0210","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"Otu0212","Bacteria","Actinomycetota","Actinobacteria","Actinomycetales","Actinomycetaceae","Schaalia","odontolytica"
+"Otu0214","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","obesi"
+"Otu0215","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Anaerococcus","vaginalis"
+"Otu0216","Bacteria","Bacillota","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus",NA
+"Otu0219","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillospiraceae_unclassified",NA
+"Otu0222","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Holdemania","filiformis"
+"Otu0223","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0225","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Ruminococcus] gauvreauii group",NA
+"Otu0229","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Romboutsia",NA
+"Otu0231","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Eggerthellaceae","Eggerthella","lenta"
+"Otu0232","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0233","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-003",NA
+"Otu0234","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Thomasclavelia",NA
+"Otu0235","Bacteria","Bacillota","Clostridia","Oscillospirales","[Eubacterium] coprostanoligenes group","[Eubacterium] coprostanoligenes group_unclassified",NA
+"Otu0236","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0238","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerostipes","caccae"
+"Otu0239","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0241","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"Otu0242","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"Otu0243","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"Otu0244","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Cloacibacterium",NA
+"Otu0247","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"Otu0250","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0251","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA
+"Otu0252","Bacteria","Bacillota","Bacilli","Staphylococcales","Gemellaceae","Gemella",NA
+"Otu0257","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcaceae_unclassified",NA
+"Otu0258","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcaceae_unclassified",NA
+"Otu0259","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0261","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae AC2044 group",NA
+"Otu0264","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Intestinimonas","massiliensis"
+"Otu0271","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Coprococcus","eutactus"
+"Otu0273","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","ihumii"
+"Otu0274","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"Otu0280","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Intestinimonas","butyriciproducens"
+"Otu0282","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Terrisporobacter","mayombei"
+"Otu0287","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Dielma","fastidiosa"
+"Otu0292","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Butyribacter",NA
+"Otu0295","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Peptostreptococcus","anaerobius"
+"Otu0296","Bacteria","Cyanobacteriota","Cyanobacteriia","Chloroplast","Chloroplast_unclassified","Chloroplast_unclassified",NA
+"Otu0299","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcaceae_unclassified",NA
+"Otu0301","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillospira",NA
+"Otu0304","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Tepidimonas",NA
+"Otu0305","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Parvimonas","micra"
+"Otu0307","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Ottowia",NA
+"Otu0309","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0310","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Hungatella",NA
+"Otu0312","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Pseudoflavonifractor","capillosus"
+"Otu0313","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"Otu0314","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Anaerotruncus","colihominis"
+"Otu0316","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"Otu0318","Bacteria","Bacillota","Clostridia","Oscillospirales","Butyricicoccaceae","Agathobaculum","desmolans"
+"Otu0319","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae_unclassified",NA
+"Otu0320","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Turicibacter","sanguinis"
+"Otu0321","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Extibacter",NA
+"Otu0322","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0323","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0326","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0327","Bacteria","Bacillota","Clostridia","Oscillospirales","Butyricicoccaceae","UCG-009",NA
+"Otu0329","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"Otu0331","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillibacter",NA
+"Otu0334","Bacteria","Actinomycetota","Actinobacteria","Mycobacteriales","Corynebacteriaceae","Corynebacterium",NA
+"Otu0335","Bacteria","Campylobacterota","Campylobacteria","Campylobacterales","Campylobacteraceae","Campylobacter","curvus"
+"Otu0336","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Marvinbryantia",NA
+"Otu0339","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes",NA
+"Otu0342","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"Otu0343","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"Otu0356","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII UCG-001",NA
+"Otu0360","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Segatella",NA
+"Otu0365","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Phocea","massiliensis"
+"Otu0372","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Peptoniphilus",NA
+"Otu0373","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"Otu0378","Bacteria","Campylobacterota","Campylobacteria","Campylobacterales","Campylobacteraceae","Campylobacter","gracilis"
+"Otu0379","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"Otu0380","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","DTU089",NA
+"Otu0382","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Lactococcus",NA
+"Otu0383","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0385","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"Otu0386","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"Otu0388","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Paludicola",NA
+"Otu0393","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Candidatus Soleaferrea",NA
+"Otu0398","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Morganellaceae","Proteus",NA
+"Otu0401","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcaceae_unclassified",NA
+"Otu0408","Bacteria","Actinomycetota","Actinobacteria","Mycobacteriales","Corynebacteriaceae","Lawsonella","clevelandensis"
+"Otu0410","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","GCA-900066755",NA
+"Otu0415","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","[Clostridium] methylpentosum group",NA
+"Otu0416","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA
+"Otu0417","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0421","Bacteria","Bacillota","Clostridia","Monoglobales","Monoglobaceae","Monoglobus","pectinilyticus"
+"Otu0425","Bacteria","Bacillota","Clostridia","Clostridia_unclassified","Clostridia_unclassified","Clostridia_unclassified",NA
+"Otu0426","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Eggerthellaceae","Asaccharobacter",NA
+"Otu0434","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Anaerofilum",NA
+"Otu0436","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0438","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes",NA
+"Otu0439","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Atopobiaceae","Lancefieldella","parvula"
+"Otu0442","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"Otu0444","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Prevotella","corporis"
+"Otu0446","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Finegoldia","magna"
+"Otu0452","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"Otu0453","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0455","Bacteria","Actinomycetota","Actinobacteria","Actinomycetales","Actinomycetaceae","Actinomyces","graevenitzii"
+"Otu0456","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia",NA
+"Otu0458","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0459","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0462","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"Otu0468","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0469","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","[Eubacterium] brachy group",NA
+"Otu0470","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Longibaculum",NA
+"Otu0474","Bacteria","Pseudomonadota","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas",NA
+"Otu0477","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"Otu0480","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0481","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Candidatus Soleaferrea",NA
+"Otu0482","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"Otu0483","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Solobacterium","moorei"
+"Otu0484","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0485","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Oxalobacter","formigenes"
+"Otu0487","Bacteria","Pseudomonadota","Gammaproteobacteria","Lysobacterales","Lysobacteraceae","Stenotrophomonas",NA
+"Otu0490","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia",NA
+"Otu0491","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0493","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"Otu0494","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","[Eubacterium] brachy group",NA
+"Otu0495","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0496","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0498","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Aquabacterium",NA
+"Otu0501","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0509","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Acidovorax",NA
+"Otu0515","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0517","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Coriobacteriales Incertae Sedis","Coriobacteriales Incertae Sedis_unclassified",NA
+"Otu0527","Bacteria","Actinomycetota","Actinobacteria","Micrococcales","Micrococcaceae","Rothia","dentocariosa"
+"Otu0534","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",NA
+"Otu0542","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0556","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus",NA
+"Otu0574","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"Otu0575","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0584","Bacteria","Bacillota","Clostridia","Lachnospirales","Defluviitaleaceae","Defluviitaleaceae UCG-011",NA
+"Otu0585","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0595","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"Otu0601","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger",NA
+"Otu0617","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0625","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"Otu0627","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0634","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"Otu0638","Bacteria","Pseudomonadota","Alphaproteobacteria","Rickettsiales","Mitochondria","Mitochondria_unclassified",NA
+"Otu0655","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"Otu0663","Bacteria","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Hydrotalea","flava"
+"Otu0668","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Yersiniaceae","Yersinia",NA
+"Otu0675","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"Otu0678","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"Otu0683","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"Otu0686","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0707","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger",NA
+"Otu0714","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0720","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia",NA
+"Otu0722","Bacteria","Bacillota","Clostridia","Oscillospirales","Ethanoligenenaceae","Acetanaerobacterium",NA
+"Otu0738","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0753","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Cupriavidus","gilardii"
+"Otu0774","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium",NA
+"Otu0800","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"Otu0801","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"Otu0867","Bacteria","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Lacibacter","cauensis"
+"Otu0877","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerostipes",NA
+"Otu0895","Bacteria","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium",NA
+"Otu0978","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA

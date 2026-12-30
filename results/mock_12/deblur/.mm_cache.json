@@ -1,0 +1,12 @@
+{
+  "inputs": {},
+  "params_md5": "cefbbc9e9b0695d41717ccf8df91a2de",
+  "params": {
+    "reason": "NOT_SUPPORTED in active environment: legacy Python 3.8 deblur CLI is isolated from the R 4.3+/Python 3.11+ engine (Brief README Section 'Software and setup'). Cohort_70 uses EXISTING_VALID cached table."
+  },
+  "status": "NOT_SUPPORTED",
+  "runtime_s": 0.0,
+  "versions": {},
+  "message": "NOT_SUPPORTED in active environment: legacy Python 3.8 deblur CLI is isolated from the R 4.3+/Python 3.11+ engine (Brief README Section 'Software and setup'). Cohort_70 uses EXISTING_VALID cached table.",
+  "finished_at": "2026-12-21T17:53:19+0000"
+}

@@ -1,0 +1,6 @@
+"file","path","exists","size_bytes","valid"
+"feature_table","/home/antigravity/MicrobiomePilot/results/mock_12/dada2/feature_table.csv",TRUE,611,TRUE
+"representative_sequences","/home/antigravity/MicrobiomePilot/results/mock_12/dada2/representative_sequences.fasta",TRUE,7697,TRUE
+"asv_mapping","/home/antigravity/MicrobiomePilot/results/mock_12/dada2/asv_mapping.csv",TRUE,8267,TRUE
+"read_tracking","/home/antigravity/MicrobiomePilot/results/mock_12/dada2/read_tracking.csv",TRUE,458,TRUE
+"processing_statistics","/home/antigravity/MicrobiomePilot/results/mock_12/dada2/processing_statistics.csv",TRUE,402,TRUE

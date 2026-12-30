@@ -1,0 +1,2 @@
+sample_id,subject_id,disease_status,sra_run,included_in_pilot,raw_pairs,kept_pairs,pct_retained,dropped_truncQ2_short,dropped_ambig_N,dropped_maxEE,trunc_len_R1,trunc_len_R2,trimmed_r1_path,trimmed_r2_path
+Extreme.1,mock-12,Mock_27_Strains,SRR2990088,Mock,2040485,1340061,65.67,0,0,700424,230,180,quality control/trimmed_fastq/Extreme.1/mock-forward-read.fastq.gz,quality control/trimmed_fastq/Extreme.1/mock-reverse-read.fastq.gz

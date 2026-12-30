@@ -1,0 +1,49 @@
+{
+  "os": "Linux",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.11.17",
+  "is_windows": false,
+  "tools": {
+    "Rscript": {
+      "executable": "/home/antigravity/mamba/envs/mm/bin/Rscript",
+      "available": true,
+      "version": "Rscript (R) version 4.3.3 (2024-02-29)"
+    },
+    "vsearch": {
+      "executable": "/home/antigravity/mamba/envs/mm/bin/vsearch",
+      "available": true,
+      "version": "Rognes T, Flouri T, Nichols B, Quince C, Mahe F (2016)"
+    },
+    "blastn": {
+      "executable": "/home/antigravity/mamba/envs/mm/bin/blastn",
+      "available": true,
+      "version": "blastn: 2.17.0+"
+    },
+    "makeblastdb": {
+      "executable": "/home/antigravity/mamba/envs/mm/bin/makeblastdb",
+      "available": true,
+      "version": "makeblastdb: 2.17.0+"
+    },
+    "mothur": {
+      "executable": "/home/antigravity/mamba/envs/mm/bin/mothur",
+      "available": true,
+      "version": "Linux"
+    },
+    "deblur": {
+      "executable": null,
+      "available": false,
+      "version": null
+    }
+  },
+  "r_packages": {
+    "dada2": "1.30.0",
+    "ALDEx2": "1.34.0",
+    "ANCOMBC": "2.4.0",
+    "Maaslin2": "1.18.0",
+    "DESeq2": "1.42.0",
+    "lefser": "1.25.5",
+    "LinDA": "0.2.0",
+    "vegan": "2.7.1",
+    "Biostrings": "2.70.1"
+  }
+}

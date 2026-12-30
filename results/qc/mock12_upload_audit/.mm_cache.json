@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "Mock12/Trimmomatic/logs/statsSummaryFile": "ba46e5e2131d4e90d57ccbe15a49f6b4",
+    "Mock12/Trimmomatic/paired/mock-forward.trim.fq.gz": "ae28623180a717afb4de9bc382cb4dab",
+    "Mock12/Trimmomatic/paired/mock-reverse.trim.fq.gz": "aa27e5808079872fd859453b390b36a7"
+  },
+  "params_md5": "03e3dfed9eab7bfc42d01f4e8ef1a903",
+  "params": {
+    "audit_v": 1
+  },
+  "status": "SUCCESS",
+  "runtime_s": 20.38,
+  "versions": {},
+  "message": "previous cache state: EXISTING_VALID",
+  "finished_at": "2026-12-21T17:33:45+0000",
+  "trimmomatic": {
+    "input_read_pairs": 2040485,
+    "both_surviving_reads": 2012642,
+    "both_surviving_read_percent": 98.64,
+    "forward_only_surviving_reads": 24664,
+    "forward_only_surviving_read_percent": 1.21,
+    "reverse_only_surviving_reads": 1935,
+    "reverse_only_surviving_read_percent": 0.09,
+    "dropped_reads": 1244,
+    "dropped_read_percent": 0.06
+  }
+}

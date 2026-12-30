@@ -1,0 +1,71 @@
+sample_id,subject_id,group,subtype,disease_code,age_years,sex,center,included_in_pilot,sample_type,body_site,collection_timepoint,sra_run,ibdmdb_external_id,biosample,raw_read_pairs,drive_group_raw,github_group_raw,binary_group
+C3001CSC1,C3001,Crohns,Crohns,CD,43.0,F,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704338,206615,SAMN08513966,22394,IBD,Crohns,IBD
+C3002CSC2,C3002,Crohns,Crohns,CD,76.0,F,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704341,206619,SAMN08513969,7355,IBD,Crohns,IBD
+C3016CSC2,C3016,Crohns,Crohns,CD,32.0,F,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704384,206646,SAMN08513988,56274,IBD,Crohns,IBD
+C3023CSC2,C3023,Crohns,Crohns,CD,60.0,M,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704401,206660,SAMN08513996,54028,IBD,Crohns,IBD
+H4039CSC1,H4039,Crohns,Crohns,CD,12.0,F,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704247,206769,SAMN08514061,8597,IBD,Crohns,IBD
+M2008CSC2,M2008,Crohns,Crohns,CD,30.0,F,MGH,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704288,206538,SAMN08514072,19938,IBD,Crohns,IBD
+P6016CSC3,P6016,Crohns,Crohns,CD,16.0,M,MGH Pediatrics,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704239,219654,SAMN08514131,35387,IBD,Crohns,IBD
+P6028CSC1,P6028,Crohns,Crohns,CD,9.0,M,MGH Pediatrics,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704390,219675,SAMN08514140,38060,IBD,Crohns,IBD
+C3006CSC1,C3006,Ulcerative_colitis,Ulcerative_colitis,UC,32.0,M,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704361,206630,SAMN08513981,20844,IBD,Ulcerative_colitis,IBD
+C3032CSC1,C3032,Ulcerative_colitis,Ulcerative_colitis,UC,42.0,F,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704404,206676,SAMN08514005,21148,IBD,Ulcerative_colitis,IBD
+C3037CSC1,C3037,Ulcerative_colitis,Ulcerative_colitis,UC,46.0,F,Cedars-Sinai,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704254,206684,SAMN08514011,53278,IBD,Ulcerative_colitis,IBD
+H4010CSC1,H4010,Ulcerative_colitis,Ulcerative_colitis,UC,13.0,M,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704294,206713,SAMN08514029,50457,IBD,Ulcerative_colitis,IBD
+H4040CSC1,H4040,Ulcerative_colitis,Ulcerative_colitis,UC,17.0,F,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704368,206770,SAMN08514063,62958,IBD,Ulcerative_colitis,IBD
+H4044CSC2,H4044,Ulcerative_colitis,Ulcerative_colitis,UC,16.0,M,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704284,224326,SAMN08514068,73967,IBD,Ulcerative_colitis,IBD
+M2064CSC2,M2064,Ulcerative_colitis,Ulcerative_colitis,UC,74.0,M,MGH,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704377,215062,SAMN08514109,28808,IBD,Ulcerative_colitis,IBD
+P6025CSC2,P6025,Ulcerative_colitis,Ulcerative_colitis,UC,17.0,M,MGH Pediatrics,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704393,219669,SAMN08514139,55488,IBD,Ulcerative_colitis,IBD
+H4009CSC1,H4009,Control,Control,nonIBD,6.0,F,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704269,206711,SAMN08514027,60937,control,Control,Control
+H4013CSC1,H4013,Control,Control,nonIBD,8.0,M,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704296,206719,SAMN08514031,50080,control,Control,Control
+H4022CSC1,H4022,Control,Control,nonIBD,9.0,F,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704319,206739,SAMN08514047,62687,control,Control,Control
+H4024CSC1,H4024,Control,Control,nonIBD,11.0,M,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704328,206742,SAMN08514051,64151,control,Control,Control
+H4045CSC1,H4045,Control,Control,nonIBD,14.0,F,Cincinnati,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704283,224324,SAMN08514069,56224,control,Control,Control
+M2041CSC1,M2041,Control,Control,nonIBD,55.0,M,MGH,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704306,215008,SAMN08514098,21620,control,Control,Control
+M2060CSC1,M2060,Control,Control,nonIBD,62.0,F,MGH,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704300,215056,SAMN08514104,36955,control,Control,Control
+M2072CSC1,M2072,Control,Control,nonIBD,51.0,M,MGH,Yes,biopsy,Rectum,Visit 1 (baseline),SRR6704373,215074,SAMN08514113,17843,control,Control,Control
+C3017CSC1,C3017,Crohns,Crohns,CD,45.0,M,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704383,206648,SAMN08513989,46173,IBD,Crohns,IBD
+C3031CSC2,C3031,Crohns,Crohns,CD,,F,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704403,206673,SAMN08514004,39582,IBD,Crohns,IBD
+C3035CSC2,C3035,Crohns,Crohns,CD,62.0,M,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704255,206682,SAMN08514010,5737,IBD,Crohns,IBD
+H4001CSC1,H4001,Crohns,Crohns,CD,14.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704252,206695,SAMN08514013,9697,IBD,Crohns,IBD
+H4004CSC1,H4004,Crohns,Crohns,CD,14.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704251,206700,SAMN08514014,78295,IBD,Crohns,IBD
+H4006CSC2,H4006,Crohns,Crohns,CD,8.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704271,206701,SAMN08514018,26546,IBD,Crohns,IBD
+H4007CSC2,H4007,Crohns,Crohns,CD,15.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704273,206709,SAMN08514020,44935,IBD,Crohns,IBD
+H4014CSC1,H4014,Crohns,Crohns,CD,10.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704291,206720,SAMN08514032,64211,IBD,Crohns,IBD
+H4017CSC2,H4017,Crohns,Crohns,CD,16.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704317,206727,SAMN08514039,64327,IBD,Crohns,IBD
+H4020CSC1,H4020,Crohns,Crohns,CD,13.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704311,206734,SAMN08514045,71697,IBD,Crohns,IBD
+H4028CSC2,H4028,Crohns,Crohns,CD,13.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704246,206751,SAMN08514054,64618,IBD,Crohns,IBD
+H4031CSC2,H4031,Crohns,Crohns,CD,12.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704270,206755,SAMN08514056,69012,IBD,Crohns,IBD
+H4038CSC1,H4038,Crohns,Crohns,CD,15.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704412,206767,SAMN08514059,31349,IBD,Crohns,IBD
+H4043CSC2,H4043,Crohns,Crohns,CD,14.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704356,224328,SAMN08514066,60569,IBD,Crohns,IBD
+M2014CSC1,M2014,Crohns,Crohns,CD,30.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704280,206548,SAMN08514076,16544,IBD,Crohns,IBD
+M2021CSC1,M2021,Crohns,Crohns,CD,26.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704264,206562,SAMN08514078,33369,IBD,Crohns,IBD
+M2025CSC1,M2025,Crohns,Crohns,CD,43.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704260,206570,SAMN08514082,63045,IBD,Crohns,IBD
+M2027CSC2,M2027,Crohns,Crohns,CD,41.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704324,206605,SAMN08514089,29801,IBD,Crohns,IBD
+M2028CSC2,M2028,Crohns,Crohns,CD,24.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704326,206609,SAMN08514091,26053,IBD,Crohns,IBD
+M2034CSC1,M2034,Crohns,Crohns,CD,22.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704323,214995,SAMN08514094,43259,IBD,Crohns,IBD
+M2068CSC1,M2068,Crohns,Crohns,CD,19.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704376,215075,SAMN08514110,47145,IBD,Crohns,IBD
+P6005CSC1,P6005,Crohns,Crohns,CD,11.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704347,219633,SAMN08514119,33942,IBD,Crohns,IBD
+P6024CSC1,P6024,Crohns,Crohns,CD,16.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704410,219668,SAMN08514137,11944,IBD,Crohns,IBD
+P6033CSC1,P6033,Crohns,Crohns,CD,15.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704394,219691,SAMN08514142,36018,IBD,Crohns,IBD
+C3015CSC1,C3015,Ulcerative_colitis,Ulcerative_colitis,UC,50.0,F,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704359,206644,SAMN08513985,20485,IBD,Ulcerative_colitis,IBD
+C3029CSC1,C3029,Ulcerative_colitis,Ulcerative_colitis,UC,32.0,M,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704400,206670,SAMN08513999,56541,IBD,Ulcerative_colitis,IBD
+C3034CSC2,C3034,Ulcerative_colitis,Ulcerative_colitis,UC,36.0,F,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704257,206678,SAMN08514008,28107,IBD,Ulcerative_colitis,IBD
+H4019CSC1,H4019,Ulcerative_colitis,Ulcerative_colitis,UC,11.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704312,206732,SAMN08514042,55050,IBD,Ulcerative_colitis,IBD
+H4035CSC1,H4035,Ulcerative_colitis,Ulcerative_colitis,UC,16.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704389,206762,SAMN08514057,40203,IBD,Ulcerative_colitis,IBD
+H4042CSC1,H4042,Ulcerative_colitis,Ulcerative_colitis,UC,15.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704407,224330,SAMN08514064,50722,IBD,Ulcerative_colitis,IBD
+M2026CSC3,M2026,Ulcerative_colitis,Ulcerative_colitis,UC,21.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704259,206572,SAMN08514087,32194,IBD,Ulcerative_colitis,IBD
+M2069CSC1,M2069,Ulcerative_colitis,Ulcerative_colitis,UC,29.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704374,215080,SAMN08514112,53072,IBD,Ulcerative_colitis,IBD
+P6012CSC1,P6012,Ulcerative_colitis,Ulcerative_colitis,UC,16.0,F,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704351,219643,SAMN08514123,41144,IBD,Ulcerative_colitis,IBD
+P6013CSC1,P6013,Ulcerative_colitis,Ulcerative_colitis,UC,6.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704353,219646,SAMN08514125,45291,IBD,Ulcerative_colitis,IBD
+C3022CSC2,C3022,Control,Control,nonIBD,69.0,M,Cedars-Sinai,No,biopsy,Rectum,Visit 1 (baseline),SRR6704380,206658,SAMN08513994,42061,control,Control,Control
+H4008CSC1,H4008,Control,Control,nonIBD,13.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704276,206704,SAMN08514023,51279,control,Control,Control
+H4016CSC1,H4016,Control,Control,nonIBD,10.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704299,206726,SAMN08514036,62233,control,Control,Control
+H4018CSC1,H4018,Control,Control,nonIBD,13.0,F,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704314,206730,SAMN08514040,19796,control,Control,Control
+H4023CSC1,H4023,Control,Control,nonIBD,16.0,M,Cincinnati,No,biopsy,Rectum,Visit 1 (baseline),SRR6704330,206741,SAMN08514049,54427,control,Control,Control
+M2039CSC1,M2039,Control,Control,nonIBD,40.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704333,215004,SAMN08514096,7999,control,Control,Control
+M2042CSC1,M2042,Control,Control,nonIBD,44.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704304,215010,SAMN08514100,42833,control,Control,Control
+M2061CSC1,M2061,Control,Control,nonIBD,56.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704308,215058,SAMN08514106,34379,control,Control,Control
+M2075CSC1,M2075,Control,Control,nonIBD,61.0,M,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704371,222170,SAMN08514115,15722,control,Control,Control
+M2084CSC1,M2084,Control,Control,nonIBD,23.0,F,MGH,No,biopsy,Rectum,Visit 1 (baseline),SRR6704369,224844,SAMN08514117,27448,control,Control,Control
+P6014CSC2,P6014,Control,Control,nonIBD,15.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704238,219651,SAMN08514128,57311,control,Control,Control
+P6017CSC1,P6017,Control,Control,nonIBD,11.0,M,MGH Pediatrics,No,biopsy,Rectum,Visit 1 (baseline),SRR6704241,219656,SAMN08514133,25767,control,Control,Control

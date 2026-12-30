@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "data/mock/mock-12/Extreme.1/mock-forward-read.fastq.gz": "82a6136bc937c1cb2b4daf263b591bc2",
+    "data/mock/mock-12/Extreme.1/mock-reverse-read.fastq.gz": "ba19a2d946e09a973b9f65608222e03e",
+    "scripts/qc_trim_all70_and_mock.py": "98d65f57e9b7ee1f9661f551fa12e398"
+  },
+  "params_md5": "3dd03e39bdb13f2dcf347d4e417dcb13",
+  "params": {
+    "truncLen": [
+      230,
+      180
+    ],
+    "maxEE": [
+      2.0,
+      2.0
+    ],
+    "maxN": 0
+  },
+  "status": "SUCCESS",
+  "runtime_s": 186.75,
+  "versions": {},
+  "message": "previous cache state: EXISTING_VALID",
+  "finished_at": "2026-12-21T17:33:24+0000",
+  "trim": {
+    "sample_id": "Extreme.1",
+    "subject_id": "mock-12",
+    "disease_status": "Mock_27_Strains",
+    "sra_run": "SRR2990088",
+    "included_in_pilot": "Mock",
+    "raw_pairs": 2040485,
+    "kept_pairs": 1340061,
+    "pct_retained": 65.67,
+    "dropped_truncQ2_short": 0,
+    "dropped_ambig_N": 0,
+    "dropped_maxEE": 700424,
+    "trunc_len_R1": 230,
+    "trunc_len_R2": 180,
+    "trimmed_r1_path": "quality control/trimmed_fastq/Extreme.1/mock-forward-read.fastq.gz",
+    "trimmed_r2_path": "quality control/trimmed_fastq/Extreme.1/mock-reverse-read.fastq.gz"
+  }
+}

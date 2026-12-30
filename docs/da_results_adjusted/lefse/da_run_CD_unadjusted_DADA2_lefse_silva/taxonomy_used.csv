@@ -1,0 +1,226 @@
+"feature_id","Kingdom","Phylum","Class","Order","Family","Genus","Species"
+"DADA2_ASV_000010","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger","formicilis"
+"DADA2_ASV_000014","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger",NA
+"DADA2_ASV_000020","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruthenibacterium","lactatiformans"
+"DADA2_ASV_000022","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Gemmiger",NA
+"DADA2_ASV_000040","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium","prausnitzii"
+"DADA2_ASV_000048","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"DADA2_ASV_000062","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium","prausnitzii"
+"DADA2_ASV_000068","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium","prausnitzii"
+"DADA2_ASV_000079","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Faecalibacterium",NA
+"DADA2_ASV_000117","Bacteria","Pseudomonadota","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified","Pseudomonadota_unclassified",NA
+"DADA2_ASV_001519","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA
+"DADA2_ASV_001520","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas",NA
+"DADA2_ASV_001530","Bacteria","Pseudomonadota","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter",NA
+"DADA2_ASV_001549","Bacteria","Verrucomicrobiota","Verrucomicrobiia","Verrucomicrobiales","Akkermansiaceae","Akkermansia","muciniphila"
+"DADA2_ASV_001636","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Segatella",NA
+"DADA2_ASV_001641","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Segatella",NA
+"DADA2_ASV_001664","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Prevotellaceae","Prevotella","corporis"
+"DADA2_ASV_001693","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","obesi"
+"DADA2_ASV_001696","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","finegoldii"
+"DADA2_ASV_001698","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","shahii"
+"DADA2_ASV_001717","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","vulgatus"
+"DADA2_ASV_001723","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001727","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","massiliensis"
+"DADA2_ASV_001731","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","uniformis"
+"DADA2_ASV_001732","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","uniformis"
+"DADA2_ASV_001733","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001744","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","caccae"
+"DADA2_ASV_001751","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001756","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001759","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","nordii"
+"DADA2_ASV_001762","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001768","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001769","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001770","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001775","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","ovatus"
+"DADA2_ASV_001778","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides","finegoldii"
+"DADA2_ASV_001796","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Tannerellaceae","Parabacteroides",NA
+"DADA2_ASV_001802","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","ihumii"
+"DADA2_ASV_001861","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Marinifilaceae","Odoribacter","splanchnicus"
+"DADA2_ASV_001867","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Tannerellaceae","Parabacteroides","johnsonii"
+"DADA2_ASV_001869","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Tannerellaceae","Parabacteroides","merdae"
+"DADA2_ASV_001885","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes",NA
+"DADA2_ASV_001888","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Rikenellaceae","Alistipes","putredinis"
+"DADA2_ASV_001892","Bacteria","Bacteroidota","Bacteroidia","Bacteroidales","Bacteroidaceae","Bacteroides",NA
+"DADA2_ASV_001925","Bacteria","Thermodesulfobacteriota","Desulfovibrionia","Desulfovibrionales","Desulfovibrionaceae","Bilophila","wadsworthia"
+"DADA2_ASV_001926","Bacteria","Thermodesulfobacteriota","Desulfovibrionia","Desulfovibrionales","Desulfovibrionaceae","Bilophila","wadsworthia"
+"DADA2_ASV_001941","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella",NA
+"DADA2_ASV_001948","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Escherichia-Shigella",NA
+"DADA2_ASV_002004","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Pasteurellaceae","Haemophilus",NA
+"DADA2_ASV_002007","Bacteria","Pseudomonadota","Gammaproteobacteria","Enterobacterales","Pasteurellaceae","Haemophilus",NA
+"DADA2_ASV_002085","Bacteria","Bacillota","Clostridia","Oscillospirales","Butyricicoccaceae","Agathobaculum",NA
+"DADA2_ASV_002136","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"DADA2_ASV_002138","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"DADA2_ASV_002143","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus","bromii"
+"DADA2_ASV_002154","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Eggerthellaceae","Eggerthella","lenta"
+"DADA2_ASV_002159","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillospiraceae_unclassified",NA
+"DADA2_ASV_002187","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcaceae_unclassified",NA
+"DADA2_ASV_002194","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus",NA
+"DADA2_ASV_002198","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Ruminococcus","bicirculans"
+"DADA2_ASV_002212","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Phocea","massiliensis"
+"DADA2_ASV_002233","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Acutalibacter",NA
+"DADA2_ASV_002267","Bacteria","Actinomycetota","Actinobacteria","Actinomycetales","Actinomycetaceae","Schaalia","odontolytica"
+"DADA2_ASV_002283","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"DADA2_ASV_002284","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"DADA2_ASV_002289","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"DADA2_ASV_002299","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-010",NA
+"DADA2_ASV_002319","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerostipes","hadrus"
+"DADA2_ASV_002324","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerostipes","hadrus"
+"DADA2_ASV_002337","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"DADA2_ASV_002343","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Anaerovoracaceae","Family XIII AD3011 group",NA
+"DADA2_ASV_002365","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"DADA2_ASV_002374","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"DADA2_ASV_002383","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002388","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002395","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"DADA2_ASV_002399","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","stercoris"
+"DADA2_ASV_002413","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Ruminococcus] gauvreauii group",NA
+"DADA2_ASV_002423","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","obeum"
+"DADA2_ASV_002426","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"DADA2_ASV_002429","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","caecimuris"
+"DADA2_ASV_002436","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","massiliensis"
+"DADA2_ASV_002437","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"DADA2_ASV_002445","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"DADA2_ASV_002446","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"DADA2_ASV_002455","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Fusicatenibacter","saccharivorans"
+"DADA2_ASV_002466","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002467","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"DADA2_ASV_002470","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Dorea","longicatena"
+"DADA2_ASV_002483","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002491","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"DADA2_ASV_002499","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Eisenbergiella","massiliensis"
+"DADA2_ASV_002504","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Eisenbergiella","tayi"
+"DADA2_ASV_002509","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Ruminococcus] gnavus group",NA
+"DADA2_ASV_002515","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-009",NA
+"DADA2_ASV_002533","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"DADA2_ASV_002539","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Enterocloster",NA
+"DADA2_ASV_002544","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"DADA2_ASV_002546","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"DADA2_ASV_002553","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"DADA2_ASV_002557","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"DADA2_ASV_002560","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","CAG-56",NA
+"DADA2_ASV_002565","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"DADA2_ASV_002570","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"DADA2_ASV_002573","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae UCG-004",NA
+"DADA2_ASV_002579","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia","faecis"
+"DADA2_ASV_002584","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002590","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002596","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Dorea","formicigenerans"
+"DADA2_ASV_002604","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae FCS020 group","bacterium"
+"DADA2_ASV_002605","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae FCS020 group",NA
+"DADA2_ASV_002606","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Marvinbryantia",NA
+"DADA2_ASV_002614","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium",NA
+"DADA2_ASV_002618","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnoclostridium","edouardi"
+"DADA2_ASV_002632","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Faecalimonas",NA
+"DADA2_ASV_002636","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002637","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002658","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"DADA2_ASV_002666","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Hungatella",NA
+"DADA2_ASV_002668","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Faecalicatena","contorta"
+"DADA2_ASV_002670","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Hungatella","hathewayi"
+"DADA2_ASV_002673","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group","bacterium"
+"DADA2_ASV_002676","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae NK4A136 group",NA
+"DADA2_ASV_002682","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Frisingicoccus",NA
+"DADA2_ASV_002687","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Coprococcus","catus"
+"DADA2_ASV_002693","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","GCA-900066575",NA
+"DADA2_ASV_002696","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_002721","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] xylanophilum group",NA
+"DADA2_ASV_002740","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"DADA2_ASV_002754","Bacteria","Bacillota","Clostridia","Oscillospirales","[Eubacterium] coprostanoligenes group","[Eubacterium] coprostanoligenes group_unclassified",NA
+"DADA2_ASV_002785","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Coriobacteriaceae","Collinsella","aerofaciens"
+"DADA2_ASV_002788","Bacteria","Actinomycetota","Coriobacteriia","Coriobacteriales","Eggerthellaceae","Asaccharobacter",NA
+"DADA2_ASV_002794","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Blautia",NA
+"DADA2_ASV_002818","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"DADA2_ASV_002819","Bacteria","Bacillota","Clostridia","Christensenellales","Christensenellaceae","Christensenellaceae R-7 group",NA
+"DADA2_ASV_002849","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Romboutsia",NA
+"DADA2_ASV_002853","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Peptostreptococcaceae","Intestinibacter","bartlettii"
+"DADA2_ASV_002885","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Sutterella",NA
+"DADA2_ASV_002889","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Sutterella","wadsworthensis"
+"DADA2_ASV_002902","Bacteria","Actinomycetota","Actinobacteria","Bifidobacteriales","Bifidobacteriaceae","Bifidobacterium",NA
+"DADA2_ASV_002903","Bacteria","Actinomycetota","Actinobacteria","Bifidobacteriales","Bifidobacteriaceae","Bifidobacterium",NA
+"DADA2_ASV_002904","Bacteria","Actinomycetota","Actinobacteria","Bifidobacteriales","Bifidobacteriaceae","Bifidobacterium",NA
+"DADA2_ASV_002923","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Neisseriaceae","Eikenella","corrodens"
+"DADA2_ASV_002934","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Tepidimonas",NA
+"DADA2_ASV_002943","Bacteria","Pseudomonadota","Gammaproteobacteria","Burkholderiales","Sutterellaceae","Parasutterella","excrementihominis"
+"DADA2_ASV_002964","Bacteria","Actinomycetota","Actinobacteria","Mycobacteriales","Corynebacteriaceae","Corynebacterium",NA
+"DADA2_ASV_002980","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"DADA2_ASV_002981","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"DADA2_ASV_002985","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"DADA2_ASV_002993","Bacteria","Bacillota","Bacilli","Lactobacillales","Streptococcaceae","Streptococcus",NA
+"DADA2_ASV_002998","Bacteria","Bacillota","Clostridia","Monoglobales","Monoglobaceae","Monoglobus",NA
+"DADA2_ASV_003003","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Faecalitalea",NA
+"DADA2_ASV_003008","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","[Clostridium] innocuum group",NA
+"DADA2_ASV_003027","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Thomasclavelia",NA
+"DADA2_ASV_003033","Bacteria","Bacillota","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus",NA
+"DADA2_ASV_003045","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"DADA2_ASV_003047","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Intestinimonas",NA
+"DADA2_ASV_003051","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Intestinimonas","massiliensis"
+"DADA2_ASV_003055","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Flavonifractor",NA
+"DADA2_ASV_003060","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"DADA2_ASV_003063","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"DADA2_ASV_003067","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Flavonifractor","plautii"
+"DADA2_ASV_003114","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","Negativibacillus",NA
+"DADA2_ASV_003120","Bacteria","Bacillota","Clostridia","Oscillospirales","Ruminococcaceae","[Eubacterium] siraeum group",NA
+"DADA2_ASV_003130","Bacteria","Bacillota","Negativicutes","Acidaminococcales","Acidaminococcaceae","Acidaminococcus","intestini"
+"DADA2_ASV_003135","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Veillonella",NA
+"DADA2_ASV_003137","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Veillonella",NA
+"DADA2_ASV_003140","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Veillonella",NA
+"DADA2_ASV_003144","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Veillonella",NA
+"DADA2_ASV_003154","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Dialister","invisus"
+"DADA2_ASV_003170","Bacteria","Bacillota","Bacilli","Staphylococcales","Gemellaceae","Gemella",NA
+"DADA2_ASV_003174","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Megasphaera","massiliensis"
+"DADA2_ASV_003176","Bacteria","Bacillota","Negativicutes","Veillonellales-Selenomonadales","Veillonellaceae","Megasphaera","micronuciformis"
+"DADA2_ASV_003194","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"DADA2_ASV_003198","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-003",NA
+"DADA2_ASV_003201","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillibacter",NA
+"DADA2_ASV_003206","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Oscillibacter",NA
+"DADA2_ASV_003208","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"DADA2_ASV_003214","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-002",NA
+"DADA2_ASV_003226","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"DADA2_ASV_003231","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"DADA2_ASV_003247","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","Colidextribacter",NA
+"DADA2_ASV_003248","Bacteria","Bacillota","Clostridia","Monoglobales","Monoglobaceae","Monoglobus","pectinilyticus"
+"DADA2_ASV_003255","Bacteria","Bacillota","Bacilli","Lactobacillales","Carnobacteriaceae","Granulicatella",NA
+"DADA2_ASV_003269","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Longibaculum","muris"
+"DADA2_ASV_003303","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Erysipelotrichaceae UCG-003","bacterium"
+"DADA2_ASV_003308","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelatoclostridiaceae","Thomasclavelia",NA
+"DADA2_ASV_003312","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Holdemania","filiformis"
+"DADA2_ASV_003319","Bacteria","Bacillota","Bacilli","Erysipelotrichales","Erysipelotrichaceae","Solobacterium","moorei"
+"DADA2_ASV_003322","Bacteria","Bacillota","Clostridia","Clostridiales","Clostridiaceae","Clostridium",NA
+"DADA2_ASV_003327","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","NK4A214 group",NA
+"DADA2_ASV_003328","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","NK4A214 group",NA
+"DADA2_ASV_003352","Bacteria","Bacillota","Negativicutes","Acidaminococcales","Acidaminococcaceae","Phascolarctobacterium","faecium"
+"DADA2_ASV_003366","Bacteria","Bacillota","Clostridia","Clostridiales","Clostridiaceae","Clostridium",NA
+"DADA2_ASV_003380","Bacteria","Bacillota","Clostridia","Oscillospirales","Oscillospiraceae","UCG-005",NA
+"DADA2_ASV_003384","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Anaerococcus","vaginalis"
+"DADA2_ASV_003404","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia",NA
+"DADA2_ASV_003414","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospira","pectinoschiza"
+"DADA2_ASV_003417","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospira","pectinoschiza"
+"DADA2_ASV_003418","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] eligens group",NA
+"DADA2_ASV_003419","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] eligens group",NA
+"DADA2_ASV_003421","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] eligens group",NA
+"DADA2_ASV_003424","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospira",NA
+"DADA2_ASV_003429","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"DADA2_ASV_003430","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"DADA2_ASV_003432","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"DADA2_ASV_003434","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Anaerobutyricum",NA
+"DADA2_ASV_003451","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","[Eubacterium] ventriosum group",NA
+"DADA2_ASV_003460","Bacteria","Bacillota","Clostridia","Peptostreptococcales-Tissierellales","Family XI","Parvimonas","micra"
+"DADA2_ASV_003474","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia","inulinivorans"
+"DADA2_ASV_003483","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia","intestinalis"
+"DADA2_ASV_003486","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Roseburia","hominis"
+"DADA2_ASV_003497","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"DADA2_ASV_003501","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Agathobacter",NA
+"DADA2_ASV_003514","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"DADA2_ASV_003521","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter","faecis"
+"DADA2_ASV_003523","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"DADA2_ASV_003532","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Sellimonas","intestinalis"
+"DADA2_ASV_003536","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Mediterraneibacter",NA
+"DADA2_ASV_003546","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Coprococcus","comes"
+"DADA2_ASV_003549","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae_unclassified",NA
+"DADA2_ASV_003555","Bacteria","Bacillota","Clostridia","Lachnospirales","Lachnospiraceae","Lachnospiraceae ND3007 group",NA
+"DADA2_ASV_003573","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium","nucleatum"
+"DADA2_ASV_003575","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium","periodonticum"
+"DADA2_ASV_003580","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium",NA
+"DADA2_ASV_003584","Bacteria","Fusobacteriota","Fusobacteriia","Fusobacteriales","Fusobacteriaceae","Fusobacterium","nucleatum"

@@ -1,0 +1,2 @@
+"sample_id","input_forward","input_reverse","denoised_forward","denoised_reverse","merged","nonchim","chimera_removed","forward_retention_percent","reverse_retention_percent","merge_retention_from_denoised_forward_percent","nonchim_retention_from_merged_percent","total_retention_from_input_forward_percent"
+"Extreme.1",1340061,1340061,1339598,1334568,1313308,1307474,5834,99.9654493340228,99.5900932867981,98.0374709427754,99.5557782332857,97.5682450276517

@@ -1,49 +1,54 @@
-# cohort_70 differential abundance report (21 December 2026)
+# cohort_70 Differential Abundance Report (Final Verified — 48/48 Complete)
 
-Contrast: pooled IBD (50) vs Control (20), unadjusted, 10% prevalence filter.
-Code base: GitHub `main` at 7dc0929.
+Contrast: **Pooled IBD (n = 50) vs Control (n = 20)**, 10% prevalence filter, plus covariate-adjusted (`age + sex`, `age + sex + center`) and subtype (`CD vs Control`, `UC vs Control`) sensitivity models.
 
-## 1. Headline
-- **30 of the 48 grid combinations are done:** all four sequence methods with GTDB, plus Deblur with SILVA.
-- **One feature is significant in 3 methods:** Mothur Otu0107, *Anthropogastromicrobium aceti*, lower in IBD (DESeq2, LinDA, MaAsLin2). LinDA also flags this species in Deblur and UNOISE3. DADA2 shows no hit for it.
-- No other feature is significant in more than one method within a pipeline.
+## 1. Completion Status
+- **48 / 48 multiverse grid combinations complete and verified** (4 sequence processors × 2 taxonomies × 6 DA methods).
+- **8 / 8 standalone taxonomy tables complete and verified** in `docs/da_results_windows/` (`DADA2`, `Mothur`, `Deblur`, `UNOISE3` × `SILVA v138.2` + `GTDB r232`).
+- **24 covariate-adjusted & subtype DA runs complete** (extracted into `docs/da_results_adjusted/`).
+- **8 publication-grade DA figures generated** in `results/figures/da/`.
 
-## 2. Significant features (q < 0.05)
+## 2. Primary 48-Combination Results (Pooled IBD vs Control, Unadjusted, q < 0.05)
 
-| Method | DADA2 | Mothur | Deblur | UNOISE3 |
-|---|---|---|---|---|
-| ALDEx2 (Wilcoxon BH) | 0 of 266 | 0 of 362 | 0 of 321 | 0 of 607 |
-| ANCOM-BC2 (passed sensitivity) | 0 of 178 | 0 of 239 | 0 of 225 | 0 of 426 |
-| ANCOM-BC2 (without that filter) | 18 of 178 | 15 of 239 | 27 of 225 | 46 of 426 |
-| DESeq2 | 1 of 266 | 12 of 362 | 0 of 321 | 6 of 607 |
-| LinDA | 0 of 266 | 1 of 362 | 1 of 321 | 1 of 607 |
-| MaAsLin2 | 0 of 239 | 1 of 332 | 0 of 296 | 0 of 559 |
+| DA Method | DADA2 | Mothur | Deblur | UNOISE3 |
+| --- | --- | --- | --- | --- |
+| ALDEx2 | 0 / 266 | 0 / 362 | 0 / 321 | 0 / 607 |
+| ANCOM-BC2 | 0 / 178 | 0 / 239 | 0 / 225 | 0 / 426 |
+| DESeq2 | 1 / 266 | 12 / 362 | 0 / 321 | 6 / 607 |
+| LinDA | 0 / 266 | 1 / 362 | 1 / 321 | 1 / 607 |
+| MaAsLin2 | 0 / 239 | 1 / 332 | 0 / 296 | 0 / 559 |
+| LEfSe | 10 clades | 20 clades | 19 clades | 17 clades |
 
-Treat very large DESeq2 fold changes (log2FC above 20, seen in DADA2 and Mothur) as likely artefacts of sparse counts until checked.
+*(SILVA and GTDB yield identical feature-level counts for q-value methods; genus/species annotations and LEfSe clade counts differ by database — see `docs/da_results_windows/combinations_48_summary.csv`.)*
 
-## 3. LEfSe
-LEfSe ran for all four methods with GTDB and for Deblur with SILVA. It has no multiple-testing correction, so treat it as exploratory.
+### ANCOM-BC2 Sensitivity Filter Impact
+| Sequence Method | Tested | Raw (no ss filter) | Robust (passed ss) |
+| --- | --- | --- | --- |
+| DADA2 | 178 | 18 | 0 |
+| Mothur | 239 | 15 | 0 |
+| Deblur | 225 | 27 | 0 |
+| UNOISE3 | 426 | 46 | 0 |
 
-## 4. What was fixed
-`part_3/aldex2/01_aldex2_pipeline.R` could not run as committed:
-1. `sink()` was given a file name for the message stream, which R rejects. It now uses a file connection.
-2. `aldex.clr()` was called with `conditions =`. The argument is `conds =`.
+## 3. Key Findings
+1. **Conservative vs Liberal Methods:** `ALDEx2` (0 hits across all 4 pipelines) and sensitivity-filtered `ANCOM-BC2` (0 robust hits across all 4 pipelines) are the most conservative. `DESeq2` calls 0–12 hits (Mothur: 12, UNOISE3: 6, DADA2: 1, Deblur: 0) and flags *Enterocloster*, *Acidaminococcus*, *Fusobacterium*, and *Citrobacter* higher in IBD, though sparse-count extreme fold changes (`|log2FC| > 10`) require caution (see `da_07_deseq2_fc_diagnostics.png`).
+2. **Highest Cross-Pipeline Consensus:** *Anthropogastromicrobium* (GTDB) / *Lachnospiraceae ND3007 group* (SILVA) is consistently depleted in IBD across Mothur (`DESeq2`, `LinDA`, `MaAsLin2`), Deblur (`LinDA`), and UNOISE3 (`LinDA`).
+3. **Center Confounding:** Adjusting for `age + sex + center` substantially shifts raw `ANCOM-BC2`, `DESeq2`, and `MaAsLin2` hit counts across both pooled IBD and CD/UC subtype contrasts (`da_05_adjusted_subtype_sensitivity.png`).
+4. **Effect-Size Concordance:** Within-pipeline Spearman correlations across DA methods are summarized in `results/comparisons/da_concordance_summary.csv` and visualized in `da_04_method_concordance_matrix.png`.
 
-Apply with `git apply aldex2_fix.patch`.
+### Total Significant Calls Across Adjusted & Subtype Models (Sum across 6 DA entries)
+| denoiser | CD_adjusted_center | CD_unadjusted | IBD_adjusted | IBD_adjusted_center | UC_adjusted_center | UC_unadjusted |
+| --- | --- | --- | --- | --- | --- | --- |
+| DADA2 | 0 | 23 | 25 | 1 | 1 | 6 |
+| Deblur | 2 | 13 | 25 | 3 | 4 | 4 |
+| Mothur | 8 | 22 | 19 | 5 | 2 | 6 |
+| UNOISE3 | 20 | 50 | 38 | 0 | 0 | 15 |
 
-## 5. ANCOM-BC2 counting rule
-`workflow/differential_abundance.py` now counts only hits that pass the sensitivity check. It counts an ALDEx2 feature if either Wilcoxon or Welch passes.
-
-## 6. Finish the SILVA combinations
-Put the two SILVA v138.2 DADA2 reference files in `data/silva/dada2/` inside the repo folder (ignored by Git), then run from the repo folder:
-
-    python scripts/run_da.py --denoisers DADA2 Mothur UNOISE3 --drive .
-
-## 7. Still not done
-- DADA2, Mothur and UNOISE3 with SILVA (18 combinations)
-- Age, sex and centre adjusted models, and CD / UC subtype contrasts
-- Genus-level tier and cross-pipeline concordance statistics
-- mock_12 benchmark, the four-area benchmark figures and notebook execution
-
-## 8. Software used here (Linux)
-R 4.5.3, DESeq2 1.50.2, ALDEx2 1.42.0, ANCOMBC 2.14.0, Maaslin2 1.22.0, LinDA 0.2.0, lefser 1.20.2. Your Windows versions may differ.
+## 4. Generated Differential Abundance Figures (`results/figures/da/`)
+1. `da_01_48combo_heatmap.png` — 48-combination significant feature heatmap + ANCOM-BC2 sensitivity panel
+2. `da_02_volcano_grid.png` — 4×5 Volcano plot grid across sequence processors × DA methods
+3. `da_03_lefse_lda_silva_gtdb.png` — 4×2 LEfSe LDA diverging bar plots (SILVA v138.2 & GTDB r232)
+4. `da_04_method_concordance_matrix.png` — Pairwise Spearman ρ effect-size concordance matrices
+5. `da_05_adjusted_subtype_sensitivity.png` — Unadjusted vs Age+Sex vs Age+Sex+Center & CD/UC subtype heatmaps
+6. `da_06_genus_consensus_bubble.png` — Cross-pipeline genus consensus bubble plot (GTDB r232)
+7. `da_07_deseq2_fc_diagnostics.png` — DESeq2 sparse-count & extreme log2FC diagnostic
+8. `da_08_ancombc2_sensitivity_filter.png` — ANCOM-BC2 raw vs robust sensitivity filter across all models

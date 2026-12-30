@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "quality control/trimmed_mock_12_manifest.csv": "1f9ac581d5717129b65378a5a36a55ce",
+    "part_3/mothur/run_mothur.py": "9746528d7cd2ffdeec9bc152ea23c9a9"
+  },
+  "params_md5": "1d9cc75cfaf69f80fcec7c427e3d4118",
+  "params": {
+    "cutoff": 0.03,
+    "method": "dgc",
+    "diffs": 2
+  },
+  "status": "FAILED",
+  "runtime_s": 11.64,
+  "versions": {},
+  "message": "CalledProcessError: Command '['/home/antigravity/mamba/envs/mm/bin/python3', '/home/antigravity/MicrobiomePilot/part_3/mothur/run_mothur.py', '--manifest', '/home/antigravity/MicrobiomePilot/quality control/trimmed_mock_12_manifest.csv', '--out', '/home/antigravity/MicrobiomePilot/results/mock_12/mothur', '--mothur', '/home/antigravity/mamba/envs/mm/bin/mothur', '--threads', '4', '--force']' returned non-zero exit status 1.",
+  "finished_at": "2026-12-21T17:53:18+0000"
+}

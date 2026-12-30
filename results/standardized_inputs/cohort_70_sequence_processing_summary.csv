@@ -1,0 +1,5 @@
+sequence_method,feature_type,n_samples,n_features,features_ge10pct_prevalence,raw_read_pairs,trimmed_input_pairs,final_table_counts,retention_from_trimmed_pct,retention_from_raw_pct,sparsity_zero_pct,median_sample_depth,min_sample_depth,max_sample_depth,min_seq_len,median_seq_len,max_seq_len,unique_230bp_prefixes
+DADA2,ASV,70,3605,266,2861410,2575317,2336207,90.72,81.65,96.05,35300.5,4227,62060,230,253.0,357,3578
+Mothur,OTU_97,70,2772,362,2861410,2575317,2217000,86.09,77.48,93.62,33119.5,4688,59212,240,253.0,260,2769
+Deblur,ESV_230bp,70,1816,321,2861410,2575317,1547220,60.08,54.07,92.45,23106.0,1382,42076,230,230.0,230,1816
+UNOISE3,ZOTU,70,1361,607,2861410,2575317,2291874,88.99,80.1,84.17,33620.0,848,64889,207,253.0,256,1352

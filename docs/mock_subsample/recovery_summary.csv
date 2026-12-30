@@ -1,0 +1,4 @@
+method,features,exact,near_97,unmatched,pct_reads_exact,pct_reads_unmatched,genera_of_11,species_of_26
+DADA2,12,12,0,0,100.0,0.0,4,9
+UNOISE3,18,17,0,1,100.0,0.04,5,13
+Mothur,528,15,76,437,99.1,0.71,7,15

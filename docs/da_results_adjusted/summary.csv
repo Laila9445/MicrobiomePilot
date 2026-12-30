@@ -1,0 +1,139 @@
+run,denoiser,method,tested,significant
+CD_adjusted_center,DADA2,ALDEx2,225,0
+CD_adjusted_center,DADA2,ANCOM-BC2,148,0
+CD_adjusted_center,DADA2,ANCOM-BC2 (no sensitivity filter),148,0
+CD_adjusted_center,DADA2,DESeq2,225,0
+CD_adjusted_center,DADA2,LinDA,225,0
+CD_adjusted_center,DADA2,MaAsLin2,225,0
+CD_adjusted_center,Deblur,ALDEx2,284,0
+CD_adjusted_center,Deblur,ANCOM-BC2,186,0
+CD_adjusted_center,Deblur,ANCOM-BC2 (no sensitivity filter),186,1
+CD_adjusted_center,Deblur,DESeq2,284,0
+CD_adjusted_center,Deblur,LinDA,284,1
+CD_adjusted_center,Deblur,MaAsLin2,284,0
+CD_adjusted_center,Mothur,ALDEx2,318,0
+CD_adjusted_center,Mothur,ANCOM-BC2,201,0
+CD_adjusted_center,Mothur,ANCOM-BC2 (no sensitivity filter),201,0
+CD_adjusted_center,Mothur,DESeq2,318,0
+CD_adjusted_center,Mothur,LinDA,318,8
+CD_adjusted_center,Mothur,MaAsLin2,318,0
+CD_adjusted_center,UNOISE3,ALDEx2,525,0
+CD_adjusted_center,UNOISE3,DESeq2,525,2
+CD_adjusted_center,UNOISE3,LinDA,525,18
+CD_adjusted_center,UNOISE3,MaAsLin2,525,0
+CD_unadjusted,DADA2,ALDEx2,231,0
+CD_unadjusted,DADA2,ANCOM-BC2,150,0
+CD_unadjusted,DADA2,ANCOM-BC2 (no sensitivity filter),150,12
+CD_unadjusted,DADA2,DESeq2,231,6
+CD_unadjusted,DADA2,LinDA,231,0
+CD_unadjusted,DADA2,MaAsLin2,231,5
+CD_unadjusted,Deblur,ALDEx2,287,0
+CD_unadjusted,Deblur,ANCOM-BC2,187,0
+CD_unadjusted,Deblur,ANCOM-BC2 (no sensitivity filter),187,6
+CD_unadjusted,Deblur,DESeq2,287,2
+CD_unadjusted,Deblur,LinDA,287,2
+CD_unadjusted,Deblur,MaAsLin2,287,3
+CD_unadjusted,Mothur,ALDEx2,325,0
+CD_unadjusted,Mothur,ANCOM-BC2,204,0
+CD_unadjusted,Mothur,ANCOM-BC2 (no sensitivity filter),204,6
+CD_unadjusted,Mothur,DESeq2,325,14
+CD_unadjusted,Mothur,LinDA,325,1
+CD_unadjusted,Mothur,MaAsLin2,325,1
+CD_unadjusted,UNOISE3,ALDEx2,531,0
+CD_unadjusted,UNOISE3,ANCOM-BC2,366,0
+CD_unadjusted,UNOISE3,ANCOM-BC2 (no sensitivity filter),366,34
+CD_unadjusted,UNOISE3,DESeq2,531,14
+CD_unadjusted,UNOISE3,LinDA,531,1
+CD_unadjusted,UNOISE3,MaAsLin2,531,1
+IBD_adjusted,DADA2,ALDEx2,263,0
+IBD_adjusted,DADA2,ANCOM-BC2,178,0
+IBD_adjusted,DADA2,ANCOM-BC2 (no sensitivity filter),178,25
+IBD_adjusted,DADA2,DESeq2,263,0
+IBD_adjusted,DADA2,LinDA,263,0
+IBD_adjusted,DADA2,MaAsLin2,263,0
+IBD_adjusted,Deblur,ALDEx2,321,0
+IBD_adjusted,Deblur,ANCOM-BC2,224,0
+IBD_adjusted,Deblur,ANCOM-BC2 (no sensitivity filter),224,24
+IBD_adjusted,Deblur,DESeq2,321,0
+IBD_adjusted,Deblur,LinDA,321,1
+IBD_adjusted,Deblur,MaAsLin2,321,0
+IBD_adjusted,Mothur,ALDEx2,359,0
+IBD_adjusted,Mothur,ANCOM-BC2,239,0
+IBD_adjusted,Mothur,ANCOM-BC2 (no sensitivity filter),239,18
+IBD_adjusted,Mothur,DESeq2,359,0
+IBD_adjusted,Mothur,LinDA,359,1
+IBD_adjusted,Mothur,MaAsLin2,359,0
+IBD_adjusted,UNOISE3,ALDEx2,599,0
+IBD_adjusted,UNOISE3,ANCOM-BC2,425,0
+IBD_adjusted,UNOISE3,ANCOM-BC2 (no sensitivity filter),425,37
+IBD_adjusted,UNOISE3,DESeq2,599,1
+IBD_adjusted,UNOISE3,LinDA,599,0
+IBD_adjusted,UNOISE3,MaAsLin2,599,0
+IBD_adjusted_center,DADA2,ALDEx2,263,0
+IBD_adjusted_center,DADA2,ANCOM-BC2,178,0
+IBD_adjusted_center,DADA2,ANCOM-BC2 (no sensitivity filter),178,1
+IBD_adjusted_center,DADA2,DESeq2,263,0
+IBD_adjusted_center,DADA2,LinDA,263,0
+IBD_adjusted_center,DADA2,MaAsLin2,263,0
+IBD_adjusted_center,Deblur,ALDEx2,321,0
+IBD_adjusted_center,Deblur,ANCOM-BC2,224,0
+IBD_adjusted_center,Deblur,ANCOM-BC2 (no sensitivity filter),224,3
+IBD_adjusted_center,Deblur,DESeq2,321,0
+IBD_adjusted_center,Deblur,LinDA,321,0
+IBD_adjusted_center,Deblur,MaAsLin2,321,0
+IBD_adjusted_center,Mothur,ALDEx2,359,0
+IBD_adjusted_center,Mothur,ANCOM-BC2,239,0
+IBD_adjusted_center,Mothur,ANCOM-BC2 (no sensitivity filter),239,5
+IBD_adjusted_center,Mothur,DESeq2,359,0
+IBD_adjusted_center,Mothur,LinDA,359,0
+IBD_adjusted_center,Mothur,MaAsLin2,359,0
+IBD_adjusted_center,UNOISE3,ALDEx2,599,0
+IBD_adjusted_center,UNOISE3,DESeq2,599,0
+IBD_adjusted_center,UNOISE3,LinDA,599,0
+IBD_adjusted_center,UNOISE3,MaAsLin2,599,0
+UC_adjusted_center,DADA2,ALDEx2,297,0
+UC_adjusted_center,DADA2,ANCOM-BC2,155,0
+UC_adjusted_center,DADA2,ANCOM-BC2 (no sensitivity filter),155,1
+UC_adjusted_center,DADA2,DESeq2,297,0
+UC_adjusted_center,DADA2,LinDA,297,0
+UC_adjusted_center,DADA2,MaAsLin2,297,0
+UC_adjusted_center,Deblur,ALDEx2,377,0
+UC_adjusted_center,Deblur,ANCOM-BC2,191,0
+UC_adjusted_center,Deblur,ANCOM-BC2 (no sensitivity filter),191,2
+UC_adjusted_center,Deblur,DESeq2,377,2
+UC_adjusted_center,Deblur,LinDA,377,0
+UC_adjusted_center,Deblur,MaAsLin2,377,0
+UC_adjusted_center,Mothur,ALDEx2,429,0
+UC_adjusted_center,Mothur,ANCOM-BC2,198,0
+UC_adjusted_center,Mothur,ANCOM-BC2 (no sensitivity filter),198,1
+UC_adjusted_center,Mothur,DESeq2,429,1
+UC_adjusted_center,Mothur,LinDA,429,0
+UC_adjusted_center,Mothur,MaAsLin2,429,0
+UC_adjusted_center,UNOISE3,ALDEx2,667,0
+UC_adjusted_center,UNOISE3,DESeq2,667,0
+UC_adjusted_center,UNOISE3,LinDA,667,0
+UC_adjusted_center,UNOISE3,MaAsLin2,667,0
+UC_unadjusted,DADA2,ALDEx2,297,0
+UC_unadjusted,DADA2,ANCOM-BC2,155,0
+UC_unadjusted,DADA2,ANCOM-BC2 (no sensitivity filter),155,4
+UC_unadjusted,DADA2,DESeq2,297,2
+UC_unadjusted,DADA2,LinDA,297,0
+UC_unadjusted,DADA2,MaAsLin2,297,0
+UC_unadjusted,Deblur,ALDEx2,377,0
+UC_unadjusted,Deblur,ANCOM-BC2,191,0
+UC_unadjusted,Deblur,ANCOM-BC2 (no sensitivity filter),191,3
+UC_unadjusted,Deblur,DESeq2,377,1
+UC_unadjusted,Deblur,LinDA,377,0
+UC_unadjusted,Deblur,MaAsLin2,377,0
+UC_unadjusted,Mothur,ALDEx2,429,0
+UC_unadjusted,Mothur,ANCOM-BC2,198,0
+UC_unadjusted,Mothur,ANCOM-BC2 (no sensitivity filter),198,5
+UC_unadjusted,Mothur,DESeq2,429,1
+UC_unadjusted,Mothur,LinDA,429,0
+UC_unadjusted,Mothur,MaAsLin2,429,0
+UC_unadjusted,UNOISE3,ALDEx2,667,0
+UC_unadjusted,UNOISE3,ANCOM-BC2,346,0
+UC_unadjusted,UNOISE3,ANCOM-BC2 (no sensitivity filter),346,13
+UC_unadjusted,UNOISE3,DESeq2,667,2
+UC_unadjusted,UNOISE3,LinDA,667,0
+UC_unadjusted,UNOISE3,MaAsLin2,667,0

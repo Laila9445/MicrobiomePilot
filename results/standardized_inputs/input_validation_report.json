@@ -1,0 +1,52 @@
+{
+  "cohort_70": {
+    "n_samples": 70,
+    "passed_all": true,
+    "checks": {
+      "unique_sample_id": true,
+      "one_sample_per_subject": true,
+      "uniform_body_site": true,
+      "adequate_read_depth": true,
+      "manifest_1to1_match": true
+    },
+    "qc_design_flags": []
+  },
+  "pilot_24_counts": {
+    "Crohns": 8,
+    "Ulcerative_colitis": 8,
+    "Control": 8
+  },
+  "cohort_70_binary_counts": {
+    "IBD": 50,
+    "Control": 20
+  },
+  "cohort_70_subtype_counts": {
+    "Crohns": 32,
+    "Control": 20,
+    "Ulcerative_colitis": 18
+  },
+  "cohort_70_center_by_subtype": {
+    "Control": {
+      "Cedars-Sinai": 1,
+      "Cincinnati": 9,
+      "MGH": 8,
+      "MGH Pediatrics": 2
+    },
+    "Crohns": {
+      "Cedars-Sinai": 7,
+      "Cincinnati": 12,
+      "MGH": 8,
+      "MGH Pediatrics": 5
+    },
+    "Ulcerative_colitis": {
+      "Cedars-Sinai": 6,
+      "Cincinnati": 6,
+      "MGH": 3,
+      "MGH Pediatrics": 3
+    }
+  },
+  "missing_age_samples": [
+    "C3031CSC2"
+  ],
+  "drive_vs_github_raw_group_mismatches_resolved": 70
+}

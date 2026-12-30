@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "data/ibd/fastq_manifest.csv": "d20174a40ece31bb2bd631352888281e",
+    "quality control/trimmed_fastq_manifest.csv": "5498cb99152bc6b11ab9e50898811f0c",
+    "quality control/02_trimming_retention_summary.csv": "7071893c40a7ebe6075ae382680afda3",
+    "quality control/trimmed_fastq/Extreme.1/mock-forward-read.fastq.gz": "96b75f703ae9cfaf49e367d99d2cc604",
+    "Mock12/Trimmomatic/logs/statsSummaryFile": "ba46e5e2131d4e90d57ccbe15a49f6b4"
+  },
+  "params_md5": "0192dd57fbc7317dc380a7afcfae22d0",
+  "params": {
+    "MIN_DEPTH": 1000,
+    "MIN_RETENTION": 50.0,
+    "TAIL_Q": 30.0,
+    "v": 3
+  },
+  "status": "SUCCESS",
+  "runtime_s": 96.07,
+  "versions": {},
+  "message": "previous cache state: MISSING",
+  "finished_at": "2026-12-21T17:35:22+0000",
+  "summary": [
+    {
+      "dataset": "cohort_70",
+      "input_stage": "raw",
+      "qc_status": "PROCESS_REQUIRED",
+      "n_samples": 70
+    },
+    {
+      "dataset": "cohort_70",
+      "input_stage": "trimmed",
+      "qc_status": "PASS_UNCHANGED",
+      "n_samples": 70
+    },
+    {
+      "dataset": "mock_12",
+      "input_stage": "raw",
+      "qc_status": "PROCESS_REQUIRED",
+      "n_samples": 1
+    },
+    {
+      "dataset": "mock_12",
+      "input_stage": "trimmed",
+      "qc_status": "PASS_UNCHANGED",
+      "n_samples": 1
+    },
+    {
+      "dataset": "mock_12",
+      "input_stage": "trimmomatic_paired",
+      "qc_status": "PROCESS_REQUIRED",
+      "n_samples": 1
+    }
+  ]
+}

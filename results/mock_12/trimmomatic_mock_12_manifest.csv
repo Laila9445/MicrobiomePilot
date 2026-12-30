@@ -1,0 +1,2 @@
+sample_id,forward_fastq_filename,reverse_fastq_filename,forward_path_or_URL,reverse_path_or_URL,read_layout,fastq_verified,metadata_match
+Extreme.1,mock-forward.trim.fq.gz,mock-reverse.trim.fq.gz,/home/antigravity/MicrobiomePilot/Mock12/Trimmomatic/paired/mock-forward.trim.fq.gz,/home/antigravity/MicrobiomePilot/Mock12/Trimmomatic/paired/mock-reverse.trim.fq.gz,paired-end,Yes,Yes

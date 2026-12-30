@@ -1,0 +1,6 @@
+dataset,input_stage,qc_status,n_samples
+cohort_70,raw,PROCESS_REQUIRED,70
+cohort_70,trimmed,PASS_UNCHANGED,70
+mock_12,raw,PROCESS_REQUIRED,1
+mock_12,trimmed,PASS_UNCHANGED,1
+mock_12,trimmomatic_paired,PROCESS_REQUIRED,1

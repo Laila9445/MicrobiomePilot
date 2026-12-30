@@ -63,3 +63,15 @@ part_4/gtdb/gtdb_ssu_r232.fna
 part_4/gtdb/gtdb_taxonomy_r232.tsv
 part_4/LinDA_source/.git/
 MicrobiomePilot_Member4_UNOISE3.zip
+
+# Local Drive symlinks & runtime caches
+/Mock12
+/data
+/results/.cache/
+/results/work/
+/results/sequence_processing/deblur/
+/results/sequence_processing/unoise3/
+/results/mock_12/**/*.rds
+/results/standardized_inputs/*_counts.*
+quality control/trimmed_fastq/Extreme.1/
+**/__pycache__/

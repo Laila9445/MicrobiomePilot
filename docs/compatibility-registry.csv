@@ -1,49 +1,49 @@
-sequence_method,taxonomy_database,differential_abundance_method,status,validation_note
-DADA2,SILVA,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,SILVA,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,SILVA,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,SILVA,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,SILVA,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,SILVA,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-DADA2,GTDB,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,SILVA,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Mothur,GTDB,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,SILVA,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-Deblur,GTDB,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,SILVA,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,ALDEx2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,LEfSe,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,ANCOM-BC2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,MaAsLin2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,DESeq2,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
-UNOISE3,GTDB,LinDA,not_assessed,End-to-end compatibility and feature-ID mapping have not been validated in this repository.
+sequence_method,taxonomy,da_method,tested,significant,higher_in_IBD,higher_in_Control,tested_with_genus,significant_genera,status,contrast,prevalence_filter,model,notes
+DADA2,SILVA,ALDEx2,266.0,0,0,0,234.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,SILVA,ANCOM-BC2,178.0,0,0,0,162.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+DADA2,SILVA,DESeq2,266.0,1,1,0,234.0,Enterocloster,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,SILVA,LinDA,266.0,0,0,0,234.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,SILVA,MaAsLin2,239.0,0,0,0,213.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,SILVA,LEfSe,,10,5,5,,Dielma;Fusicatenibacter;GCA-900066575;Hungatella;Lachnospiraceae ND3007 group;Marvinbryantia;Romboutsia;Ruminococcus;UCG-002;[Clostridium] innocuum group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+DADA2,GTDB,ALDEx2,266.0,0,0,0,253.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,GTDB,ANCOM-BC2,178.0,0,0,0,174.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+DADA2,GTDB,DESeq2,266.0,1,1,0,253.0,Brotaphodocola,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,GTDB,LinDA,266.0,0,0,0,253.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,GTDB,MaAsLin2,239.0,0,0,0,227.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+DADA2,GTDB,LEfSe,,10,5,5,,Anthropogastromicrobium;CAXXOK01;Clostridium_AQ;Dielma;Fusicatenibacter;Gemmiger;Hominiventricola;Hungatella;Laedolimicola;Vescimonas,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+Mothur,SILVA,ALDEx2,362.0,0,0,0,309.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,SILVA,ANCOM-BC2,239.0,0,0,0,213.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+Mothur,SILVA,DESeq2,362.0,12,10,2,309.0,Acidaminococcus;Anaerostipes;Citrobacter;Enterocloster;Fusobacterium;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;Massiliprevotella;Sutterella,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,SILVA,LinDA,362.0,1,0,1,309.0,Lachnospiraceae ND3007 group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,SILVA,MaAsLin2,332.0,1,0,1,285.0,Lachnospiraceae ND3007 group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,SILVA,LEfSe,,20,6,14,,Akkermansia;Bifidobacterium;Christensenellaceae R-7 group;Fusicatenibacter;GCA-900066575;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;Lachnospiraceae_unclassified;NK4A214 group;Oscillospira;Solobacterium;[Clostridium] innocuum group;[Eubacterium] eligens group;[Ruminococcus] gauvreauii group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+Mothur,GTDB,ALDEx2,362.0,0,0,0,335.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,GTDB,ANCOM-BC2,239.0,0,0,0,231.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+Mothur,GTDB,DESeq2,362.0,12,10,2,335.0,Acidaminococcus;Anaerostipes;Anthropogastromicrobium;Citrobacter_D;Enterocloster;Fusobacterium;Sutterella,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,GTDB,LinDA,362.0,1,0,1,335.0,Anthropogastromicrobium,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,GTDB,MaAsLin2,332.0,1,0,1,312.0,Anthropogastromicrobium,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Mothur,GTDB,LEfSe,,14,6,8,,Anthropogastromicrobium;Bifidobacterium;Bulleidia;Butyribacter;CAG-1024;CAMUXE01;Clostridium_AQ;Diplocloster;Fusicatenibacter;Hominiventricola;Laedolimicola;Oliverpabstia,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+Deblur,SILVA,ALDEx2,321.0,0,0,0,267.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,SILVA,ANCOM-BC2,225.0,0,0,0,187.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+Deblur,SILVA,DESeq2,321.0,0,0,0,267.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,SILVA,LinDA,321.0,1,0,1,267.0,Lachnospiraceae ND3007 group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,SILVA,MaAsLin2,296.0,0,0,0,247.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,SILVA,LEfSe,,19,8,11,,Akkermansia;Clostridium;Corynebacterium;Fusicatenibacter;GCA-900066575;Hungatella;Lachnospiraceae ND3007 group;Marvinbryantia;NK4A214 group;UCG-002;Veillonellales-Selenomonadales_unclassified;[Clostridium] innocuum group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+Deblur,GTDB,ALDEx2,321.0,0,0,0,298.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,GTDB,ANCOM-BC2,225.0,0,0,0,207.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+Deblur,GTDB,DESeq2,321.0,0,0,0,298.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,GTDB,LinDA,321.0,1,0,1,298.0,Anthropogastromicrobium,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,GTDB,MaAsLin2,296.0,0,0,0,274.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+Deblur,GTDB,LEfSe,,21,13,8,,Anthropogastromicrobium;CAG-1024;CAXXOK01;Clostridium_AQ;Corynebacterium;Cuneatibacter;Fusicatenibacter;Gemmiger;Hominiventricola;Hungatella;Laedolimicola;Otoolea;Selenobaculum,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+UNOISE3,SILVA,ALDEx2,607.0,0,0,0,544.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,SILVA,ANCOM-BC2,426.0,0,0,0,382.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+UNOISE3,SILVA,DESeq2,607.0,6,6,0,544.0,Acidaminococcus;Citrobacter;Enterocloster;Fusobacterium;Lachnospiraceae UCG-009,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,SILVA,LinDA,607.0,1,0,1,544.0,Lachnospiraceae ND3007 group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,SILVA,MaAsLin2,559.0,0,0,0,502.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,SILVA,LEfSe,,17,9,8,,Bifidobacterium;Citrobacter;Fusicatenibacter;GCA-900066575;GCA-900066755;Hungatella;Lachnospiraceae ND3007 group;Lachnospiraceae UCG-009;NK4A214 group;Selenomonadaceae_unclassified;Solobacterium;Sphingomonas;[Clostridium] innocuum group;[Eubacterium] eligens group,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)
+UNOISE3,GTDB,ALDEx2,607.0,0,0,0,594.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,GTDB,ANCOM-BC2,426.0,0,0,0,418.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Sensitivity-filtered (passed_ss & diff_robust)
+UNOISE3,GTDB,DESeq2,607.0,6,6,0,594.0,Acidaminococcus;Citrobacter_D;Enterocloster;Fusobacterium,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,GTDB,LinDA,607.0,1,0,1,594.0,Anthropogastromicrobium,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,GTDB,MaAsLin2,559.0,0,0,0,547.0,,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,BH/FDR q < 0.05
+UNOISE3,GTDB,LEfSe,,19,8,11,,Anthropogastromicrobium;Bifidobacterium;Bulleidia;CAG-1024;Citrobacter_D;Clostridium_AQ;Coprococcus;Fusicatenibacter;Hominiventricola;Hungatella;JAZOXB01;Laedolimicola;Selenobaculum;Sphingomonas,COMPLETED_VERIFIED,Pooled IBD (50) vs Control (20),10%,unadjusted,Exploratory LDA clades (no FDR correction)

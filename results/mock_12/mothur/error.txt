@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/antigravity/MicrobiomePilot/workflow/cache_manager.py", line 107, in run_cached
+    extra = func() or {}
+            ^^^^^^
+  File "/home/antigravity/MicrobiomePilot/workflow/sequence_processing.py", line 345, in <lambda>
+    lambda: _run_mothur_mock12(mothur_mock_out),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/MicrobiomePilot/workflow/sequence_processing.py", line 252, in _run_mothur_mock12
+    subprocess.run(cmd, cwd=str(config.REPO_ROOT), check=True)
+  File "/home/antigravity/mamba/envs/mm/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/antigravity/mamba/envs/mm/bin/python3', '/home/antigravity/MicrobiomePilot/part_3/mothur/run_mothur.py', '--manifest', '/home/antigravity/MicrobiomePilot/quality control/trimmed_mock_12_manifest.csv', '--out', '/home/antigravity/MicrobiomePilot/results/mock_12/mothur', '--mothur', '/home/antigravity/mamba/envs/mm/bin/mothur', '--threads', '4', '--force']' returned non-zero exit status 1.

@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "results/mock_12/trimmomatic_mock_12_manifest.csv": "a54d156d3f70f122026fe487ce319920",
+    "part_4/unoise3/run_unoise3.py": "99014d0298440fba1ad49d25e4c6d1fe"
+  },
+  "params_md5": "ec2e916ea340a42cf509530c7cf03abd",
+  "params": {
+    "maxee": 1.0,
+    "minsize": 8,
+    "unoise_alpha": 2.0,
+    "map_id": 0.97,
+    "input": "Trimmomatic"
+  },
+  "status": "SUCCESS",
+  "runtime_s": 185.0,
+  "versions": {},
+  "message": "previous cache state: FAILED",
+  "finished_at": "2026-12-21T17:53:07+0000",
+  "features": 36,
+  "total_counts": 1591137
+}

@@ -1,0 +1,2 @@
+sample_id,forward_fastq_filename,reverse_fastq_filename,forward_path_or_URL,reverse_path_or_URL,read_layout,target_region,primer_forward,primer_reverse,fastq_verified,metadata_match,included_in_pilot,notes
+Extreme.1,mock-forward-read.fastq.gz,mock-reverse-read.fastq.gz,quality control/trimmed_fastq/Extreme.1/mock-forward-read.fastq.gz,quality control/trimmed_fastq/Extreme.1/mock-reverse-read.fastq.gz,paired-end,16S V4 (515F-806R),GTGCCAGCMGCCGCGGTAA,GGACTACHVGGGTWTCTAAT,Yes,Yes,No,"Mock-12 (27 strains) | Trimmed 230/180 bp | 1,340,061/2,040,485 pairs (65.67%)"

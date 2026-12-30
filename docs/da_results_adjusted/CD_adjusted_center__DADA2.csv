@@ -1,0 +1,1197 @@
+run,case_group,denoiser,method,feature_id,effect_positive_means_higher_in_case_group,q,significant,Genus_gtdb,Species_gtdb,Genus_silva,Species_silva
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002849,-7.48301878887526,0.194362166162426,False,CAXXOK01,sp023395615,Romboutsia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003418,-6.72608992160208,0.194362166162426,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003451,-9.33273949222788,0.324724352594278,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000010,-2.34911755047276,0.999719659256985,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000014,-0.919341284237397,0.999719659256985,False,Gemmiger,sp900539695,Gemmiger,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000020,-1.01365421224607,0.999719659256985,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000022,-2.56100519765734,0.999719659256985,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000040,-1.63755171787366,0.999719659256985,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000048,-2.41234242728779,0.999719659256985,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000062,-1.71977304637748,0.999719659256985,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000068,-2.16810150339119,0.999719659256985,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000079,-2.38354517778635,0.999719659256985,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_000117,3.25634932125267,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001485,-2.20766271949111,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001486,0.913715581361735,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001487,3.5309312237798,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001488,3.63423276674839,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001493,-0.216044520514148,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001494,-1.83504027813979,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001520,0.0036817674188076,0.999719659256985,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001530,-0.849779091050919,0.999719659256985,False,Acinetobacter,sp004331175,Acinetobacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001549,-1.38322311912779,0.999719659256985,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001636,-0.697210550862224,0.999719659256985,False,Prevotella,sp015074785,Segatella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001641,-1.74195375154829,0.999719659256985,False,Prevotella,copri_F,Segatella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001664,-2.91227917947186,0.999719659256985,False,Prevotella,,Prevotella,corporis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001693,-0.178640524279634,0.999719659256985,False,Alistipes,communis,Alistipes,obesi
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001696,0.163464121665232,0.999719659256985,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001698,-1.19955627958575,0.999719659256985,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001717,-0.413784051975138,0.999719659256985,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001723,-2.23739306589825,0.999719659256985,False,Phocaeicola,dorei,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001727,-2.23098548554389,0.999719659256985,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001731,-1.62773448536128,0.999719659256985,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001732,0.385090415882835,0.999719659256985,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001733,0.304353533692434,0.999719659256985,False,Bacteroides,sp900552405,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001744,-1.40862135854791,0.999719659256985,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001751,-3.87899949782908,0.999719659256985,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001756,-0.552298614584252,0.999719659256985,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001759,-1.96348385432992,0.999719659256985,False,Bacteroides,nordii,Bacteroides,nordii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001762,1.08977247144057,0.999719659256985,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001768,0.283812318183963,0.999719659256985,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001769,-1.74745733743746,0.999719659256985,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001770,-0.361605249974568,0.999719659256985,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001775,-0.115799153000273,0.999719659256985,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001778,-0.845233904164472,0.999719659256985,False,Bacteroides,finegoldii,Bacteroides,finegoldii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001796,0.0011517183034319,0.999719659256985,False,,,Parabacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001802,-0.354233667671336,0.999719659256985,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001861,-0.676686840626794,0.999719659256985,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001867,0.319141248735112,0.999719659256985,False,Parabacteroides,johnsonii,Parabacteroides,johnsonii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001869,0.240920487460486,0.999719659256985,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001885,-2.67049852711022,0.999719659256985,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001888,-0.937074925208839,0.999719659256985,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001892,-1.7527644814107,0.999719659256985,False,Phocaeicola,vulgatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001925,-1.02787338626223,0.999719659256985,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001926,-0.796904865249863,0.999719659256985,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001941,0.842053712387912,0.999719659256985,False,Enterobacter,cloacae_M,Klebsiella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_001948,1.7420383851622,0.999719659256985,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002004,0.47043369935068,0.999719659256985,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002007,1.67705286095018,0.999719659256985,False,Haemophilus,seminalis,Haemophilus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002085,-2.22957983313478,0.999719659256985,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002136,-0.685419346767767,0.999719659256985,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002138,-1.34468018097448,0.999719659256985,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002143,-1.63783504172148,0.999719659256985,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002154,0.806179474346664,0.999719659256985,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002159,-1.72670104086241,0.999719659256985,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002187,-0.301407091259295,0.999719659256985,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002194,-0.356102810958888,0.999719659256985,False,Ruminococcus_C,sp000980705,Ruminococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002198,-2.05415304956484,0.999719659256985,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002212,1.13588924072215,0.999719659256985,False,Merdimmobilis,hominis,Phocea,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002233,-0.009247306730083,0.999719659256985,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002267,4.07949927857933,0.999719659256985,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002283,0.985833498904437,0.999719659256985,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002284,-0.31378063630057,0.999719659256985,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002289,-0.138013598035211,0.999719659256985,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002299,0.178737443414911,0.999719659256985,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002319,-2.78306753015952,0.999719659256985,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002324,-2.3010060725427,0.999719659256985,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002337,-3.54441192673376,0.999719659256985,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002343,-1.57236837075105,0.999719659256985,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002365,-1.98558321540739,0.999719659256985,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002374,0.698985190812277,0.999719659256985,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002383,-0.494671850952509,0.999719659256985,False,Maccoyibacter,intestinihominis,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002388,1.67831943776555,0.999719659256985,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002395,-0.0063348844703517,0.999719659256985,False,Blautia,celeris,Blautia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002399,-0.121465723364163,0.999719659256985,False,Blautia,stercoris,Blautia,stercoris
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002413,-1.57430944977135,0.999719659256985,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002423,-0.978444659782257,0.999719659256985,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002426,-3.40027110805119,0.999719659256985,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002429,0.0776751006835253,0.999719659256985,False,Blautia_A,sp028767025,Blautia,caecimuris
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002436,-2.28234780745335,0.999719659256985,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002437,-2.01014714717328,0.999719659256985,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002445,-1.28012008718114,0.999719659256985,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002446,-1.05511744844721,0.999719659256985,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002455,-3.04806053559856,0.999719659256985,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002466,-1.11114951014721,0.999719659256985,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002467,-0.205376707344246,0.999719659256985,False,Ruminococcoides,,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002470,-1.29710625075513,0.999719659256985,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002483,-0.752313264504346,0.999719659256985,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002491,-0.39211237116627,0.999719659256985,False,Blautia_A,ammoniilytica,Blautia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002499,-0.902378268100557,0.999719659256985,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002504,-0.736172236032272,0.999719659256985,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002509,-0.161806060573198,0.999719659256985,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002515,0.702183465293516,0.999719659256985,False,Enterocloster,asparagiformis,Lachnospiraceae UCG-009,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002533,1.0744522552121,0.999719659256985,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002544,-0.801375016009626,0.999719659256985,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002546,-0.212369021045076,0.999719659256985,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002553,1.62272829049442,0.999719659256985,False,Enterocloster,aldenensis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002557,-2.44078315780528,0.999719659256985,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002560,-0.576924624853389,0.999719659256985,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002565,-0.25675288793041,0.999719659256985,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002570,-0.212575077260646,0.999719659256985,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002573,0.393891561759216,0.999719659256985,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002579,-1.05408522129307,0.999719659256985,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002584,0.373875160695582,0.999719659256985,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002590,-1.19606176104355,0.999719659256985,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002596,-0.975787231449958,0.999719659256985,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002604,-2.62045290344812,0.999719659256985,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002605,-1.4128248298848,0.999719659256985,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002606,-4.26461517186948,0.999719659256985,False,Blautia_A,,Marvinbryantia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002614,1.91889965897889,0.999719659256985,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002618,-0.530652742647462,0.999719659256985,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002632,-3.04062577752059,0.999719659256985,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002636,-0.697786503900039,0.999719659256985,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002637,-1.82958503816398,0.999719659256985,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002658,-0.829221404730044,0.999719659256985,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002666,3.34420243816184,0.999719659256985,False,Hungatella,effluvii,Hungatella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002668,-0.309489507213838,0.999719659256985,False,Faecalicatena,contortus_B,Faecalicatena,contorta
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002670,0.204101733093137,0.999719659256985,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002673,-1.58554310356197,0.999719659256985,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002676,2.33885452404305,0.999719659256985,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002682,-0.0450418969247636,0.999719659256985,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002687,-2.18392736072976,0.999719659256985,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002693,-2.73147355409748,0.999719659256985,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002696,-3.42575515215258,0.999719659256985,False,JAGTTR01,sp018223385,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002721,-0.958601879376168,0.999719659256985,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002740,-1.85663983530419,0.999719659256985,False,UBA11524,sp963590165,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002754,0.235356484442276,0.999719659256985,False,,,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002785,-0.980706843241838,0.999719659256985,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002818,-0.154292189840208,0.999719659256985,False,Ventricola,,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002819,-4.03095119859819,0.999719659256985,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002853,-0.188017906578433,0.999719659256985,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002885,0.729533059574298,0.999719659256985,False,Sutterella,sp937943605,Sutterella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002889,-1.20573243701402,0.999719659256985,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002902,-1.74815619814445,0.999719659256985,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002903,-2.61314634826942,0.999719659256985,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002904,0.242652860906432,0.999719659256985,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002923,0.526558396540867,0.999719659256985,False,Eikenella,corrodens,Eikenella,corrodens
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002934,-2.82627022771376,0.999719659256985,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002943,-0.436944398630949,0.999719659256985,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002964,1.10619673401701,0.999719659256985,False,Corynebacterium,tuberculostearicum,Corynebacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002980,-0.305654359191249,0.999719659256985,False,Streptococcus,sp021341835,Streptococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002981,-0.212537824868854,0.999719659256985,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002985,-1.7817941273214,0.999719659256985,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002993,0.618341616914461,0.999719659256985,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_002998,-3.7506187010053,0.999719659256985,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003003,-0.379956959890381,0.999719659256985,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003008,1.76897842684542,0.999719659256985,False,Clostridium_AQ,innocuum,[Clostridium] innocuum group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003027,0.987574682424064,0.999719659256985,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003033,0.0996714007756503,0.999719659256985,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003045,-0.900364077096043,0.999719659256985,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003047,-0.94744852157764,0.999719659256985,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003051,0.0726318875509101,0.999719659256985,False,Intestinimonas,massiliensis,Intestinimonas,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003055,-0.0647291829374799,0.999719659256985,False,Pseudoflavonifractor_A,gallinarum,Flavonifractor,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003060,0.189538709367086,0.999719659256985,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003063,-0.338592371148571,0.999719659256985,False,Lawsonibacter,sp900766145,Colidextribacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003067,1.16573506953426,0.999719659256985,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003114,0.866876374967714,0.999719659256985,False,Negativibacillus,,Negativibacillus,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003120,-0.868216837615999,0.999719659256985,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003135,0.588621243946743,0.999719659256985,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003137,0.525156059648677,0.999719659256985,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003140,5.41960253373559,0.999719659256985,False,Veillonella,atypica,Veillonella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003144,0.206016733070495,0.999719659256985,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003154,-0.14263436126266,0.999719659256985,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003170,1.89131147978836,0.999719659256985,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003174,-0.703093735313772,0.999719659256985,False,Megasphaera,sp001546855,Megasphaera,massiliensis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003176,1.1778008930669,0.999719659256985,False,Megasphaera,micronuciformis,Megasphaera,micronuciformis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003194,-0.8020633940725,0.999719659256985,False,Hominicoprocola,sp900317525,UCG-002,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003198,0.0830967348807762,0.999719659256985,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003201,-0.93242230411271,0.999719659256985,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003206,-0.397676589431686,0.999719659256985,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003208,-1.47642934937767,0.999719659256985,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003214,-1.97216992829052,0.999719659256985,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003226,0.114957960405255,0.999719659256985,False,CAG-170,,UCG-005,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003231,-4.93836805225819,0.999719659256985,False,JAZOXB01,sp040096185,UCG-005,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003247,1.93564513570894,0.999719659256985,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003255,0.199304155828328,0.999719659256985,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003269,-0.511596025970913,0.999719659256985,False,Longibaculum,muris,Longibaculum,muris
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003303,-1.48235706594806,0.999719659256985,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003308,-3.12411558558313,0.999719659256985,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003312,0.0760176763026082,0.999719659256985,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003319,2.83847347977959,0.999719659256985,False,Bulleidia,sp937910655,Solobacterium,moorei
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003322,-0.221261424676716,0.999719659256985,False,Sarcina,sp029267215,Clostridium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003327,-1.33353947358218,0.999719659256985,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003328,-0.772796124077312,0.999719659256985,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003352,-0.203045240585024,0.999719659256985,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003366,-2.04150851199019,0.999719659256985,False,Clostridium,saudiense,Clostridium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003380,0.10584859843593,0.999719659256985,False,Faecousia,sp900544945,UCG-005,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003384,1.55149763046063,0.999719659256985,False,Anaerococcus,vaginalis,Anaerococcus,vaginalis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003404,-1.14188390521502,0.999719659256985,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003414,-0.99170309855835,0.999719659256985,False,CAMUXE01,,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003417,-1.9437077696597,0.999719659256985,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003419,-2.65933204701536,0.999719659256985,False,Lachnospira,eligens,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003421,-0.543281801760181,0.999719659256985,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003424,-1.85164936245581,0.999719659256985,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003429,-0.383133330589919,0.999719659256985,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003430,0.378936155856339,0.999719659256985,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003432,0.863583780749143,0.999719659256985,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003434,-1.7558961520695,0.999719659256985,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003460,-0.0060977518063432,0.999719659256985,False,Parvimonas,micra,Parvimonas,micra
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003474,-3.07097429020423,0.999719659256985,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003483,-1.6239199107903,0.999719659256985,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003486,-1.22875026262036,0.999719659256985,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003497,-2.52965092550073,0.999719659256985,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003501,-1.11063795973715,0.999719659256985,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003514,-0.485074942549569,0.999719659256985,False,Schaedlerella,glycyrrhizinilytica_A,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003521,-1.88822775648742,0.999719659256985,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003523,0.444627081490209,0.999719659256985,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003532,-0.923354110733226,0.999719659256985,False,Sellimonas,intestinalis,Sellimonas,intestinalis
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003536,-0.154611465416402,0.999719659256985,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003546,-1.40510180333762,0.999719659256985,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003549,0.152472494050889,0.999719659256985,False,Faecalimonas,sp029983955,,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003555,-2.40587596764713,0.999719659256985,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003573,1.16251623757799,0.999719659256985,False,Fusobacterium,nucleatum_K,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003575,0.714825650650376,0.999719659256985,False,Fusobacterium,periodonticum_D,Fusobacterium,periodonticum
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003580,1.28662386986345,0.999719659256985,False,Fusobacterium,nucleatum_K,Fusobacterium,
+CD_adjusted_center,CD,DADA2,DESeq2,DADA2_ASV_003584,-0.308048654732733,0.999719659256985,False,Fusobacterium,animalis,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002455,-3.09931482104682,0.0869194457350256,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002436,-2.96405190254141,0.114109808039826,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002849,-1.47962936168985,0.114109808039826,False,CAXXOK01,sp023395615,Romboutsia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001751,-4.00103824323108,0.146870624073607,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002007,2.35631351562501,0.146870624073607,False,Haemophilus,seminalis,Haemophilus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002426,-3.46407686685719,0.146870624073607,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003419,-2.60177459453184,0.146870624073607,False,Lachnospira,eligens,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003555,-2.52042896462912,0.15213453118434,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002693,-2.6649468831204,0.19228973643615,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003474,-3.15773562458447,0.212206152963956,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001885,-2.67786758179447,0.227142344742637,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002596,-2.39837521604004,0.227142344742637,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002614,2.87884902764936,0.227142344742637,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002903,-2.31635482813746,0.227142344742637,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003170,1.80793405420551,0.227142344742637,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003231,-1.41018488489415,0.227142344742637,False,JAZOXB01,sp040096185,UCG-005,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002085,-2.14434040177996,0.256636180134302,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002267,1.8728769672859,0.26093440267632,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003451,-1.83057199499588,0.26093440267632,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002319,-2.76404191194935,0.267723439826872,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002423,-2.21492726771383,0.267723439826872,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002579,-2.07709262016823,0.267723439826872,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002740,-1.74204670607619,0.267723439826872,False,UBA11524,sp963590165,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003176,1.75363572028355,0.267723439826872,False,Megasphaera,micronuciformis,Megasphaera,micronuciformis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003434,-2.46287571544531,0.267723439826872,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003497,-2.94126528173411,0.267723439826872,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000079,-2.35456395889273,0.272357949969838,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003247,1.47555342611899,0.272357949969838,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002557,-2.39311675032093,0.27327807835952,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002198,-1.92139115272204,0.276954560020843,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003114,1.42125095920736,0.276954560020843,False,Negativibacillus,,Negativibacillus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003319,1.12088129454315,0.276954560020843,False,Bulleidia,sp937910655,Solobacterium,moorei
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003424,-1.69263895363016,0.276954560020843,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003580,1.95826462358612,0.34391467581019,False,Fusobacterium,nucleatum_K,Fusobacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000010,-2.35647062421564,0.345776896437853,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000022,-2.09526500533128,0.345776896437853,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000048,-2.46018680635001,0.345776896437853,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000068,-2.13206130805748,0.345776896437853,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000117,1.05620884985391,0.345776896437853,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001769,-1.84873674551134,0.345776896437853,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001941,1.39947538016094,0.345776896437853,False,Enterobacter,cloacae_M,Klebsiella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002212,0.810182514473769,0.345776896437853,False,Merdimmobilis,hominis,Phocea,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002324,-2.01965800296564,0.345776896437853,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002553,1.62069341539842,0.345776896437853,False,Enterocloster,aldenensis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002605,-1.28452392061128,0.345776896437853,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002606,-1.08802556555095,0.345776896437853,False,Blautia_A,,Marvinbryantia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002632,-1.39963916650556,0.345776896437853,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002637,-1.65844442221806,0.345776896437853,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002687,-1.97094259324306,0.345776896437853,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002853,-1.74215948504124,0.345776896437853,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002902,-1.67888422567279,0.345776896437853,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002998,-1.27638072407409,0.345776896437853,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003067,1.79538145953018,0.345776896437853,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003140,1.33305197429025,0.345776896437853,False,Veillonella,atypica,Veillonella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003214,-1.67859373827744,0.345776896437853,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003384,1.40975595215119,0.345776896437853,False,Anaerococcus,vaginalis,Anaerococcus,vaginalis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003417,-1.81963721031384,0.345776896437853,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003418,-1.55721570812252,0.345776896437853,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003432,1.37980012097901,0.345776896437853,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001486,1.44793637614359,0.349802760875771,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001723,-2.29966132974605,0.349802760875771,False,Phocaeicola,dorei,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002413,-1.74799026163738,0.349802760875771,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003486,-1.52339678499439,0.349802760875771,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003573,1.84665457591886,0.349802760875771,False,Fusobacterium,nucleatum_K,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003575,1.37019557743661,0.349802760875771,False,Fusobacterium,periodonticum_D,Fusobacterium,periodonticum
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003483,-1.46432584429587,0.373271804969918,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001727,-2.34618404986973,0.383586019889212,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001892,-1.73886775682156,0.383586019889212,False,Phocaeicola,vulgatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002533,1.81332852605815,0.383586019889212,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002676,1.5946540411871,0.383586019889212,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002819,-1.35653748309435,0.383586019889212,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003327,-1.23282203452625,0.383586019889212,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001641,-1.44535900707603,0.415827872520282,False,Prevotella,copri_F,Segatella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000062,-1.69812386723676,0.421923335198815,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003008,1.12502780044861,0.430841339409306,False,Clostridium_AQ,innocuum,[Clostridium] innocuum group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003027,1.58350385928709,0.430841339409306,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002365,-1.77728461302439,0.447127144232434,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002923,1.17136990043613,0.44826962612997,False,Eikenella,corrodens,Eikenella,corrodens
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001948,1.72554683502131,0.46023561203735,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002666,1.21784364424938,0.469486502409573,False,Hungatella,effluvii,Hungatella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002283,1.52045361297615,0.49420568214303,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002143,-1.4455289173281,0.500567403806359,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002515,1.12936009091318,0.500567403806359,False,Enterocloster,asparagiformis,Lachnospiraceae UCG-009,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003366,-0.730663529728141,0.500567403806359,False,Clostridium,saudiense,Clostridium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003521,-1.69927823087489,0.500567403806359,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002885,1.22538815017754,0.517928969341269,False,Sutterella,sp937943605,Sutterella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002374,1.24269372271719,0.556525040455292,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002509,1.50229976322462,0.586924784475708,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001664,0.616185599207205,0.616092704260766,False,Prevotella,,Prevotella,corporis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002470,-1.4258496202006,0.616092704260766,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001744,-1.35095106024131,0.619086724254031,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000040,-1.67823186165294,0.621349592351485,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003546,-1.21267451524608,0.640333651898504,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001867,0.796180192073749,0.675234912195593,False,Parabacteroides,johnsonii,Parabacteroides,johnsonii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003144,1.2651918138313,0.675234912195593,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002673,-1.08353400010935,0.701643008087891,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001925,-0.79936395065744,0.72126869185173,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002573,0.866178246633965,0.72126869185173,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002138,-0.854129334812302,0.730258526537058,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003135,1.14717201123951,0.730258526537058,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003137,0.962532550883924,0.730258526537058,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001762,1.78390332223446,0.738560051532348,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002993,0.978048165877394,0.738560051532348,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003303,-1.1743985510707,0.738560051532348,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003430,0.857441894014084,0.738560051532348,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003208,-1.1081879746053,0.74365195445964,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002670,0.82687136555901,0.747726407504069,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002785,-0.890650582990393,0.747726407504069,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000020,-0.756246864349128,0.748465579143689,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001520,0.789907376785889,0.748465579143689,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001549,-1.07764903626008,0.748465579143689,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001759,-0.583406164878424,0.748465579143689,False,Bacteroides,nordii,Bacteroides,nordii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002154,0.566002147505107,0.748465579143689,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002754,0.667371419943807,0.748465579143689,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002980,0.633046759636676,0.748465579143689,False,Streptococcus,sp021341835,Streptococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001731,-1.14416044211757,0.757790455888436,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001733,0.722985308551602,0.757790455888436,False,Bacteroides,sp900552405,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002299,0.717330430273712,0.757790455888436,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002445,-1.01380103904905,0.757790455888436,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002584,1.02766941735428,0.757790455888436,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002721,-0.661454085528982,0.757790455888436,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003047,-0.623261695533118,0.757790455888436,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003201,-0.720681731734412,0.757790455888436,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003380,0.527844046890105,0.757790455888436,False,Faecousia,sp900544945,UCG-005,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003404,-0.892118573467588,0.766096034606262,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003532,-0.619002029961743,0.775623268599674,False,Sellimonas,intestinalis,Sellimonas,intestinalis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_000014,-0.590829551744675,0.776260984671305,False,Gemmiger,sp900539695,Gemmiger,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001485,-0.567180250491571,0.776260984671305,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001698,-0.770577973491073,0.776260984671305,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002159,-0.541944578604785,0.776260984671305,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002429,0.562955614707449,0.776260984671305,False,Blautia_A,sp028767025,Blautia,caecimuris
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003120,-0.587370996828968,0.776260984671305,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002904,0.676196932517198,0.777135509027543,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001778,-0.661049894559275,0.77769011687343,False,Bacteroides,finegoldii,Bacteroides,finegoldii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003429,-0.88195408321284,0.77769011687343,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003501,-0.873894703882135,0.77769011687343,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001732,0.954559143582592,0.778425534473682,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002658,-0.552365915252223,0.778425534473682,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002682,0.510096625834563,0.786395744897807,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003174,-0.690335781549947,0.786395744897807,False,Megasphaera,sp001546855,Megasphaera,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003414,-0.586102485506745,0.786395744897807,False,CAMUXE01,,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003523,0.93382387082339,0.786395744897807,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002889,-0.990993337541997,0.787504015799606,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001493,0.432386358512142,0.805969525928805,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002696,-0.258103722623239,0.823663705574433,False,JAGTTR01,sp018223385,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002964,0.356436319909041,0.823663705574433,False,Corynebacterium,tuberculostearicum,Corynebacterium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003194,-0.456145445309095,0.823663705574433,False,Hominicoprocola,sp900317525,UCG-002,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003226,0.482437705305237,0.823663705574433,False,CAG-170,,UCG-005,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003328,-0.378785757773513,0.823663705574433,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001487,0.539729576276259,0.836799098889133,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001888,-0.72304292010843,0.837791415044063,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001768,0.703024878506632,0.842225188242151,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002136,-0.449956979662536,0.850120195920154,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002343,-0.330622746523352,0.850120195920154,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002399,0.406734480415342,0.850120195920154,False,Blautia,stercoris,Blautia,stercoris
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002636,-0.422766713993727,0.850120195920154,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003045,-0.516082832057405,0.850120195920154,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001796,-0.359071080369397,0.854292148550993,False,,,Parabacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002395,0.345103071667126,0.854292148550993,False,Blautia,celeris,Blautia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002446,-0.582538595761197,0.854292148550993,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002499,-0.443251541532372,0.854292148550993,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002981,0.464631786257211,0.854292148550993,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003055,0.347119966851492,0.854292148550993,False,Pseudoflavonifractor_A,gallinarum,Flavonifractor,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003198,0.55531864891593,0.854292148550993,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002437,-0.334583386961863,0.864506910716045,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001869,0.609276840725774,0.866137294618517,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002004,0.496860979957873,0.866137294618517,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002233,0.280328983453168,0.866137294618517,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002388,0.283504461638894,0.866137294618517,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002483,-0.408497647212045,0.866137294618517,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003308,-0.274741673195361,0.866137294618517,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001636,-0.438920650473175,0.880399325652343,False,Prevotella,sp015074785,Segatella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002467,0.29317518574557,0.880399325652343,False,Ruminococcoides,,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002565,0.322224140461178,0.880399325652343,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002570,0.425008538356541,0.880399325652343,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002590,-0.374458015733865,0.880399325652343,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003033,0.313476205404452,0.880399325652343,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003051,0.216319989943652,0.880399325652343,False,Intestinimonas,massiliensis,Intestinimonas,massiliensis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003322,0.342286334018814,0.880399325652343,False,Sarcina,sp029267215,Clostridium,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003421,-0.239893208437681,0.880399325652343,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003549,0.418835383142677,0.880399325652343,False,Faecalimonas,sp029983955,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001530,-0.200867053003891,0.882191936750247,False,Acinetobacter,sp004331175,Acinetobacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003060,-0.346452021198078,0.884578641617563,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003584,0.348922177887607,0.884578641617563,False,Fusobacterium,animalis,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001494,-0.317311720656625,0.887967813485935,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001693,0.157589637262877,0.887967813485935,False,Alistipes,communis,Alistipes,obesi
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001756,-0.328400029616325,0.887967813485935,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001775,0.289142903093503,0.887967813485935,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001802,0.136723836154981,0.887967813485935,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001926,-0.339603903399202,0.887967813485935,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002187,0.176598120590539,0.887967813485935,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002289,0.392119264894799,0.887967813485935,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002337,0.162628562766191,0.887967813485935,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002466,-0.248437760443026,0.887967813485935,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002544,-0.365812549765345,0.887967813485935,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002546,0.26995245202352,0.887967813485935,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002560,-0.246780419111129,0.887967813485935,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002985,0.253654727814275,0.887967813485935,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003312,-0.17572128299461,0.887967813485935,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003514,-0.227862417870065,0.887967813485935,False,Schaedlerella,glycyrrhizinilytica_A,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003536,0.354402896028066,0.887967813485935,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001488,0.244516785596714,0.888443362455702,False,,,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002383,-0.163226383092839,0.888443362455702,False,Maccoyibacter,intestinihominis,,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002504,-0.220429967855696,0.888443362455702,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002818,0.197593654764529,0.888443362455702,False,Ventricola,,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003255,0.178590329810801,0.900068964722699,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003352,0.258839572832496,0.900068964722699,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001717,-0.269509238049407,0.919659808829388,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001861,-0.194797344259634,0.919659808829388,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002668,0.0806752618376383,0.928404021125467,False,Faecalicatena,contortus_B,Faecalicatena,contorta
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003269,-0.0980352650736505,0.949945521083298,False,Longibaculum,muris,Longibaculum,muris
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001696,-0.0911517268023694,0.982496261877893,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002194,0.0397801917399722,0.982496261877893,False,Ruminococcus_C,sp000980705,Ruminococcus,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002284,0.077576695617278,0.982496261877893,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002618,-0.0756633155888478,0.982496261877893,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002943,-0.106780927096999,0.982496261877893,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003154,0.111451962647061,0.982496261877893,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002491,0.0256964856769499,0.987333283884285,False,Blautia_A,ammoniilytica,Blautia,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002934,0.0312951435793781,0.988890758315073,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_001770,-0.0304722697546271,0.997237106667848,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_002604,0.0076878694155988,0.997237106667848,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003003,0.0213732028510157,0.997237106667848,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003063,-0.0063979917895841,0.997237106667848,False,Lawsonibacter,sp900766145,Colidextribacter,
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003460,-0.0072878218386494,0.997237106667848,False,Parvimonas,micra,Parvimonas,micra
+CD_adjusted_center,CD,DADA2,LinDA,DADA2_ASV_003206,-0.0009261094121296,0.998413575943295,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002436,-2.33702178720106,0.258407349804806,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002455,-2.59804225578267,0.258407349804806,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002849,-1.00977965989743,0.258407349804806,False,CAXXOK01,sp023395615,Romboutsia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003555,-2.31030400701872,0.258407349804806,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002693,-1.843492400243,0.322428324798263,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002903,-2.11133935575171,0.322428324798263,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001751,-2.73866444594942,0.323277786652502,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003419,-0.866495978616522,0.34429576409267,False,Lachnospira,eligens,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002085,-1.73479872534342,0.392440408887829,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002319,-1.49787306970796,0.392440408887829,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002596,-2.01806493177211,0.392440408887829,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002606,-0.538539685091549,0.392440408887829,False,Blautia_A,,Marvinbryantia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002740,-1.51502699581371,0.392440408887829,False,UBA11524,sp963590165,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003231,-0.804140755991275,0.392440408887829,False,JAZOXB01,sp040096185,UCG-005,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003497,-1.83976343042882,0.392440408887829,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003474,-2.58382647184391,0.39307184010577,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002557,-2.17220742482299,0.433910553704994,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002007,0.904958843093095,0.437667388220536,False,Haemophilus,seminalis,Haemophilus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000079,-1.06099710821135,0.448625145912708,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002902,-1.47733036326413,0.448625145912708,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003327,-0.639397991710084,0.448625145912708,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001885,-2.29782509444121,0.471256998654661,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002637,-1.35078906838517,0.475355134796074,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003483,-0.737355860855087,0.475355134796074,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002687,-1.84955681021646,0.491949638223709,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002423,-1.95447198847666,0.503965117154096,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002605,-0.998188144715266,0.508172321415274,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003170,1.52812901961621,0.519897243458149,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001769,-0.753528340608975,0.538459638965205,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002324,-1.45563444434251,0.538459638965205,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002426,-1.07772529404619,0.538459638965205,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002632,-1.31817979556224,0.538459638965205,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003424,-1.23308109747088,0.538459638965205,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002198,-1.58110931485077,0.542421243027577,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002614,1.9193242494838,0.542421243027577,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001948,2.18015334953885,0.61881490096822,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002819,-1.10329146538151,0.61881490096822,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000048,-2.51502546395306,0.635478324916422,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002267,1.44246499068797,0.641631347598927,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000010,-1.52648655646611,0.643971748260391,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003434,-1.55076609389188,0.643971748260391,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000022,-1.71485515347698,0.645444060607753,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001641,-1.68031054751766,0.645444060607753,False,Prevotella,copri_F,Segatella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001892,-0.867478366026995,0.645444060607753,False,Phocaeicola,vulgatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002365,-1.73739914185669,0.645444060607753,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002413,-1.16370232504885,0.645444060607753,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002533,1.72483942998804,0.645444060607753,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002579,-1.53800870043945,0.645444060607753,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002998,-1.30124469605391,0.645444060607753,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003176,1.02095336180162,0.645444060607753,False,Megasphaera,micronuciformis,Megasphaera,micronuciformis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003451,-1.32260941032684,0.645444060607753,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002853,-1.02687552240194,0.670979773360762,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001727,-2.08346840521965,0.693506011819153,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003486,-1.04075743926357,0.693617293541923,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001925,-0.482672393611509,0.695516578497358,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003366,-0.490361418149,0.717801067761781,False,Clostridium,saudiense,Clostridium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000040,-1.32146589221773,0.719937852049114,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001723,-1.13837353010958,0.733623822744509,False,Phocaeicola,dorei,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003575,0.917117871286995,0.733623822744509,False,Fusobacterium,periodonticum_D,Fusobacterium,periodonticum
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003580,1.24840442826367,0.733623822744509,False,Fusobacterium,nucleatum_K,Fusobacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000062,-0.793477958172655,0.735574350373728,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003417,-1.42013483537791,0.747425439225461,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003319,0.737148647746844,0.749552970165908,False,Bulleidia,sp937910655,Solobacterium,moorei
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003418,-0.64443297109871,0.749552970165908,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000014,-0.481133595801682,0.76947677420521,False,Gemmiger,sp900539695,Gemmiger,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002553,0.877443647016005,0.76947677420521,False,Enterocloster,aldenensis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003303,-1.38019221937197,0.76947677420521,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002590,-0.592645924507589,0.77491768306801,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000117,0.631823667554338,0.782896557297233,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003067,1.21940080965693,0.786190866403981,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001759,-0.309841768754753,0.790081376287131,False,Bacteroides,nordii,Bacteroides,nordii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003114,0.665300952069114,0.790081376287131,False,Negativibacillus,,Negativibacillus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002509,1.46796630723111,0.802250666287908,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003432,0.291940677758808,0.802250666287908,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000020,-0.888379902453414,0.807161878595982,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002143,-1.01495068062287,0.807161878595982,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002673,-1.09824560429092,0.807161878595982,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003027,0.913207843818573,0.807161878595982,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003208,-1.36258680916368,0.807161878595982,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003214,-0.68660944797825,0.807161878595982,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001941,0.631271060344179,0.810390778928249,False,Enterobacter,cloacae_M,Klebsiella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002666,0.649497922869909,0.810390778928249,False,Hungatella,effluvii,Hungatella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002696,-0.225564541531619,0.810390778928249,False,JAGTTR01,sp018223385,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003137,0.771302392318276,0.810390778928249,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003247,0.806767590812177,0.810390778928249,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003546,-0.956374906728249,0.810390778928249,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003573,0.560848842799794,0.810390778928249,False,Fusobacterium,nucleatum_K,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001744,-1.14690615390708,0.812997572247333,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003384,0.585656740604094,0.814305550998705,False,Anaerococcus,vaginalis,Anaerococcus,vaginalis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001485,-0.369911399913167,0.827664811121199,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002343,-0.700180823302974,0.827664811121199,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003008,0.459399221210051,0.827664811121199,False,Clostridium_AQ,innocuum,[Clostridium] innocuum group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001549,-1.28532071326865,0.828862846111359,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001762,1.31417212144383,0.828862846111359,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001778,-0.495276468087727,0.828862846111359,False,Bacteroides,finegoldii,Bacteroides,finegoldii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002470,-0.874965078532747,0.828862846111359,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002515,0.712022814326554,0.828862846111359,False,Enterocloster,asparagiformis,Lachnospiraceae UCG-009,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002889,-0.733398546459962,0.828862846111359,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002923,0.693576868797335,0.828862846111359,False,Eikenella,corrodens,Eikenella,corrodens
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003135,1.00621551217978,0.828862846111359,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_000068,-0.954278025408587,0.840743914740061,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003404,-0.917023744362598,0.840743914740061,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001731,-0.907593903087731,0.853957705432177,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002138,-0.704025122448696,0.853957705432177,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003532,-0.548169936086564,0.853957705432177,False,Sellimonas,intestinalis,Sellimonas,intestinalis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003201,-0.879077274150935,0.863656795606009,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001796,-0.21848131713697,0.882337150054375,False,,,Parabacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002136,-0.686447578073881,0.882337150054375,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002212,0.270420944314832,0.882337150054375,False,Merdimmobilis,hominis,Phocea,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002437,-0.649792688874221,0.882337150054375,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002721,-0.53021047077586,0.882337150054375,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002981,0.625607913224015,0.882337150054375,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003047,-0.4696776059677,0.882337150054375,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003120,-0.500185420105703,0.882337150054375,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003140,0.262643989932648,0.882337150054375,False,Veillonella,atypica,Veillonella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003328,-0.41163977365147,0.882337150054375,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003414,-0.413928858164259,0.882337150054375,False,CAMUXE01,,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003194,-0.345037532871872,0.88794074659672,False,Hominicoprocola,sp900317525,UCG-002,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002466,-0.596722244689276,0.890351016058546,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001768,0.584367901467794,0.892728350629945,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001867,0.275933654582787,0.892728350629945,False,Parabacteroides,johnsonii,Parabacteroides,johnsonii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002154,0.365588201995107,0.892728350629945,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002483,-0.298760911797312,0.892728350629945,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002584,0.663838385722788,0.892728350629945,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002668,-0.23145053070425,0.895613576942539,False,Faecalicatena,contortus_B,Faecalicatena,contorta
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002785,-0.625220544472491,0.895613576942539,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002885,0.604226358555733,0.895613576942539,False,Sutterella,sp937943605,Sutterella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002934,-0.445170841124387,0.895613576942539,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003514,-0.326780888459931,0.895613576942539,False,Schaedlerella,glycyrrhizinilytica_A,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001520,0.493846427266216,0.896776397105462,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001802,-0.273625408888628,0.896776397105462,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002573,0.217331598601265,0.896776397105462,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003033,0.380175604877991,0.896776397105462,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003308,-0.406804226535299,0.896776397105462,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001698,-0.437888961342135,0.901619532662254,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002004,0.765985665001419,0.901619532662254,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002159,-0.274285568050882,0.901619532662254,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002604,-0.259320352269252,0.901619532662254,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002670,0.391208678802281,0.901619532662254,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002676,0.46110518673648,0.901619532662254,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003144,0.592750303615201,0.901619532662254,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003501,-0.412227748825699,0.901619532662254,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003521,-0.615663074872238,0.901619532662254,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001732,0.451178659046698,0.90753397971409,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002658,-0.534945865180557,0.909832316248259,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002504,-0.395866941635286,0.912986522933676,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003421,-0.176286486983956,0.915703929073547,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002560,-0.394791910584803,0.923752456506838,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003429,-0.454151650885269,0.923752456506838,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002283,0.41593844040578,0.926465028486992,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002446,-0.393669565924035,0.926465028486992,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002636,-0.123158919611866,0.926465028486992,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002818,-0.30414557285251,0.926465028486992,False,Ventricola,,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003045,-0.441801000212963,0.926465028486992,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002374,0.413952173070938,0.92782560381171,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002682,0.292596758373421,0.92782560381171,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003060,-0.369932624811907,0.92782560381171,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001494,-0.552328582726197,0.929067762409223,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001636,-0.182848796269813,0.933068598670555,False,Prevotella,sp015074785,Segatella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001693,-0.262522885986672,0.933068598670555,False,Alistipes,communis,Alistipes,obesi
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002395,-0.176820648292603,0.933068598670555,False,Blautia,celeris,Blautia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002445,-0.304166671237778,0.933068598670555,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002383,-0.244831529035278,0.93822617082829,False,Maccoyibacter,intestinihominis,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002299,0.234088996152932,0.939485253139611,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001486,0.256512969870842,0.941246299199277,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001888,-0.514140458022005,0.941246299199277,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002980,0.189993644954157,0.941246299199277,False,Streptococcus,sp021341835,Streptococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003063,-0.278297026600242,0.941246299199277,False,Lawsonibacter,sp900766145,Colidextribacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003460,-0.134315695630066,0.941246299199277,False,Parvimonas,micra,Parvimonas,micra
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001756,-0.430337989094802,0.946495877134,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002233,-0.155150329016515,0.946495877134,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001861,-0.46649886673184,0.947409362968139,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001487,0.270412330358469,0.951226782889396,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002546,0.171264790160076,0.95315411960592,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001488,0.196006548703052,0.954073002744853,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001733,0.210854002461523,0.954073002744853,False,Bacteroides,sp900552405,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002187,-0.134847951097387,0.954073002744853,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003174,-0.301341422964673,0.954073002744853,False,Megasphaera,sp001546855,Megasphaera,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003206,-0.113084312897605,0.954073002744853,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003549,0.186939141799006,0.954073002744853,False,Faecalimonas,sp029983955,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001696,-0.342929648463233,0.956696379320508,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001770,-0.229827601047184,0.956696379320508,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002618,-0.267895351581311,0.956696379320508,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002993,0.262055816749967,0.956696379320508,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003430,0.174130298471011,0.956696379320508,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002491,-0.0576648431211091,0.958785036666503,False,Blautia_A,ammoniilytica,Blautia,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002565,0.134334515204901,0.961106528012071,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003536,0.269207956251775,0.966642465041004,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001775,-0.140467427211739,0.971616374996964,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001717,-0.345870187119691,0.971623371106426,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002284,-0.0908426620866952,0.985804753112963,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002399,0.107723613907955,0.985804753112963,False,Blautia,stercoris,Blautia,stercoris
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002964,0.0465386193778397,0.985804753112963,False,Corynebacterium,tuberculostearicum,Corynebacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003198,0.132172451943554,0.986111671747207,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003312,-0.0877402791327326,0.986111671747207,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002194,-0.0847306992141418,0.987694112501436,False,Ruminococcus_C,sp000980705,Ruminococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002337,-0.0543027514152034,0.987694112501436,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002429,0.0902761888848373,0.987694112501436,False,Blautia_A,sp028767025,Blautia,caecimuris
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002985,-0.111569381012655,0.987694112501436,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003003,-0.0948968780950937,0.987694112501436,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003051,-0.04677911291196,0.987694112501436,False,Intestinimonas,massiliensis,Intestinimonas,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001493,-0.0308616459459326,0.992765439209274,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001530,-0.0478308287029313,0.992765439209274,False,Acinetobacter,sp004331175,Acinetobacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001664,0.0311818185982303,0.992765439209274,False,Prevotella,,Prevotella,corporis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001869,0.173781609014766,0.992765439209274,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_001926,0.0751212380762057,0.992765439209274,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002289,0.130664085077115,0.992765439209274,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002388,0.0268889296859188,0.992765439209274,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002544,0.0743508192986394,0.992765439209274,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002570,0.113144320826556,0.992765439209274,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002904,0.0304195018751944,0.992765439209274,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002943,-0.201200033317348,0.992765439209274,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003055,0.012627765618172,0.992765439209274,False,Pseudoflavonifractor_A,gallinarum,Flavonifractor,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003255,-0.0294816363318197,0.992765439209274,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003269,-0.0256609457159286,0.992765439209274,False,Longibaculum,muris,Longibaculum,muris
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003322,-0.0323923997732888,0.992765439209274,False,Sarcina,sp029267215,Clostridium,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003380,0.0290138469162936,0.992765439209274,False,Faecousia,sp900544945,UCG-005,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003523,0.0604954051453113,0.992765439209274,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003584,-0.0309800180821313,0.992765439209274,False,Fusobacterium,animalis,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002467,-0.0065055750288263,0.994978537956411,False,Ruminococcoides,,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002754,0.0111928765844158,0.994978537956411,False,,,,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003226,0.0141837558119579,0.994978537956411,False,CAG-170,,UCG-005,
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003352,-0.0186014561467655,0.994978537956411,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_002499,0.006367317834149,0.996048173992093,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,MaAsLin2,DADA2_ASV_003154,0.0153989559650951,0.996048173992093,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000010,-0.168006291954029,1.0,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000020,-0.912300158737687,1.0,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000022,-1.27315863288587,1.0,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000040,-0.367759446253413,1.0,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000048,-0.743823759084942,1.0,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000062,-0.873667639699375,1.0,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000068,0.633075492095119,1.0,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_000079,0.21187868757068,1.0,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001494,-0.485788516339333,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001520,0.304270467798118,1.0,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001549,-0.263489367123726,1.0,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001696,0.0757119299801801,1.0,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001698,0.47703455592871,1.0,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001717,-0.673106220877604,1.0,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001727,1.41387565230607,1.0,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001731,0.468503947438949,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001732,0.628320396993993,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001744,-0.178683726338728,1.0,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001751,0.390437858594927,1.0,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001756,-0.0194373345641061,1.0,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001762,1.50028071896503,1.0,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001768,0.926125244109626,1.0,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001769,0.383257250010971,1.0,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001770,0.679432552907189,1.0,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001775,-1.42417147185538,1.0,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001802,-1.58373852042355,1.0,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001861,0.651957205459885,1.0,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001869,-0.555932144679023,1.0,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001885,0.190535882674465,1.0,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001888,0.0582963333719562,1.0,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001926,0.714859631700884,1.0,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_001948,1.80840821070623,1.0,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002004,1.25333999354596,1.0,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002085,-0.346601485311123,1.0,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002136,0.171475066119757,1.0,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002138,-0.664825469998976,1.0,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002143,0.293799562828444,1.0,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002154,,1.0,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002159,-0.153266212520054,1.0,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002187,-0.451595754233646,1.0,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002198,-2.45599256830255,0.998519784304185,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002233,-0.942982056517924,1.0,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002267,0.692558840180688,1.0,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002289,2.22912588604395,1.0,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002299,0.225866676744476,1.0,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002319,-0.494157658258427,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002324,-1.19657206026078,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002337,-0.302780753705789,1.0,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002343,0.273041149508406,1.0,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002365,0.496731880653168,1.0,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002374,0.211598831522587,1.0,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002388,1.86445446038516,1.0,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002413,-0.366620849632014,1.0,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002423,-0.905900206728695,1.0,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002426,1.62167286236649,1.0,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002436,-0.860045157062868,1.0,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002437,-0.287108651919063,1.0,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002445,0.94082429570896,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002446,0.735902863129412,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002455,-0.604245257572138,1.0,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002466,-0.894693813860156,1.0,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002470,-0.590336899259627,1.0,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002483,-0.0393868380639423,1.0,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002499,1.61320347188828,1.0,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002504,-0.161968169001699,1.0,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002509,0.298405785093126,1.0,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002533,1.38046461731656,1.0,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002544,1.14566954687328,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002546,1.22268238178597,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002557,-0.948632259015082,1.0,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002560,0.663403118748451,1.0,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002565,-0.0143200849764316,1.0,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002570,1.52473140830914,1.0,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002579,-0.323246770262458,1.0,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002584,2.72584134003783,0.0898962661274109,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002590,-0.785986472016225,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002596,0.0587098007658452,1.0,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002604,-1.35847774328997,1.0,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002605,-1.89321125257201,1.0,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002614,1.48676609334957,1.0,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002618,0.355058469349181,1.0,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002632,-0.477945192319061,1.0,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002636,0.170754627097605,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002637,-0.542886080971207,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002658,-0.623494423967367,1.0,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002670,0.479883551942302,1.0,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002673,0.350077431132142,1.0,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002676,-0.489709105951237,1.0,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002682,1.36502319514236,1.0,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002687,-0.113747304295024,1.0,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002693,-1.03966751663739,1.0,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002721,1.08439500457601,1.0,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002785,-0.566216676138853,1.0,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002819,0.0840412372615338,1.0,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002853,0.478539137043415,1.0,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002889,-0.899404638098162,1.0,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002902,-1.57755229236832,1.0,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002903,-1.53935675401315,1.0,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002904,-0.100443013439446,1.0,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002934,-2.42699390693104,1.0,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002943,1.72138853987097,1.0,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002981,0.106948818231992,1.0,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002985,-0.0393826337477814,1.0,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002993,-0.674503065340639,1.0,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_002998,-1.09713686630414,1.0,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003003,-0.51725330280585,1.0,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003027,-0.199557741382056,1.0,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003033,-0.0293448170353664,1.0,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003045,1.13454973410093,1.0,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003047,-1.46603040528874,1.0,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003060,0.41814920996188,1.0,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003067,0.655234462321025,1.0,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003120,-0.315825233359315,1.0,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003135,1.40256929968206,1.0,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003137,0.304277260269614,1.0,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003144,-0.251933945458211,1.0,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003154,-0.552453120734351,1.0,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003170,0.281886908715648,1.0,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003198,0.603928573783331,1.0,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003201,-0.317764716837962,1.0,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003206,0.958653454532841,1.0,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003208,0.366348303454482,1.0,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003214,0.745407575533087,1.0,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003247,0.438009430954195,1.0,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003255,1.58181196636277,1.0,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003303,-0.409070680922483,1.0,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003308,0.301577607614568,1.0,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003312,0.570888591438681,1.0,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003352,0.728455989506064,1.0,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003404,-0.15368512715286,1.0,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003417,0.0208532111018854,1.0,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003418,-0.485808212450946,1.0,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003424,0.766309453632754,1.0,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003429,0.139234958915371,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003430,-0.829151340497497,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003434,-0.4302901271549,1.0,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003451,1.83473175164674,1.0,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003474,-0.266197658495511,1.0,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003483,-0.990795469356496,1.0,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003486,0.117361533182205,1.0,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003497,-1.22021546746313,1.0,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003501,-0.532835514002474,1.0,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003521,0.9847829095452,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003523,0.209266299781949,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003536,0.677776336401834,1.0,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003546,-0.150975895375245,1.0,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003555,-1.72581185255079,0.922747700668739,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2,DADA2_ASV_003584,2.84963709753024,1.0,False,Fusobacterium,animalis,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000010,-0.168006291954029,1.0,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000020,-0.912300158737687,1.0,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000022,-1.27315863288587,1.0,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000040,-0.367759446253413,1.0,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000048,-0.743823759084942,1.0,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000062,-0.873667639699375,1.0,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000068,0.633075492095119,1.0,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_000079,0.21187868757068,1.0,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001494,-0.485788516339333,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001520,0.304270467798118,1.0,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001549,-0.263489367123726,1.0,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001696,0.0757119299801801,1.0,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001698,0.47703455592871,1.0,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001717,-0.673106220877604,1.0,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001727,1.41387565230607,1.0,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001731,0.468503947438949,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001732,0.628320396993993,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001744,-0.178683726338728,1.0,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001751,0.390437858594927,1.0,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001756,-0.0194373345641061,1.0,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001762,1.50028071896503,1.0,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001768,0.926125244109626,1.0,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001769,0.383257250010971,1.0,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001770,0.679432552907189,1.0,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001775,-1.42417147185538,1.0,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001802,-1.58373852042355,1.0,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001861,0.651957205459885,1.0,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001869,-0.555932144679023,1.0,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001885,0.190535882674465,1.0,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001888,0.0582963333719562,1.0,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001926,0.714859631700884,1.0,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_001948,1.80840821070623,1.0,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002004,1.25333999354596,1.0,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002085,-0.346601485311123,1.0,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002136,0.171475066119757,1.0,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002138,-0.664825469998976,1.0,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002143,0.293799562828444,1.0,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002154,,1.0,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002159,-0.153266212520054,1.0,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002187,-0.451595754233646,1.0,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002198,-2.45599256830255,0.998519784304185,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002233,-0.942982056517924,1.0,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002267,0.692558840180688,1.0,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002289,2.22912588604395,1.0,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002299,0.225866676744476,1.0,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002319,-0.494157658258427,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002324,-1.19657206026078,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002337,-0.302780753705789,1.0,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002343,0.273041149508406,1.0,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002365,0.496731880653168,1.0,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002374,0.211598831522587,1.0,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002388,1.86445446038516,1.0,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002413,-0.366620849632014,1.0,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002423,-0.905900206728695,1.0,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002426,1.62167286236649,1.0,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002436,-0.860045157062868,1.0,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002437,-0.287108651919063,1.0,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002445,0.94082429570896,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002446,0.735902863129412,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002455,-0.604245257572138,1.0,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002466,-0.894693813860156,1.0,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002470,-0.590336899259627,1.0,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002483,-0.0393868380639423,1.0,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002499,1.61320347188828,1.0,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002504,-0.161968169001699,1.0,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002509,0.298405785093126,1.0,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002533,1.38046461731656,1.0,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002544,1.14566954687328,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002546,1.22268238178597,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002557,-0.948632259015082,1.0,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002560,0.663403118748451,1.0,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002565,-0.0143200849764316,1.0,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002570,1.52473140830914,1.0,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002579,-0.323246770262458,1.0,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002584,2.72584134003783,0.0898962661274109,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002590,-0.785986472016225,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002596,0.0587098007658452,1.0,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002604,-1.35847774328997,1.0,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002605,-1.89321125257201,1.0,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002614,1.48676609334957,1.0,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002618,0.355058469349181,1.0,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002632,-0.477945192319061,1.0,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002636,0.170754627097605,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002637,-0.542886080971207,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002658,-0.623494423967367,1.0,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002670,0.479883551942302,1.0,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002673,0.350077431132142,1.0,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002676,-0.489709105951237,1.0,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002682,1.36502319514236,1.0,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002687,-0.113747304295024,1.0,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002693,-1.03966751663739,1.0,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002721,1.08439500457601,1.0,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002785,-0.566216676138853,1.0,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002819,0.0840412372615338,1.0,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002853,0.478539137043415,1.0,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002889,-0.899404638098162,1.0,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002902,-1.57755229236832,1.0,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002903,-1.53935675401315,1.0,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002904,-0.100443013439446,1.0,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002934,-2.42699390693104,1.0,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002943,1.72138853987097,1.0,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002981,0.106948818231992,1.0,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002985,-0.0393826337477814,1.0,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002993,-0.674503065340639,1.0,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_002998,-1.09713686630414,1.0,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003003,-0.51725330280585,1.0,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003027,-0.199557741382056,1.0,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003033,-0.0293448170353664,1.0,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003045,1.13454973410093,1.0,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003047,-1.46603040528874,1.0,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003060,0.41814920996188,1.0,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003067,0.655234462321025,1.0,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003120,-0.315825233359315,1.0,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003135,1.40256929968206,1.0,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003137,0.304277260269614,1.0,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003144,-0.251933945458211,1.0,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003154,-0.552453120734351,1.0,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003170,0.281886908715648,1.0,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003198,0.603928573783331,1.0,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003201,-0.317764716837962,1.0,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003206,0.958653454532841,1.0,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003208,0.366348303454482,1.0,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003214,0.745407575533087,1.0,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003247,0.438009430954195,1.0,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003255,1.58181196636277,1.0,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003303,-0.409070680922483,1.0,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003308,0.301577607614568,1.0,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003312,0.570888591438681,1.0,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003352,0.728455989506064,1.0,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003404,-0.15368512715286,1.0,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003417,0.0208532111018854,1.0,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003418,-0.485808212450946,1.0,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003424,0.766309453632754,1.0,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003429,0.139234958915371,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003430,-0.829151340497497,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003434,-0.4302901271549,1.0,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003451,1.83473175164674,1.0,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003474,-0.266197658495511,1.0,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003483,-0.990795469356496,1.0,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003486,0.117361533182205,1.0,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003497,-1.22021546746313,1.0,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003501,-0.532835514002474,1.0,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003521,0.9847829095452,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003523,0.209266299781949,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003536,0.677776336401834,1.0,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003546,-0.150975895375245,1.0,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003555,-1.72581185255079,0.922747700668739,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,ANCOM-BC2 (no sensitivity filter),DADA2_ASV_003584,2.84963709753024,1.0,False,Fusobacterium,animalis,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000010,-2.44806207759642,1.0,False,Gemmiger,sp900554145,Gemmiger,formicilis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000014,-0.458306891413372,1.0,False,Gemmiger,sp900539695,Gemmiger,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000020,-0.457710044055067,1.0,False,Ruthenibacterium,lactatiformans,Ruthenibacterium,lactatiformans
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000022,-1.89348200461959,1.0,False,Faecalibacterium,,Gemmiger,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000040,-1.43886010580069,1.0,False,Faecalibacterium,prausnitzii_E,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000048,-2.318248726729,1.0,False,Faecalibacterium,taiwanense,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000062,-1.76903247135386,1.0,False,Faecalibacterium,prausnitzii,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000068,-2.18524107433377,1.0,False,Faecalibacterium,longum,Faecalibacterium,prausnitzii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000079,-2.38299530458891,1.0,False,Faecalibacterium,prausnitzii_I,Faecalibacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_000117,1.70070898641708,0.98010038518093,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001485,-0.209164782984367,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001486,2.36417745107832,0.987995968887412,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001487,1.02227319687059,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001488,0.763618037123381,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001493,1.01431094755873,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001494,0.0100496105950241,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001520,1.35274937048977,1.0,False,Aquipseudomonas,sp900583165,Pseudomonas,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001530,0.0561953439958154,1.0,False,Acinetobacter,sp004331175,Acinetobacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001549,-0.928716756139498,1.0,False,Collinsella,sp959026725,Akkermansia,muciniphila
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001636,-0.131040841438379,1.0,False,Prevotella,sp015074785,Segatella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001641,-1.42714049237568,1.0,False,Prevotella,copri_F,Segatella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001664,1.18683840699002,0.994871048379975,False,Prevotella,,Prevotella,corporis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001693,0.650718799669845,1.0,False,Alistipes,communis,Alistipes,obesi
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001696,0.255521185825964,1.0,False,Alistipes,finegoldii,Alistipes,finegoldii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001698,-0.634709124405842,1.0,False,Alistipes,sp900541585,Alistipes,shahii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001717,0.238438797382526,1.0,False,Phocaeicola,vulgatus,Bacteroides,vulgatus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001723,-2.18249092388628,1.0,False,Phocaeicola,dorei,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001727,-2.29214175958554,1.0,False,Phocaeicola,massiliensis,Bacteroides,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001731,-1.08276458810928,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001732,1.43747310372334,1.0,False,Bacteroides,uniformis,Bacteroides,uniformis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001733,1.398875964798,1.0,False,Bacteroides,sp900552405,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001744,-1.16022621373672,1.0,False,Bacteroides,caccae,Bacteroides,caccae
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001751,-4.46368371636374,0.935246041902449,False,Bacteroides,stercoris,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001756,0.0892143794438267,1.0,False,Bacteroides,zhangwenhongii,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001759,-0.334316475610366,1.0,False,Bacteroides,nordii,Bacteroides,nordii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001762,2.37131264691604,1.0,False,Bacteroides,fragilis,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001768,1.34819490431498,1.0,False,Bacteroides,faecium,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001769,-2.01139314122943,1.0,False,Bacteroides,sp019412865,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001770,0.295604196795376,1.0,False,Bacteroides,ovatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001775,0.835436445036228,1.0,False,Bacteroides,sp019412865,Bacteroides,ovatus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001778,-0.339001519891621,1.0,False,Bacteroides,finegoldii,Bacteroides,finegoldii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001796,-0.0930042913143557,1.0,False,,,Parabacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001802,0.751813573420673,1.0,False,Alistipes_A,ihumii,Alistipes,ihumii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001861,0.113890314722465,1.0,False,Odoribacter,splanchnicus,Odoribacter,splanchnicus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001867,1.41081117651668,0.999861911858523,False,Parabacteroides,johnsonii,Parabacteroides,johnsonii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001869,1.27833478884944,1.0,False,Parabacteroides,merdae,Parabacteroides,merdae
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001885,-2.97687034487848,0.99863641837951,False,Alistipes,onderdonkii,Alistipes,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001888,-0.483088370511124,1.0,False,Alistipes,putredinis,Alistipes,putredinis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001892,-1.41553995577769,1.0,False,Phocaeicola,vulgatus,Bacteroides,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001925,-0.667557886073932,1.0,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001926,-0.223865877612036,1.0,False,Bilophila,wadsworthia,Bilophila,wadsworthia
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001941,1.96932465856358,0.993427815136239,False,Enterobacter,cloacae_M,Klebsiella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_001948,2.03915005782259,1.0,False,Escherichia,coli,Escherichia-Shigella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002004,0.528619296655707,1.0,False,Haemophilus_D,sp001815355,Haemophilus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002007,3.37045330323001,0.806185864035022,False,Haemophilus,seminalis,Haemophilus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002085,-2.35796252670404,0.999710287113963,False,Agathobaculum,butyriciproducens,Agathobaculum,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002136,-0.0876149759226078,1.0,False,Hominenteromicrobium,mulieris,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002138,-0.739118216496255,1.0,False,UMGS1071,sp900548305,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002143,-1.35482553890456,1.0,False,Ruminococcoides,intestinale,Ruminococcus,bromii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002154,1.09923087356023,1.0,False,Eggerthella,lenta,Eggerthella,lenta
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002159,-0.263199647132843,1.0,False,Evtepia,gabavorous,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002187,0.630126701917227,1.0,False,UMGS1623,sp902492895,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002194,0.28868905993846,1.0,False,Ruminococcus_C,sp000980705,Ruminococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002198,-1.98304400808818,1.0,False,Hominimerdicola,aceti,Ruminococcus,bicirculans
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002212,1.38381261756488,0.988309867958749,False,Merdimmobilis,hominis,Phocea,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002233,0.890014099928314,1.0,False,Clostridium_A,leptum,Acutalibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002267,2.92572779404503,0.895280723169118,False,Pauljensenia,odontolytica,Schaalia,odontolytica
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002283,2.22599435198112,0.996178276309443,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002284,0.443086865740759,1.0,False,Anaerotignum_A,faecicola,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002289,0.953897245831848,1.0,False,Anaerotignum,sp001304995,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002299,1.28027996043221,1.0,False,Chakrabartyella,,Lachnospiraceae UCG-010,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002319,-2.90989871935447,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002324,-1.71184923524624,1.0,False,Anaerostipes,amylophilus,Anaerostipes,hadrus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002337,0.439874406340876,1.0,False,Lentihominibacter,faecis,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002343,-0.0605066651565684,1.0,False,CAG-238,sp900542245,Family XIII AD3011 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002365,-1.77022561850552,1.0,False,Enterocloster,sp000431375,Enterocloster,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002374,1.82462961078172,1.0,False,Enterocloster,sp900541315,Enterocloster,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002383,0.171177181086009,1.0,False,Maccoyibacter,intestinihominis,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002388,0.737989161421727,1.0,False,Roseburia_C,amylophila,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002395,0.8149135361317,1.0,False,Blautia,celeris,Blautia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002399,0.89862621000346,1.0,False,Blautia,stercoris,Blautia,stercoris
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002413,-1.72880405629361,1.0,False,Oliverpabstia,intestinalis,[Ruminococcus] gauvreauii group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002423,-2.12858739629903,1.0,False,Blautia_A,obeum,Blautia,obeum
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002426,-3.86121447115962,0.941725320655894,False,Mediterraneibacter,lactaris,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002429,1.08692321475265,1.0,False,Blautia_A,sp028767025,Blautia,caecimuris
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002436,-3.17351851894752,0.963059590075342,False,Blautia_A,aquisgranensis,Blautia,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002437,-0.113515659494079,1.0,False,Blautia_A,sp900066355,Blautia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002445,-0.833632601000716,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002446,-0.475504632349931,1.0,False,Gallintestinimicrobium,propionicum,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002455,-3.30586856820742,0.681957899227022,False,Fusicatenibacter,saccharivorans,Fusicatenibacter,saccharivorans
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002466,0.131550362533926,1.0,False,Alitiscatomonas,aceti,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002467,0.73880486255382,1.0,False,Ruminococcoides,,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002470,-1.04894343910754,1.0,False,Dorea_A,contorta_A,Dorea,longicatena
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002483,-0.105463416228167,1.0,False,UBA3402,sp003478355,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002491,0.263001270402822,1.0,False,Blautia_A,ammoniilytica,Blautia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002499,-0.374052064639619,1.0,False,Eisenbergiella,porci,Eisenbergiella,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002504,0.0174637519009855,1.0,False,Eisenbergiella,sp003478085,Eisenbergiella,tayi
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002509,2.27186037120238,1.0,False,Mediterraneibacter,gnavus,[Ruminococcus] gnavus group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002515,1.73407503528828,1.0,False,Enterocloster,asparagiformis,Lachnospiraceae UCG-009,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002533,2.42960494658789,0.999896781775448,False,Enterocloster,bolteae,Enterocloster,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002544,-0.129538108680171,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002546,0.498901970249051,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002553,2.47333934083305,0.973827374682663,False,Enterocloster,aldenensis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002557,-2.44032383446386,0.997166416224852,False,Brotaphodocola,sp003481825,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002560,0.118244250247391,1.0,False,Fusicatenibacter,,CAG-56,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002565,0.644259261817481,1.0,False,Clostridium_AP,sp000509125,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002570,0.69707888700371,1.0,False,Pilosibacter,sp900066785,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002573,1.47682067312216,1.0,False,Pilosibacter,sp900066055,Lachnospiraceae UCG-004,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002579,-1.99265640613802,1.0,False,Blautia_A,faecis,Blautia,faecis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002584,1.55906467046401,1.0,False,Enterocloster,sp001517625,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002590,-0.0696136516143608,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002596,-2.55277793078721,1.0,False,Dorea,formicigenerans,Dorea,formicigenerans
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002604,0.41905890557602,1.0,False,Limivivens,sp900066135,Lachnospiraceae FCS020 group,bacterium
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002605,-1.25179363099115,1.0,False,Limivivens,faecihominis,Lachnospiraceae FCS020 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002606,-0.950570668471764,1.0,False,Blautia_A,,Marvinbryantia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002614,3.87231916340465,0.9533721153712,False,Otoolea,symbiosa,Lachnoclostridium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002618,0.288910069600798,1.0,False,Lachnoclostridium_A,,Lachnoclostridium,edouardi
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002632,-1.46784379822562,0.999859093526228,False,Claveliimonas,ammoniilytica,Faecalimonas,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002636,-0.202320983558677,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002637,-1.55079308405492,1.0,False,Hominiventricola,sp018223365,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002658,-0.091997424561075,1.0,False,Blautia_A,sp003477525,Blautia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002666,1.96281850969029,0.998650975571767,False,Hungatella,effluvii,Hungatella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002668,0.451294968339309,1.0,False,Faecalicatena,contortus_B,Faecalicatena,contorta
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002670,1.36170570894527,1.0,False,Hungatella,hathewayi,Hungatella,hathewayi
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002673,-1.05466448561705,1.0,False,Acetatifactor,acetigignens,Lachnospiraceae NK4A136 group,bacterium
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002676,2.41775475958394,0.992425068707686,False,Acetatifactor,intestinalis,Lachnospiraceae NK4A136 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002682,0.873301633809138,1.0,False,Frisingicoccus,sp048388605,Frisingicoccus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002687,-2.01617876960591,1.0,False,Coprococcus_A,catus,Coprococcus,catus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002693,-2.87951476414604,0.995714907080416,False,Laedolimicola,hominis,GCA-900066575,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002696,-0.079381133717859,1.0,False,JAGTTR01,sp018223385,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002721,-0.453361599030417,1.0,False,Eubacterium_F,sp003491505,[Eubacterium] xylanophilum group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002740,-1.76495994062584,0.997235869138027,False,UBA11524,sp963590165,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002754,1.31030109619479,1.0,False,,,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002785,-0.715068025115693,1.0,False,Collinsella,sp900552395,Collinsella,aerofaciens
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002818,0.68807354960689,1.0,False,Ventricola,,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002819,-1.26296434253777,1.0,False,Ventricola,sp051883755,Christensenellaceae R-7 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002849,-1.71219021379766,0.973651257327559,False,CAXXOK01,sp023395615,Romboutsia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002853,-1.66518674862138,1.0,False,Intestinibacter,bartlettii,Intestinibacter,bartlettii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002885,1.9966838795974,0.988633537165186,False,Sutterella,sp937943605,Sutterella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002889,-0.665272664329178,1.0,False,Sutterella,wadsworthensis,Sutterella,wadsworthensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002902,-1.51778225896081,1.0,False,Bifidobacterium,adolescentis,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002903,-2.37223697576827,1.0,False,Bifidobacterium,kashiwanohense_A,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002904,1.22948960516928,1.0,False,Bifidobacterium,miconisargentati,Bifidobacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002923,1.72811767308416,0.99812595285241,False,Eikenella,corrodens,Eikenella,corrodens
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002934,0.466245288121111,1.0,False,Tepidimonas,sp020723845,Tepidimonas,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002943,0.17115452943885,1.0,False,Lepagella,sp910577585,Parasutterella,excrementihominis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002964,0.916696670602836,0.995207617389409,False,Corynebacterium,tuberculostearicum,Corynebacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002980,1.20401312685093,1.0,False,Streptococcus,sp021341835,Streptococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002981,0.972275657947152,1.0,False,Streptococcus,parasanguinis_AG,Streptococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002985,0.647733592191605,1.0,False,Streptococcus,mitis_BP,Streptococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002993,1.79577942948404,1.0,False,Streptococcus,raffinosi,Streptococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_002998,-1.22888505483156,1.0,False,Hominilimicola,fabiformis,Monoglobus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003003,0.415211696801192,1.0,False,Longicatena,caecimuris,Faecalitalea,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003008,1.89132678495983,0.993678950409276,False,Clostridium_AQ,innocuum,[Clostridium] innocuum group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003027,2.53836265453487,0.997539366457598,False,Thomasclavelia,ramosa,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003033,0.76339937527226,1.0,False,Staphylococcus,capitis,Staphylococcus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003045,-0.424241094647602,1.0,False,Lawsonibacter,faecis_A,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003047,-0.364291204359348,1.0,False,Lawsonibacter,asaccharolyticus,Intestinimonas,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003051,0.57137555093159,1.0,False,Intestinimonas,massiliensis,Intestinimonas,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003055,0.78713418051324,1.0,False,Pseudoflavonifractor_A,gallinarum,Flavonifractor,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003060,-0.0776388920114693,1.0,False,Lawsonibacter,sp902363045,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003063,0.376210997854446,1.0,False,Lawsonibacter,sp900766145,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003067,2.50942626549849,0.998499567529822,False,Flavonifractor,plautii,Flavonifractor,plautii
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003114,2.01313135401969,0.984574415828563,False,Negativibacillus,,Negativibacillus,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003120,-0.379134421253809,1.0,False,Ruminiclostridium_E,siraeum,[Eubacterium] siraeum group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003135,1.65555109006741,1.0,False,Veillonella,parvula_Q,Veillonella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003137,1.61845649003474,1.0,False,Veillonella,parvula_L,Veillonella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003140,2.05370112951497,0.98307337052212,False,Veillonella,atypica,Veillonella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003144,1.91590529549069,1.0,False,Veillonella,dispar,Veillonella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003154,0.534310171832511,1.0,False,Dialister,invisus,Dialister,invisus
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003170,2.75556760294729,0.887101710736278,False,Gemella,morbillorum,Gemella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003174,-0.230540957404762,1.0,False,Megasphaera,sp001546855,Megasphaera,massiliensis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003176,2.78727318223762,0.945112600291964,False,Megasphaera,micronuciformis,Megasphaera,micronuciformis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003194,-0.136204048085091,1.0,False,Hominicoprocola,sp900317525,UCG-002,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003198,0.961452113929316,1.0,False,Oscillibacter,segnis,UCG-003,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003201,-0.52695305214488,1.0,False,Oscillibacter,welbionis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003206,0.265114295924937,1.0,False,Oscillibacter,faecalis,Oscillibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003208,-1.06930325446529,1.0,False,Hominicoprocola,fusiformis,UCG-002,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003214,-1.81743980850021,1.0,False,Vescimonas,coprocola,UCG-002,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003226,0.92283483220834,1.0,False,CAG-170,,UCG-005,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003231,-1.55779223459495,0.995838845521825,False,JAZOXB01,sp040096185,UCG-005,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003247,2.43217181298002,0.954312162997256,False,Pseudoscillospira,sp020555605,Colidextribacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003255,0.496913325360829,1.0,False,Granulicatella,sp902479935,Granulicatella,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003269,0.230896878327121,1.0,False,Longibaculum,muris,Longibaculum,muris
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003303,-1.078480549373,1.0,False,Faecalibacillus,faecis,Erysipelotrichaceae UCG-003,bacterium
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003308,0.0354607962243416,1.0,False,Thomasclavelia,spiroformis,Thomasclavelia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003312,0.150913333534326,1.0,False,Holdemania,filiformis,Holdemania,filiformis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003319,1.94684946067713,0.966099921864291,False,Bulleidia,sp937910655,Solobacterium,moorei
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003322,0.599843719451403,1.0,False,Sarcina,sp029267215,Clostridium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003327,-1.01112959058425,1.0,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003328,-0.0772794905779722,1.0,False,CAG-1024,sp004554165,NK4A214 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003352,0.831639331211492,1.0,False,Phascolarctobacterium,faecium,Phascolarctobacterium,faecium
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003366,-0.664752130896891,1.0,False,Clostridium,saudiense,Clostridium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003380,1.00578395158048,0.99336219201503,False,Faecousia,sp900544945,UCG-005,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003384,2.2648945045555,0.989064943499083,False,Anaerococcus,vaginalis,Anaerococcus,vaginalis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003404,-0.725305195495432,1.0,False,Eubacterium_I,ramulus,Roseburia,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003414,-0.255896155812828,1.0,False,CAMUXE01,,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003417,-1.9431772612684,1.0,False,Lachnospira,sp900551945,Lachnospira,pectinoschiza
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003418,-1.50219035703953,1.0,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003419,-2.75101998266782,0.974204037019167,False,Lachnospira,eligens,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003421,0.0370781645903101,1.0,False,Lachnospira,sp003451515,[Eubacterium] eligens group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003424,-1.68948762803533,1.0,False,Cuneatibacter,,Lachnospira,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003429,-0.718256153912892,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003430,1.49337149054326,1.0,False,Anaerobutyricum,soehngenii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003432,2.24871830127338,0.939820179654709,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003434,-2.57470739892638,1.0,False,Anaerobutyricum,hallii,Anaerobutyricum,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003451,-2.02118803210274,0.994791849038175,False,Eubacterium_G,ventriosum,[Eubacterium] ventriosum group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003460,0.377935750391763,1.0,False,Parvimonas,micra,Parvimonas,micra
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003474,-3.46403736702891,0.999683907592961,False,Roseburia,,Roseburia,inulinivorans
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003483,-1.35868641273807,1.0,False,Roseburia,rectibacter,Roseburia,intestinalis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003486,-1.64669703111892,1.0,False,Roseburia,hominis,Roseburia,hominis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003497,-2.89419038362336,1.0,False,Roseburia,rectalis,Agathobacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003501,-0.694208187872445,1.0,False,Roseburia,sp001940165,Agathobacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003514,0.153974585414592,1.0,False,Schaedlerella,glycyrrhizinilytica_A,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003521,-1.7679023170228,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,faecis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003523,1.44222928321123,1.0,False,Mediterraneibacter,sp934309345,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003532,-0.38814487070294,1.0,False,Sellimonas,intestinalis,Sellimonas,intestinalis
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003536,0.762292298278024,1.0,False,Mediterraneibacter,,Mediterraneibacter,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003546,-1.10384727484005,1.0,False,Allocoprococcus,sp004560705,Coprococcus,comes
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003549,1.05347021580237,1.0,False,Faecalimonas,sp029983955,,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003555,-2.55901565953457,0.994177192395888,False,Anthropogastromicrobium,aceti,Lachnospiraceae ND3007 group,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003573,2.56715549460941,0.994996669612976,False,Fusobacterium,nucleatum_K,Fusobacterium,nucleatum
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003575,2.01172939698625,0.991242317105577,False,Fusobacterium,periodonticum_D,Fusobacterium,periodonticum
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003580,2.67544118040489,0.972519075116362,False,Fusobacterium,nucleatum_K,Fusobacterium,
+CD_adjusted_center,CD,DADA2,ALDEx2,DADA2_ASV_003584,0.425612986857602,1.0,False,Fusobacterium,animalis,Fusobacterium,nucleatum

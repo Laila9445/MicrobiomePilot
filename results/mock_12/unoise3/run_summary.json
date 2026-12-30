@@ -1,0 +1,27 @@
+{
+  "component": "Member 4 - VSEARCH UNOISE3",
+  "dataset": "mock_12",
+  "sample_count": 1,
+  "samples": [
+    "Extreme.1"
+  ],
+  "vsearch_version": "Rognes T, Flouri T, Nichols B, Quince C, Mahe F (2016)\nVSEARCH: a versatile open source tool for metagenomics\nPeerJ 4:e2584 doi: 10.7717/peerj.2584 https://doi.org/10.7717/peerj.2584\n\nCompiled with support for gzip-compressed files, and the library is loaded.\nzlib version 1.3.2, compile flags a9\nCompiled with support for bzip2-compressed files, and the library is loaded.",
+  "parameters": {
+    "maxee": 1.0,
+    "minsize": 8,
+    "unoise_alpha": 2.0,
+    "mapping_identity": 0.97,
+    "threads": 4
+  },
+  "filtered_read_count": 1320005,
+  "zotu_count_before_chimera_removal": 27,
+  "zotu_count_after_chimera_removal": 27,
+  "chimera_count": 0,
+  "outputs": {
+    "zotu_table": "results/mock_12/unoise3/zotu_table.tsv",
+    "zotu_sequences": "results/mock_12/unoise3/zotus_no_chimeras.fasta",
+    "zotu_sequences_clean_headers": "results/mock_12/unoise3/zotus_clean_headers.fasta",
+    "read_tracking": "results/mock_12/unoise3/read_tracking.csv",
+    "logs": "results/mock_12/unoise3/logs"
+  }
+}
