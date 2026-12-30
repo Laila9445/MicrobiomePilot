@@ -1,0 +1,120 @@
+{
+  "agent_name": "MicroBioPilot-16S Agent",
+  "version": "1.0.0",
+  "inspiration": "MicroBioAgent (Li et al., 2026, HKBU — bioRxiv 10.64898/2026.11.17.767465v1)",
+  "environment": {
+    "primary_python": "python3 (Python 3.11+)",
+    "r_runtime": "Rscript (R 4.3+)",
+    "windows_native_launcher": "scripts/run_stage1.ps1",
+    "privacy_policy": "All FASTQ reads and participant metadata stay strictly local; never uploaded to external LLMs."
+  },
+  "skills": [
+    {
+      "id": "input_guardrails",
+      "stage": 1,
+      "title": "Input Validation & Guardrails",
+      "script": "tests/test_input_guardrails.py",
+      "status": "READY",
+      "runtime_est_s": 2,
+      "compatibility": { "cohort_70": true, "pilot_24": true, "mock_12": true },
+      "auto_checks": ["duplicate_sample_ids", "repeated_subject_ids", "missing_fastq", "metadata_mismatch", "mock_disease_da_block"]
+    },
+    {
+      "id": "qc_routing",
+      "stage": 2,
+      "title": "QC Assessment & Decision Routing",
+      "script": "workflow/qc_manager.py",
+      "status": "READY",
+      "runtime_est_s": 15,
+      "statuses": ["PASS_UNCHANGED", "PROCESS_REQUIRED", "FAIL_QC", "REVIEW_REQUIRED"],
+      "auto_checks": ["pair_sync_strip_sra_suffix", "read_length_distribution", "n_base_count", "v4_overlap_ge20bp"]
+    },
+    {
+      "id": "dada2",
+      "stage": 3,
+      "title": "DADA2 ASV Denoising",
+      "script": "part_3/dada2/run_dada2.R",
+      "status": "READY",
+      "runtime_est_s": 240,
+      "input_constraint": "paired-end trimmed FASTQ",
+      "supports_checkpoints": true
+    },
+    {
+      "id": "mothur",
+      "stage": 3,
+      "title": "Mothur 97% OTU Clustering",
+      "script": "part_3/mothur/run_mothur.py",
+      "status": "READY",
+      "runtime_est_s": 180,
+      "auto_fixes": ["strip_sra_dot1_dot2_at_header", "normalize_trimmomatic_plus_header", "split_abund_cutoff_1_for_deep_single_sample"]
+    },
+    {
+      "id": "deblur",
+      "stage": 3,
+      "title": "Deblur ESV Denoising (230 bp)",
+      "script": "workflow/sequence_processing.py",
+      "status": "NOT_SUPPORTED_FRESH",
+      "cohort_70_cached": "EXISTING_VALID",
+      "note": "Legacy Python 3.8 CLI isolated from R 4.3 / Python 3.11 environment."
+    },
+    {
+      "id": "unoise3",
+      "stage": 3,
+      "title": "UNOISE3 ZOTU Denoising (vsearch)",
+      "script": "part_4/unoise3/run_unoise3.py",
+      "status": "READY",
+      "runtime_est_s": 145
+    },
+    {
+      "id": "silva_taxonomy",
+      "stage": 4,
+      "title": "SILVA v138.2 Taxonomy Assignment",
+      "script": "part_3/silva/run_silva.R",
+      "status": "READY",
+      "runtime_est_s": 120,
+      "supports_batching": true
+    },
+    {
+      "id": "gtdb_taxonomy",
+      "stage": 4,
+      "title": "GTDB r232 BLAST+ Taxonomy",
+      "script": "part_4/gtdb/classify_gtdb.py",
+      "status": "READY",
+      "runtime_est_s": 45
+    },
+    {
+      "id": "mock_calibration",
+      "stage": 5,
+      "title": "Mock-12 Ground-Truth Calibration",
+      "script": "scripts/score_mock12_taxonomy_accuracy.py",
+      "status": "READY",
+      "runtime_est_s": 12,
+      "constraint": "NO disease-group differential abundance allowed on Mock-12"
+    },
+    {
+      "id": "da_multiverse",
+      "stage": 6,
+      "title": "Differential Abundance Multiverse (48 Combos)",
+      "script": "workflow/differential_abundance.py",
+      "status": "READY",
+      "methods": ["ALDEx2", "ANCOM-BC2", "DESeq2", "LinDA", "MaAsLin2", "LEfSe"],
+      "critic_checks": ["ancombc2_sensitivity_filter", "deseq2_extreme_fc_gt10", "center_confounding_shift"]
+    },
+    {
+      "id": "synthesis_plots",
+      "stage": 7,
+      "title": "Synthesis Benchmarks & 17 Figures",
+      "script": "scripts/generate_comprehensive_benchmark_plots.py",
+      "status": "READY",
+      "runtime_est_s": 25
+    },
+    {
+      "id": "report_builder",
+      "stage": 8,
+      "title": "Final MD / HTML / PDF Report Builder",
+      "script": "scripts/build_final_pdf_report.py",
+      "status": "READY",
+      "runtime_est_s": 15
+    }
+  ]
+}
