@@ -1,0 +1,4 @@
+sample_id,subject_id,group,subtype,age_years,sex,center,forward_fastq_filename,reverse_fastq_filename,forward_path_or_URL,reverse_path_or_URL,read_layout,fastq_verified,metadata_match
+SAMPLE_001,SUBJ_001,Control,Control,34,F,CenterA,SAMPLE_001_R1.fastq.gz,SAMPLE_001_R2.fastq.gz,data/cohort/fastq/SAMPLE_001_R1.fastq.gz,data/cohort/fastq/SAMPLE_001_R2.fastq.gz,paired-end,Yes,Yes
+SAMPLE_002,SUBJ_002,IBD,Crohns,29,M,CenterB,SAMPLE_002_R1.fastq.gz,SAMPLE_002_R2.fastq.gz,data/cohort/fastq/SAMPLE_002_R1.fastq.gz,data/cohort/fastq/SAMPLE_002_R2.fastq.gz,paired-end,Yes,Yes
+SAMPLE_003,SUBJ_003,IBD,Ulcerative_colitis,41,F,CenterA,SAMPLE_003_R1.fastq.gz,SAMPLE_003_R2.fastq.gz,data/cohort/fastq/SAMPLE_003_R1.fastq.gz,data/cohort/fastq/SAMPLE_003_R2.fastq.gz,paired-end,Yes,Yes

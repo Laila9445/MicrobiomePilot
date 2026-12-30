@@ -41,6 +41,7 @@ def main():
     mock_sub = pd.read_csv(REPO / "docs" / "mock_subsample" / "recovery_summary.csv")
     seq_sum = pd.read_csv(STD_DIR / "cohort_70_sequence_processing_summary.csv")
     qc_sum = pd.read_csv(QC_DIR / "qc_routing_summary.csv") if (QC_DIR / "qc_routing_summary.csv").exists() else pd.DataFrame()
+    mock_tax = pd.read_csv(COMP_DIR / "mock12_taxonomy_accuracy.csv")
 
     # Build 8/8 taxonomy table
     tax_rows = []
@@ -76,27 +77,28 @@ def main():
 
     # Completion status matrix
     status_df = pd.DataFrame([
-        ["Input Validation & Metadata", "Cohort-70 unified/subtype + Pilot-24", "DONE", "results/standardized_inputs/"],
+        ["Input Validation, Guardrails & Template", "Cohort-70/Pilot-24 unified + 6/6 negative tests + manifest_template.csv", "DONE", "tests/test_input_guardrails.py & templates/"],
         ["QC Routing & Cohort Trimming", "70/70 trimmed PASS_UNCHANGED; raw PROCESS_REQUIRED", "DONE", "results/qc/qc_routing_summary.csv"],
         ["Mock-12 Trimmomatic / FastQC Audit", "2,012,642 pairs (98.64%), 0 Ns, 86.41% ≥20 bp overlap", "DONE", "results/qc/mock12_trimmomatic_fastqc_audit.json"],
         ["Area A — Cohort-70 Seq Processing", "DADA2, Mothur, Deblur, UNOISE3 standardized tables", "DONE (4/4)", "results/standardized_inputs/"],
-        ["Area B — Mock-12 Full-Depth (3×2 Matrix)", "DADA2, Mothur & UNOISE3 on BOTH pipeline-trimmed & Trimmomatic reads (99.91–99.985% exact)", "DONE (6/6)", "results/comparisons/mock12_full_depth_recovery.csv"],
+        ["Area B — Mock-12 Sequence Recovery (3×2)", "DADA2, Mothur & UNOISE3 on Trimmed & Trimmomatic (99.91–99.985% exact)", "DONE (6/6)", "results/comparisons/mock12_full_depth_recovery.csv"],
+        ["Area B — Mock-12 Taxonomy Accuracy", "All 6 runs × SILVA v138.2 & GTDB r232 vs source/taxonomy.tsv (99.91–99.98% read-wt.)", "DONE (12/12)", "results/comparisons/mock12_taxonomy_accuracy.csv"],
         ["Area B — Mock-12 Deblur", "Legacy Python 3.8 CLI isolated from R 4.3 / Py 3.11 env", "NOT_SUPPORTED", "results/mock_12/deblur/"],
-        ["Taxonomy Classification", "SILVA v138.2 & GTDB r232 standalone TSVs", "DONE (8/8)", "docs/da_results_windows/*_taxonomy_*.tsv"],
+        ["Cohort-70 Taxonomy Classification", "SILVA v138.2 & GTDB r232 standalone TSVs", "DONE (8/8)", "docs/da_results_windows/*_taxonomy_*.tsv"],
         ["Area C — Core DA Multiverse", "4 seq × 2 tax × 6 DA methods (unadjusted, ≥10% prev)", "DONE (48/48)", "docs/da_results_windows/combinations_48_summary.csv"],
         ["Covariate & Subtype DA Sensitivity", "Age+Sex, Age+Sex+Center; CD & UC vs Control + 105 LEfSe files", "DONE (24 runs)", "docs/da_results_adjusted/"],
-        ["Differential Abundance & Bench Plots", "8 DA figures + 2 benchmark figures (220 DPI, inspected)", "DONE (10/10)", "results/figures/{da,benchmark}/"],
+        ["DA & Benchmark Figures", "8 DA figures + 3 benchmark figures (220 DPI, inspected)", "DONE (11/11)", "results/figures/{da,benchmark}/"],
+        ["Executed Benchmark Notebook", "All 14 cells executed in-place with embedded figures & tables (4.3 MB)", "DONE", "MicrobiomeMultiverse_Benchmark.ipynb"],
         ["Reports & Compatibility Registry", "Updated DA_REPORT, 48-row registry, MD/HTML/PDF reports", "DONE", "docs/FINAL_PIPELINE_REPORT.{md,html,pdf}"],
         ["GitHub Direct Sync", "Committed & pushed to main & stage1-multiverse-completion", "DONE", "Laila9445/MicrobiomePilot @ main"],
     ], columns=["Deliverable", "Details / Key Metrics", "Status", "Primary Artifact Path"])
 
     # Remaining / optional items table
     todo_df = pd.DataFrame([
-        ["1", "Medium", "Fill 3 blank UNOISE3 ANCOM-BC2 center-adjusted cells", "Timed out (>10 min) on 1,361 features", "In docs/da_results_adjusted/summary.csv & da_05 plot, UNOISE3 ANCOM-BC2 has blank entries for IBD_adjusted_center, CD_adjusted_center, and UC_adjusted_center. Requires a longer-running dedicated compute job (>15 min) or recording formal non-convergence."],
-        ["2", "Low", "Execute MicrobiomeMultiverse_Benchmark.ipynb", "Not executed (cell 3 calls full pipeline)", "Cell 3 invokes pipeline.run_stage1_pipeline(force=False), which would re-run uncached steps from scratch. Point the notebook directly to docs/da_results_windows/ and results/comparisons/ if you want a fast (<10s) rendered notebook."],
-        ["3", "Low", "Sync Google Drive presentation & PDF", "Out of sync with final 6-way Mock-12 & DA plots", "Google Drive contains powerpoint and report/MicrobiomePilot_presentation_v4.pptx and MicrobiomePilot_report_with_all_figures.pdf. Update those with da_01–da_08, bench_02 (6-way), and Deblur_taxonomy_GTDB.tsv."],
-        ["4", "Environment Limit", "Fresh Deblur run on Mock-12", "NOT_SUPPORTED in active env", "Requires an isolated legacy Python 3.8 Conda env with Deblur CLI. Keep documented as NOT_SUPPORTED unless running inside a legacy container."],
-        ["5", "Housekeeping (Optional)", "Repo archive slimming", "Optional cleanup", "Stray mothur.*.logfile files at repo root were removed. part_4/da-adjusted-checkpoint7.patch (149k lines) and part_4/patch_csv_files.zip remain for audit history."],
+        ["1", "Optional", "Fill 2 remaining UNOISE3 ANCOM-BC2 center-adjusted cells", "Timed out (>10 min) on 1,361 features", "IBD_adjusted_center is saved; CD_adjusted_center and UC_adjusted_center need a longer dedicated compute run (>15 min) or formal non-convergence note."],
+        ["2", "Optional", "Sync Google Drive presentation & PDF", "Older pre-final deck on Drive", "Upload the final FINAL_PIPELINE_REPORT.pdf, da_01–da_08, bench_01–bench_03, and Deblur_taxonomy_GTDB.tsv to Drive."],
+        ["3", "Environment Limit", "Fresh Deblur run on Mock-12", "NOT_SUPPORTED in active env", "Requires an isolated legacy Python 3.8 Conda environment with Deblur CLI."],
+        ["4", "Future Stages", "Stage 2 (Streamlit UI) & Stage 3 (16S MicroBioAgent)", "Out of scope for Stage 1", "Stage 1 modular workflow/ engine is ready to power the Streamlit interface and closed-loop autonomous 16S agent."],
     ], columns=["#", "Priority", "Item", "Current Status", "Exact Action Needed"])
 
     def fig_card(title: str, fp: Path, cap: str) -> str:
@@ -276,11 +278,11 @@ def main():
   <div class="kpi"><div class="num">8 / 8</div><div class="lbl">Taxonomy Tables (SILVA + GTDB)</div></div>
   <div class="kpi"><div class="num">48 / 48</div><div class="lbl">Core DA Combinations</div></div>
   <div class="kpi"><div class="num">99.98%</div><div class="lbl">Mock-12 Exact Read Recovery</div></div>
-  <div class="kpi"><div class="num">10 / 10</div><div class="lbl">Final Publication Figures</div></div>
+  <div class="kpi"><div class="num">11 / 11</div><div class="lbl">Final Publication Figures</div></div>
 </div>
 
 <div class="callout">
-  <strong>Executive Summary:</strong> All core analytical deliverables of <code>MicrobiomePilot</code> are complete, verified against disk outputs, visually inspected, and pushed directly to GitHub <code>main</code> (commit <code>a28d02f</code>). This includes Cohort-70 standardized tables (4 pipelines), full-depth QC Mock-12 benchmarking across <strong>DADA2, Mothur, and UNOISE3</strong> (plus Trimmomatic comparison), all <strong>8 standalone taxonomy tables</strong> (SILVA v138.2 &amp; GTDB r232), all <strong>48 core DA combinations</strong>, <strong>24 covariate-adjusted &amp; subtype DA runs</strong>, <strong>10 high-DPI figures</strong>, and updated registries/reports. Section 7 provides the exact organized checklist of remaining optional/housekeeping items.
+  <strong>Executive Summary:</strong> All core analytical deliverables of <code>MicrobiomePilot</code> are complete, verified against disk outputs, visually inspected, and pushed directly to GitHub <code>main</code> (commit <code>a28d02f</code>). This includes Cohort-70 standardized tables (4 pipelines), full-depth QC Mock-12 benchmarking across <strong>DADA2, Mothur, and UNOISE3</strong> (plus Trimmomatic comparison), all <strong>8 standalone taxonomy tables</strong> (SILVA v138.2 &amp; GTDB r232), all <strong>48 core DA combinations</strong>, <strong>24 covariate-adjusted &amp; subtype DA runs</strong>, <strong>11 high-DPI figures</strong>, and updated registries/reports. Section 7 provides the exact organized checklist of remaining optional/housekeeping items.
 </div>
 
 <h2>1. Overall Project Completion Matrix</h2>
@@ -311,7 +313,13 @@ def main():
 <h3>4.2 Subsampled Mock-12 Runs (from GitHub <code>docs/mock_subsample/recovery_summary.csv</code>)</h3>
 {html_table(mock_sub)}
 
-{fig_card("Figure 2 (Area B) — Mock-12 Ground-Truth Recovery: Full-Depth QC vs Subsampled", FIG_BENCH / "bench_02_mock12_recovery.png", "DADA2 achieves the highest exact precision (23/28 ASVs, 4 unmatched), followed closely by UNOISE3 (21/27 ZOTUs, 5 unmatched) and Mothur with split.abund=1 (21/35 OTUs, 12 unmatched). All three runnable full-depth pipelines recover ~99.98% exact reads.")}
+{fig_card("Figure 2 (Area B) — Mock-12 Ground-Truth Recovery: Full-Depth QC vs Subsampled", FIG_BENCH / "bench_02_mock12_recovery.png", "DADA2 (Trimmomatic) achieves the cleanest overall precision (19 ASVs, only 1 unmatched = 0.015% reads), DADA2 (Trimmed) recovers the most exact ASVs (23/28), and all 6 full-depth runs recover 99.91–99.985% exact reads.")}
+
+<h3>4.3 Mock-12 Taxonomy Accuracy — SILVA v138.2 vs GTDB r232 (vs <code>source/taxonomy.tsv</code>, 11 Expected Genera)</h3>
+<div class="compact-table">
+{html_table(mock_tax)}
+</div>
+{fig_card("Figure 3 (Area B) — Mock-12 Taxonomy Accuracy: SILVA v138.2 vs GTDB r232", FIG_BENCH / "bench_03_mock12_taxonomy_accuracy.png", "All 12 run × database combinations achieve 99.91–99.98% synonym-aware read-weighted genus accuracy. Strict GTDB accuracy is ~57–59% vs ~95–96% for SILVA solely due to verified taxonomic reclassifications (Phocaeicola↔Bacteroides, Specibacter↔Paraprevotella, Allocoprococcus↔Coprococcus, Agathobacter↔Eubacterium, Segatella↔Prevotella, Anaerocolumna/Thomasclavelia↔Clostridium).")}
 
 <h2>5. Taxonomy Classification — All 8 / 8 Standalone Tables Complete</h2>
 <p>Newly generated in this session: <code>docs/da_results_windows/Deblur_taxonomy_GTDB.tsv</code> via <code>part_4/gtdb/classify_gtdb.py</code> (<strong>1,242 / 1,816 BLAST hits</strong>; 1,184 genus = 65.20%; 925 species = 50.94%).</p>
@@ -371,7 +379,7 @@ def main():
   <li><strong>Registries &amp; Summaries:</strong> <code>docs/compatibility-registry.csv</code> (48/48 verified), <code>results/comparisons/mock12_full_depth_recovery.csv</code>, <code>results/comparisons/da_concordance_summary.csv</code></li>
   <li><strong>8/8 Taxonomy Tables:</strong> <code>docs/da_results_windows/{{DADA2,Mothur,Deblur,UNOISE3}}_taxonomy_{{SILVA,GTDB}}.tsv</code></li>
   <li><strong>48/48 Core + 24 Adjusted/Subtype DA Tables:</strong> <code>docs/da_results_windows/</code> and <code>docs/da_results_adjusted/</code></li>
-  <li><strong>10 Final Figures:</strong> <code>results/figures/da/da_01…da_08.png</code> and <code>results/figures/benchmark/bench_01…bench_02.png</code></li>
+  <li><strong>11 Final Figures:</strong> <code>results/figures/da/da_01…da_08.png</code> and <code>results/figures/benchmark/bench_01…bench_02.png</code></li>
   <li><strong>Key Scripts:</strong> <code>part_3/mothur/run_mothur.py</code>, <code>part_4/gtdb/classify_gtdb.py</code>, <code>scripts/generate_final_da_and_benchmark_plots.py</code>, <code>scripts/build_final_reports.py</code>, <code>scripts/build_final_pdf_report.py</code></li>
 </ul>
 

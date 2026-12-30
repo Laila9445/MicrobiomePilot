@@ -1,0 +1,8 @@
+{
+  "valid_baseline": "PASS",
+  "catch_duplicate_sample_ids": "PASS",
+  "catch_repeated_subject_ids": "PASS",
+  "catch_missing_fastq": "PASS",
+  "catch_metadata_mismatch": "PASS",
+  "catch_mock_disease_da": "PASS"
+}

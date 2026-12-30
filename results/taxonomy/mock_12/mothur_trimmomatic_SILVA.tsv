@@ -1,0 +1,62 @@
+feature_id	Kingdom	Phylum	Class	Order	Family	Genus	Species
+Otu01	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu02	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	vulgatus
+Otu03	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu04	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	Parabacteroides	distasonis
+Otu05	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Anaerocolumna	xylanovorans
+Otu06	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Tannerellaceae	Parabacteroides	merdae
+Otu07	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	uniformis
+Otu08	Bacteria	Bacillota	Bacilli	Erysipelotrichales	Erysipelatoclostridiaceae	Thomasclavelia	
+Otu09	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Coprococcus	comes
+Otu10	Bacteria	Bacillota	Clostridia	Clostridiales	Clostridiaceae	Clostridium	
+Otu11	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	inulinivorans
+Otu12	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu13	Bacteria	Bacillota	Bacilli	Lactobacillales	Enterococcaceae	Enterococcus	
+Otu14	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu15	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu16	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	intestinalis
+Otu17	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	massiliensis
+Otu18	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Anaerostipes	caccae
+Otu19	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu20	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	Paraprevotella	clara
+Otu21	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu22	Bacteria	Cyanobacteriota	Cyanobacteriia	Chloroplast			
+Otu23	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu24	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu25	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	
+Otu26	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu27	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	
+Otu28	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	eggerthii
+Otu29	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Anaeromicropila	
+Otu30	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	[Ruminococcus] gnavus group	
+Otu31	Bacteria	Pseudomonadota	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae		
+Otu32	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Howardella	ureilytica
+Otu33	Bacteria	Bacillota	Clostridia	Oscillospirales	Oscillospiraceae	Oscillibacter	
+Otu34	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu35	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu36	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu37	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae UCG-010	
+Otu38	Bacteria	Bacillota	Clostridia	Oscillospirales	Oscillospiraceae	Colidextribacter	
+Otu39	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Barnesiellaceae	Barnesiella	intestinihominis
+Otu40	Bacteria	Bacillota	Bacilli	Lactobacillales	Lactobacillaceae	Lactobacillus	
+Otu41	Bacteria	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	Streptococcus	
+Otu42	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	
+Otu43	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Blautia	
+Otu44	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	Hoylesella	
+Otu45	Bacteria	Bacillota	Clostridia	Oscillospirales	Ruminococcaceae	Acutalibacter	
+Otu46	Bacteria	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Mitochondria		
+Otu47	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Prevotellaceae	Segatella	
+Otu48	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu49	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Bacteroides	
+Otu50	Bacteria	Bacteroidota	Bacteroidia	Bacteroidales	Muribaculaceae		
+Otu51	Bacteria	Bacillota	Clostridia	Clostridia vadinBB60 group			
+Otu52	Bacteria	Bacillota	Clostridia	Oscillospirales	Ruminococcaceae	[Clostridium] methylpentosum group	
+Otu53	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Lachnospiraceae NK4A136 group	
+Otu54	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Roseburia	
+Otu55	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae		
+Otu56	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	Blautia	
+Otu57	Bacteria	Bacillota	Clostridia	Lachnospirales	Lachnospiraceae	GCA-900066575	
+Otu58	Bacteria	Bacillota	Bacilli	Erysipelotrichales	Erysipelotrichaceae	[Clostridium] innocuum group	
+Otu59	Bacteria	Bacillota	Bacilli	Erysipelotrichales	Erysipelotrichaceae	Turicibacter	
+Otu60	Bacteria	Bacillota	Clostridia	Oscillospirales	Oscillospiraceae	Flavonifractor	plautii
+Otu61	Bacteria	Bacillota	Clostridia	Oscillospirales	Oscillospiraceae	UCG-005	
