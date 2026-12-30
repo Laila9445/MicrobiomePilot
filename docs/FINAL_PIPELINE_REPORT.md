@@ -2,7 +2,7 @@
 
 **Repository:** `Laila9445/MicrobiomePilot`  
 **Cohort:** 70 IBD/Control samples (Pooled IBD = 50 [CD + UC], Control = 20) + Mock-12 (`Extreme.1`) ground-truth community  
-**Status:** All 8 Cohort-70 taxonomy tables, 12/12 Mock-12 taxonomy evaluations, 6/6 full-depth Mock-12 sequence recovery runs, 6/6 guardrail tests, all 48 core DA combinations, adjusted/subtype sensitivity runs, executed notebook, and all 11 final figures are complete and verified.
+**Status:** All 8 Cohort-70 taxonomy tables, 12/12 Mock-12 taxonomy evaluations, 6/6 full-depth Mock-12 sequence recovery runs, 6/6 guardrail tests, all 48 core DA combinations, adjusted/subtype sensitivity runs, executed notebook, and all 17 final figures are complete and verified.
 
 ---
 
@@ -139,7 +139,7 @@
 | UNOISE3 | GTDB | MaAsLin2 | 559 | 0 | 0 | 0 |
 | UNOISE3 | GTDB | LEfSe | — | 19 | 8 | 11 |
 
-## 7. Figures & Visual Diagnostics (11 / 11)
+## 7. Figures & Visual Diagnostics (17 / 17)
 ### Area A — Cohort-70 Sequence Processing Overview
 ![Area A — Cohort-70 Sequence Processing Overview](../results/figures/benchmark/bench_01_seq_processing_overview.png)
 *Total features, read retention %, and features passing the 10% prevalence filter across DADA2, Mothur, Deblur, and UNOISE3.*
@@ -151,6 +151,30 @@
 ### Area B — Mock-12 Taxonomy Accuracy (SILVA v138.2 vs GTDB r232)
 ![Area B — Mock-12 Taxonomy Accuracy (SILVA v138.2 vs GTDB r232)](../results/figures/benchmark/bench_03_mock12_taxonomy_accuracy.png)
 *All 12 run × database combinations achieve 99.91–99.98% synonym-aware read-weighted genus accuracy against source/taxonomy.tsv.*
+
+### Synthesis — Cohort-70 CLR-PCA (Subtype vs Study Center)
+![Synthesis — Cohort-70 CLR-PCA (Subtype vs Study Center)](../results/figures/benchmark/bench_04_pca_cohort70_all_pipelines.png)
+*CLR-PCA across all 4 pipelines colored by disease subtype vs study center with PERMANOVA R² and p-values (center explains 1.49×–1.65× more variance than subtype).*
+
+### Synthesis — Mock-12 Genus Confusion Matrices & Detection Heatmap
+![Synthesis — Mock-12 Genus Confusion Matrices & Detection Heatmap](../results/figures/benchmark/bench_05_mock12_confusion_matrices.png)
+*2×2 genus-level TP/FP/FN/TN confusion matrices (SILVA v138.2) plus per-genus recovery across all 12 pipeline × trim × taxonomy combinations.*
+
+### Synthesis — Cohort-70 Top 25 Genera Heatmap
+![Synthesis — Cohort-70 Top 25 Genera Heatmap](../results/figures/benchmark/bench_06_top25_genera_heatmap.png)
+*Ward-clustered row Z-score heatmap of the top 25 genera (DADA2 + SILVA v138.2) annotated by disease subtype and study center.*
+
+### Synthesis — Alpha Diversity Across All 4 Pipelines
+![Synthesis — Alpha Diversity Across All 4 Pipelines](../results/figures/benchmark/bench_07_alpha_diversity.png)
+*Observed features, Shannon, and Simpson diversity comparing Control, Crohn's, and UC across DADA2, Mothur, Deblur, and UNOISE3.*
+
+### Synthesis — Beta-Diversity (Bray-Curtis) Concordance
+![Synthesis — Beta-Diversity (Bray-Curtis) Concordance](../results/figures/benchmark/bench_08_beta_diversity_concordance.png)
+*Mantel-style Pearson r correlation across all 2,415 sample pairs (DADA2 vs Deblur r=0.984, Deblur vs UNOISE3 r=0.968, DADA2 vs UNOISE3 r=0.938).*
+
+### Synthesis — Master Benchmarking Scorecard
+![Synthesis — Master Benchmarking Scorecard](../results/figures/benchmark/bench_09_master_benchmark_scorecard.png)
+*Normalized summary scorecard comparing DADA2, Mothur, Deblur, and UNOISE3 across 9 quantitative Cohort-70, Mock-12, and DA criteria.*
 
 ### DA-1 — All 48 Combinations Heatmap
 ![DA-1 — All 48 Combinations Heatmap](../results/figures/da/da_01_48combo_heatmap.png)

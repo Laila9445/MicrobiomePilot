@@ -165,6 +165,12 @@ def build_final_report():
         ("Area A — Cohort-70 Sequence Processing Overview", FIG_BENCH / "bench_01_seq_processing_overview.png", "Total features, read retention %, and features passing the 10% prevalence filter across DADA2, Mothur, Deblur, and UNOISE3."),
         ("Area B — Mock-12 (Extreme.1) Sequence Recovery (3×2 Matrix)", FIG_BENCH / "bench_02_mock12_recovery.png", "Full-depth (DADA2, Mothur, UNOISE3 × Pipeline-Trimmed & Trimmomatic) and subsampled recovery against expected Mock-12 sequences."),
         ("Area B — Mock-12 Taxonomy Accuracy (SILVA v138.2 vs GTDB r232)", FIG_BENCH / "bench_03_mock12_taxonomy_accuracy.png", "All 12 run × database combinations achieve 99.91–99.98% synonym-aware read-weighted genus accuracy against source/taxonomy.tsv."),
+        ("Synthesis — Cohort-70 CLR-PCA (Subtype vs Study Center)", FIG_BENCH / "bench_04_pca_cohort70_all_pipelines.png", "CLR-PCA across all 4 pipelines colored by disease subtype vs study center with PERMANOVA R² and p-values (center explains 1.49×–1.65× more variance than subtype)."),
+        ("Synthesis — Mock-12 Genus Confusion Matrices & Detection Heatmap", FIG_BENCH / "bench_05_mock12_confusion_matrices.png", "2×2 genus-level TP/FP/FN/TN confusion matrices (SILVA v138.2) plus per-genus recovery across all 12 pipeline × trim × taxonomy combinations."),
+        ("Synthesis — Cohort-70 Top 25 Genera Heatmap", FIG_BENCH / "bench_06_top25_genera_heatmap.png", "Ward-clustered row Z-score heatmap of the top 25 genera (DADA2 + SILVA v138.2) annotated by disease subtype and study center."),
+        ("Synthesis — Alpha Diversity Across All 4 Pipelines", FIG_BENCH / "bench_07_alpha_diversity.png", "Observed features, Shannon, and Simpson diversity comparing Control, Crohn's, and UC across DADA2, Mothur, Deblur, and UNOISE3."),
+        ("Synthesis — Beta-Diversity (Bray-Curtis) Concordance", FIG_BENCH / "bench_08_beta_diversity_concordance.png", "Mantel-style Pearson r correlation across all 2,415 sample pairs (DADA2 vs Deblur r=0.984, Deblur vs UNOISE3 r=0.968, DADA2 vs UNOISE3 r=0.938)."),
+        ("Synthesis — Master Benchmarking Scorecard", FIG_BENCH / "bench_09_master_benchmark_scorecard.png", "Normalized summary scorecard comparing DADA2, Mothur, Deblur, and UNOISE3 across 9 quantitative Cohort-70, Mock-12, and DA criteria."),
         ("DA-1 — All 48 Combinations Heatmap", FIG_DA / "da_01_48combo_heatmap.png", "Significant features/clades across 4 sequence processors × 2 taxonomies × 6 DA methods, plus ANCOM-BC2 raw vs sensitivity-filtered counts."),
         ("DA-2 — Multi-Pipeline Volcano Grid", FIG_DA / "da_02_volcano_grid.png", "Effect size vs −log10(q) for all 4 sequence processors × 5 q-value DA methods."),
         ("DA-3 — LEfSe LDA Biomarkers (SILVA & GTDB)", FIG_DA / "da_03_lefse_lda_silva_gtdb.png", "Top 12 exploratory clades per sequence processor and taxonomy database enriched in IBD vs Control."),
@@ -180,7 +186,7 @@ def build_final_report():
         "",
         "**Repository:** `Laila9445/MicrobiomePilot`  ",
         "**Cohort:** 70 IBD/Control samples (Pooled IBD = 50 [CD + UC], Control = 20) + Mock-12 (`Extreme.1`) ground-truth community  ",
-        "**Status:** All 8 Cohort-70 taxonomy tables, 12/12 Mock-12 taxonomy evaluations, 6/6 full-depth Mock-12 sequence recovery runs, 6/6 guardrail tests, all 48 core DA combinations, adjusted/subtype sensitivity runs, executed notebook, and all 11 final figures are complete and verified.",
+        "**Status:** All 8 Cohort-70 taxonomy tables, 12/12 Mock-12 taxonomy evaluations, 6/6 full-depth Mock-12 sequence recovery runs, 6/6 guardrail tests, all 48 core DA combinations, adjusted/subtype sensitivity runs, executed notebook, and all 17 final figures are complete and verified.",
         "",
         "---",
         "",
@@ -217,7 +223,7 @@ def build_final_report():
         "## 6. Area C — Differential Abundance (48 / 48 Complete)",
         md_table(c48[["sequence_method", "taxonomy", "da_method", "tested", "significant", "higher_in_IBD", "higher_in_Control"]]),
         "",
-        "## 7. Figures & Visual Diagnostics (11 / 11)",
+        "## 7. Figures & Visual Diagnostics (17 / 17)",
     ]
 
     for title, fp, cap in figures:

@@ -278,11 +278,11 @@ def main():
   <div class="kpi"><div class="num">8 / 8</div><div class="lbl">Taxonomy Tables (SILVA + GTDB)</div></div>
   <div class="kpi"><div class="num">48 / 48</div><div class="lbl">Core DA Combinations</div></div>
   <div class="kpi"><div class="num">99.98%</div><div class="lbl">Mock-12 Exact Read Recovery</div></div>
-  <div class="kpi"><div class="num">11 / 11</div><div class="lbl">Final Publication Figures</div></div>
+  <div class="kpi"><div class="num">17 / 17</div><div class="lbl">Final Publication Figures</div></div>
 </div>
 
 <div class="callout">
-  <strong>Executive Summary:</strong> All core analytical deliverables of <code>MicrobiomePilot</code> are complete, verified against disk outputs, visually inspected, and pushed directly to GitHub <code>main</code> (commit <code>a28d02f</code>). This includes Cohort-70 standardized tables (4 pipelines), full-depth QC Mock-12 benchmarking across <strong>DADA2, Mothur, and UNOISE3</strong> (plus Trimmomatic comparison), all <strong>8 standalone taxonomy tables</strong> (SILVA v138.2 &amp; GTDB r232), all <strong>48 core DA combinations</strong>, <strong>24 covariate-adjusted &amp; subtype DA runs</strong>, <strong>11 high-DPI figures</strong>, and updated registries/reports. Section 7 provides the exact organized checklist of remaining optional/housekeeping items.
+  <strong>Executive Summary:</strong> All core analytical deliverables of <code>MicrobiomePilot</code> are complete, verified against disk outputs, visually inspected, and pushed directly to GitHub <code>main</code> (commit <code>a28d02f</code>). This includes Cohort-70 standardized tables (4 pipelines), full-depth QC Mock-12 benchmarking across <strong>DADA2, Mothur, and UNOISE3</strong> (plus Trimmomatic comparison), all <strong>8 standalone taxonomy tables</strong> (SILVA v138.2 &amp; GTDB r232), all <strong>48 core DA combinations</strong>, <strong>24 covariate-adjusted &amp; subtype DA runs</strong>, <strong>17 high-DPI figures</strong>, and updated registries/reports. Section 7 provides the exact organized checklist of remaining optional/housekeeping items.
 </div>
 
 <h2>1. Overall Project Completion Matrix</h2>
@@ -359,6 +359,24 @@ def main():
 
 <div class="page-break"></div>
 
+<div class="page-break"></div>
+
+<h2>6B. Comprehensive Synthesis Plots (PCA, Confusion Matrix, Heatmaps, Diversity &amp; Scorecard)</h2>
+{fig_card("Figure 12 — Cohort-70 CLR-PCA Across All 4 Pipelines (Disease Subtype vs Study Center)", FIG_BENCH / "bench_04_pca_cohort70_all_pipelines.png", "Study center explains 1.49×–1.65× more variance than disease subtype across every pipeline (PERMANOVA Center R² = 0.061–0.069, p = 0.005 vs Subtype R² = 0.039–0.042).")}
+{fig_card("Figure 13 — Mock-12 Genus Confusion Matrices &amp; 11-Genus Detection Heatmap", FIG_BENCH / "bench_05_mock12_confusion_matrices.png", "2×2 TP/FP/FN/TN confusion matrices (SILVA v138.2) and complete synonym-aware detection matrix across all 12 pipeline × trim × taxonomy combinations.")}
+
+<div class="page-break"></div>
+
+{fig_card("Figure 14 — Cohort-70 Top 25 Genera Relative Abundance Heatmap (DADA2 + SILVA v138.2)", FIG_BENCH / "bench_06_top25_genera_heatmap.png", "Ward-clustered row Z-score abundance across all 70 samples annotated by Disease Subtype (Control / CD / UC) and Study Center.")}
+{fig_card("Figure 15 — Alpha Diversity Across All 4 Sequence Processors", FIG_BENCH / "bench_07_alpha_diversity.png", "Observed richness, Shannon entropy, and Simpson index comparing Control, Crohn's, and UC with Kruskal-Wallis p-values.")}
+
+<div class="page-break"></div>
+
+{fig_card("Figure 16 — Beta-Diversity (Bray-Curtis) Concordance Across All 4 Pipelines", FIG_BENCH / "bench_08_beta_diversity_concordance.png", "Pairwise Mantel-style Pearson r across 2,415 sample pairs: DADA2–Deblur r=0.984, Deblur–UNOISE3 r=0.968, DADA2–UNOISE3 r=0.938, DADA2–Mothur r=0.877.")}
+{fig_card("Figure 17 — Master Benchmarking Summary Scorecard", FIG_BENCH / "bench_09_master_benchmark_scorecard.png", "Single-glance normalized scorecard comparing DADA2, Mothur, Deblur, and UNOISE3 across 9 quantitative Cohort-70, Mock-12, and DA metrics.")}
+
+<div class="page-break"></div>
+
 <h2>7. What Still Needs to Be Finished (Exact Organized Checklist)</h2>
 <div class="callout warn">
   <strong>Note:</strong> None of the items below block the core Cohort-70, Mock-12, 8/8 Taxonomy, or 48/48 Differential Abundance results. They are remaining optional/refinement/housekeeping tasks for full polish.
@@ -379,7 +397,7 @@ def main():
   <li><strong>Registries &amp; Summaries:</strong> <code>docs/compatibility-registry.csv</code> (48/48 verified), <code>results/comparisons/mock12_full_depth_recovery.csv</code>, <code>results/comparisons/da_concordance_summary.csv</code></li>
   <li><strong>8/8 Taxonomy Tables:</strong> <code>docs/da_results_windows/{{DADA2,Mothur,Deblur,UNOISE3}}_taxonomy_{{SILVA,GTDB}}.tsv</code></li>
   <li><strong>48/48 Core + 24 Adjusted/Subtype DA Tables:</strong> <code>docs/da_results_windows/</code> and <code>docs/da_results_adjusted/</code></li>
-  <li><strong>11 Final Figures:</strong> <code>results/figures/da/da_01…da_08.png</code> and <code>results/figures/benchmark/bench_01…bench_02.png</code></li>
+  <li><strong>17 Final Figures:</strong> <code>results/figures/da/da_01…da_08.png</code> and <code>results/figures/benchmark/bench_01…bench_02.png</code></li>
   <li><strong>Key Scripts:</strong> <code>part_3/mothur/run_mothur.py</code>, <code>part_4/gtdb/classify_gtdb.py</code>, <code>scripts/generate_final_da_and_benchmark_plots.py</code>, <code>scripts/build_final_reports.py</code>, <code>scripts/build_final_pdf_report.py</code></li>
 </ul>
 

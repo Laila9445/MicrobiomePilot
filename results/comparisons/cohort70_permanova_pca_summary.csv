@@ -1,0 +1,5 @@
+pipeline,features_ge10pct,pc1_var_pct,pc2_var_pct,permanova_r2_subtype,permanova_p_subtype,permanova_r2_center,permanova_p_center,center_to_subtype_ratio
+DADA2,266,11.6,5.8,0.039,0.03,0.061,0.005,1.57
+Mothur,362,14.2,6.7,0.042,0.015,0.063,0.005,1.49
+Deblur,321,11.9,5.8,0.04,0.03,0.062,0.005,1.57
+UNOISE3,607,11.8,7.3,0.042,0.015,0.069,0.005,1.65
