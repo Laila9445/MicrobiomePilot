@@ -132,32 +132,36 @@ All 8 verified in `docs/da_results_windows/`:
 
 ## 3. What Still Needs to Be Finished (Exact Remaining Items)
 
-There are **zero blocking Stage 1 failures**. The remaining items are categorized below:
+There are **zero blocking Stage 1 failures**. The following items were **completed in the latest pass** after the initial audit:
+- ✅ **Merged `UNOISE3` `ANCOM-BC2` `IBD_adjusted_center`** into `docs/da_results_adjusted/summary.csv` (`tested=425`, `raw_sig=14`, **`robust_sig=2`**: *Agathobacter/Roseburia* `Zotu_1272`, `lfc=-1.831`, `q=0.0129`; *Blautia / Blautia_A acetigignens* `Zotu_251`, `lfc=-4.790`, `q=0.0309`) and regenerated `da_05` & `da_08`.
+- ✅ **Synced `FINAL_PIPELINE_REPORT.md` & `.html`** with `FINAL_PIPELINE_REPORT.pdf` (all 11 figures incl. `bench_03`, 12/12 Mock-12 taxonomy accuracy, 6/6 guardrail tests).
+- ✅ **Added Windows PowerShell launcher** (`scripts/run_stage1.ps1`) and **standardized 8-item I/O contracts** (`docs/SCRIPT_IO_CONTRACTS.md`).
+
+Remaining non-blocking items:
 
 ### A. Minor Optional Stage 1 Gaps (Non-Blocking)
 | # | Item | Current Status | Action Needed (If Wanted) |
 |---|---|---|---|
-| 1 | **2 `UNOISE3` `ANCOM-BC2` center-adjusted subtype cells** (`CD_adjusted_center`, `UC_adjusted_center`) | Timed out (>10 min) on 1,361 features (`IBD_adjusted_center` is completed & saved) | Run on a longer dedicated compute job (>15–20 min each) or record formal timeout/non-convergence in `docs/da_results_adjusted/summary.csv` |
-| 2 | **Actual `unfiltered_176` / `unfiltered_178` raw datasets** | Not stored locally in this VM/Drive; synthetic negative tests (`6/6 PASS`) cover all their failure modes | If you later upload those two raw manifests, pass them directly to `tests/test_input_guardrails.py` |
-| 3 | **Minor doc sync (`FINAL_PIPELINE_REPORT.{md,html}`)** | `FINAL_PIPELINE_REPORT.pdf` (13 pages) includes `bench_03` + Mock-12 taxonomy + 6/6 guardrails; `.md`/`.html` reflect `91b467a` | Quick regeneration if you also want `.md`/`.html` to include `bench_03` |
-| 4 | **Formal 8-row I/O doc blocks & `.ps1` launchers** | Cross-platform `.py`/`.R` scripts work; Windows DA outputs were already produced by teammates | Optional polish: add `.ps1` launcher scripts and standardized header docstrings to every script; re-verify latest patched `run_mothur.py` on native Windows |
+| 1 | **2 `UNOISE3` `ANCOM-BC2` center-adjusted subtype cells** (`CD_adjusted_center`, `UC_adjusted_center`) | Timed out (>10 min) on 1,361 features (`IBD_adjusted_center` is **DONE & merged**) | Run on a longer dedicated compute job (>15–20 min each) or record formal timeout/non-convergence in `docs/da_results_adjusted/summary.csv` |
+| 2 | **Actual `unfiltered_176` / `unfiltered_178` raw datasets** | Not stored locally in this VM/Drive; synthetic negative tests (`6/6 PASS`) cover all their failure modes | If later uploaded, pass those two raw manifests directly to `tests/test_input_guardrails.py` |
+| 3 | **Native Windows runtime re-check** | Cross-platform `.py`/`.R` scripts + `scripts/run_stage1.ps1` + `docs/SCRIPT_IO_CONTRACTS.md` provided | Optional: execute `.\scripts\run_stage1.ps1` once on a native Windows host |
 
 ### B. Environment Limitation (Expected & Documented)
 | # | Item | Status | Reason |
 |---|---|---|---|
-| 5 | **Fresh `Deblur` run on Mock-12** | **`NOT_SUPPORTED`** | Legacy Python 3.8 Deblur CLI is isolated from the active R 4.3 / Python 3.11 environment. Cohort-70 Deblur uses the validated existing table. |
+| 4 | **Fresh `Deblur` run on Mock-12** | **`NOT_SUPPORTED`** | Legacy Python 3.8 Deblur CLI is isolated from the active R 4.3 / Python 3.11 environment. Cohort-70 Deblur uses the validated existing table. |
 
 ### C. External Sync & Housekeeping (Optional)
 | # | Item | Status | Action |
 |---|---|---|---|
-| 6 | **Google Drive presentation & PDF folder** | Out of sync (`powerpoint and report/`) | Upload the final `FINAL_PIPELINE_REPORT.pdf` (`81acbdd`), `da_01`–`da_08`, `bench_01`–`bench_03`, and `Deblur_taxonomy_GTDB.tsv` |
-| 7 | **GitHub repo archive slimming** | Optional | `part_4/da-adjusted-checkpoint7.patch` (149k lines) and `part_4/patch_csv_files.zip` are already extracted into `docs/`; keep for provenance or prune to shrink clone size |
+| 5 | **Google Drive presentation & PDF folder** | Out of sync (`powerpoint and report/`) | Upload the final `FINAL_PIPELINE_REPORT.pdf`, `da_01`–`da_08`, `bench_01`–`bench_03`, and `Deblur_taxonomy_GTDB.tsv` |
+| 6 | **GitHub repo archive slimming** | Optional | `part_4/da-adjusted-checkpoint7.patch` (149k lines) and `part_4/patch_csv_files.zip` are already extracted into `docs/`; keep for provenance or prune to shrink clone size |
 
 ### D. Future Project Stages (Out of Scope for Stage 1)
 | # | Stage | Status | Next Step |
 |---|---|---|---|
-| 8 | **Stage 2 — Streamlit Application** | Not started | Connect a Streamlit UI directly to `workflow/*.py` for user dataset upload, interactive method selection, and live plots |
-| 9 | **Stage 3 — 16S *MicroBioAgent*-style AI Agent** | Not started | Add an LLM orchestrator + skill registry + async job queue + closed-loop QC/confounding/sparsity critics on top of the Stage 1 engine (see Section 4) |
+| 7 | **Stage 2 — Streamlit Application** | Not started | Connect a Streamlit UI directly to `workflow/*.py` for user dataset upload, interactive method selection, and live plots |
+| 8 | **Stage 3 — 16S *MicroBioAgent*-style AI Agent** | Not started | Add an LLM orchestrator + skill registry + async job queue + closed-loop QC/confounding/sparsity critics on top of the Stage 1 engine (see Section 4) |
 
 ---
 

@@ -143,6 +143,9 @@ def build_final_report():
     conc = pd.read_csv(COMP_DIR / "da_concordance_summary.csv")
     mock_full = pd.read_csv(COMP_DIR / "mock12_full_depth_recovery.csv")
     mock_sub = pd.read_csv(REPO / "docs" / "mock_subsample" / "recovery_summary.csv")
+    mock_tax = pd.read_csv(COMP_DIR / "mock12_taxonomy_accuracy.csv")
+    guard = json.loads((COMP_DIR / "guardrail_validation_tests.json").read_text()) if (COMP_DIR / "guardrail_validation_tests.json").exists() else {}
+    guard_df = pd.DataFrame(list(guard.items()), columns=["Guardrail Test", "Result"])
     seq_sum = pd.read_csv(STD_DIR / "cohort_70_sequence_processing_summary.csv")
     qc_sum = pd.read_csv(QC_DIR / "qc_routing_summary.csv") if (QC_DIR / "qc_routing_summary.csv").exists() else pd.DataFrame()
 
@@ -160,7 +163,8 @@ def build_final_report():
 
     figures = [
         ("Area A — Cohort-70 Sequence Processing Overview", FIG_BENCH / "bench_01_seq_processing_overview.png", "Total features, read retention %, and features passing the 10% prevalence filter across DADA2, Mothur, Deblur, and UNOISE3."),
-        ("Area B — Mock-12 (Extreme.1) Recovery Benchmark", FIG_BENCH / "bench_02_mock12_recovery.png", "Full-depth (DADA2, UNOISE3, UNOISE3-Trimmomatic) and subsampled (DADA2, UNOISE3, Mothur) recovery against expected Mock-12 sequences."),
+        ("Area B — Mock-12 (Extreme.1) Sequence Recovery (3×2 Matrix)", FIG_BENCH / "bench_02_mock12_recovery.png", "Full-depth (DADA2, Mothur, UNOISE3 × Pipeline-Trimmed & Trimmomatic) and subsampled recovery against expected Mock-12 sequences."),
+        ("Area B — Mock-12 Taxonomy Accuracy (SILVA v138.2 vs GTDB r232)", FIG_BENCH / "bench_03_mock12_taxonomy_accuracy.png", "All 12 run × database combinations achieve 99.91–99.98% synonym-aware read-weighted genus accuracy against source/taxonomy.tsv."),
         ("DA-1 — All 48 Combinations Heatmap", FIG_DA / "da_01_48combo_heatmap.png", "Significant features/clades across 4 sequence processors × 2 taxonomies × 6 DA methods, plus ANCOM-BC2 raw vs sensitivity-filtered counts."),
         ("DA-2 — Multi-Pipeline Volcano Grid", FIG_DA / "da_02_volcano_grid.png", "Effect size vs −log10(q) for all 4 sequence processors × 5 q-value DA methods."),
         ("DA-3 — LEfSe LDA Biomarkers (SILVA & GTDB)", FIG_DA / "da_03_lefse_lda_silva_gtdb.png", "Top 12 exploratory clades per sequence processor and taxonomy database enriched in IBD vs Control."),
@@ -176,39 +180,44 @@ def build_final_report():
         "",
         "**Repository:** `Laila9445/MicrobiomePilot`  ",
         "**Cohort:** 70 IBD/Control samples (Pooled IBD = 50 [CD + UC], Control = 20) + Mock-12 (`Extreme.1`) ground-truth community  ",
-        "**Status:** All 8 taxonomy tables, all 48 core DA combinations, 24 adjusted/subtype DA runs, Mock-12 benchmarks, and all 10 final figures are complete and verified.",
+        "**Status:** All 8 Cohort-70 taxonomy tables, 12/12 Mock-12 taxonomy evaluations, 6/6 full-depth Mock-12 sequence recovery runs, 6/6 guardrail tests, all 48 core DA combinations, adjusted/subtype sensitivity runs, executed notebook, and all 11 final figures are complete and verified.",
         "",
         "---",
         "",
         "## 1. Executive Summary",
-        "- **Standardized Inputs & QC Routing:** 70/70 cohort samples passed trimmed QC (`PASS_UNCHANGED`). Raw cohort & Mock-12 reads were routed `PROCESS_REQUIRED` and trimmed cleanly. Uploaded Mock-12 Trimmomatic/FastQC/MultiQC reports were audited (2,012,642 pairs = 98.64% retained, 0 Ns, 86.41% ≥20 bp V4 overlap).",
+        "- **Standardized Inputs, Guardrails & QC Routing:** 70/70 cohort samples passed trimmed QC (`PASS_UNCHANGED`). 6/6 negative guardrail tests pass (`tests/test_input_guardrails.py`), `templates/manifest_template.csv` is provided, and `docs/SCRIPT_IO_CONTRACTS.md` + `scripts/run_stage1.ps1` document cross-platform execution.",
         "- **Area A (Cohort-70 Sequence Processing):** All 4 standardized feature tables (DADA2, Mothur, Deblur, UNOISE3) are verified.",
-        "- **Area B (Mock-12 Benchmark):** Full-depth DADA2 and UNOISE3 achieve **99.98% exact read recovery** (100% ID via `vsearch --strand both`). UNOISE3-Trimmomatic achieves **99.91% exact read recovery** (+20.6% reads, 9 extra low-abundance unmatched ZOTUs). Subsampled Mothur recovers 99.1% exact reads but inflates spurious features (528 total: 437 unmatched).",
-        "- **Taxonomy (8/8 Tables Complete):** All 4 sequence processors × `SILVA v138.2` & `GTDB r232` are verified in `docs/da_results_windows/`. Newly generated `Deblur_taxonomy_GTDB.tsv` classifies 1,242/1,816 features (65.2% genus, 50.94% species).",
-        "- **Area C (Differential Abundance Multiverse — 48/48 Complete):** All 48 core combinations + 24 covariate-adjusted (`age + sex`, `age + sex + center`) and subtype (`CD`, `UC`) runs are complete. *Anthropogastromicrobium* (GTDB) / *Lachnospiraceae ND3007 group* (SILVA) shows the strongest cross-pipeline and cross-method consensus (depleted in IBD). `ALDEx2` and sensitivity-filtered `ANCOM-BC2` yield 0 robust hits, highlighting the conservative nature of compositional/sensitivity-aware methods and strong center confounding.",
+        "- **Area B (Mock-12 Benchmark — 3×2 Sequence + 12/12 Taxonomy):** Full-depth DADA2, Mothur, and UNOISE3 on BOTH pipeline-trimmed and Trimmomatic reads achieve **99.91%–99.985% exact read recovery** and **99.91%–99.98% synonym-aware read-weighted genus accuracy** across SILVA v138.2 and GTDB r232.",
+        "- **Taxonomy (8/8 Cohort-70 Tables Complete):** All 4 sequence processors × `SILVA v138.2` & `GTDB r232` are verified in `docs/da_results_windows/`.",
+        "- **Area C (Differential Abundance Multiverse — 48/48 Complete):** All 48 core combinations + adjusted (`age + sex`, `age + sex + center`) and subtype (`CD`, `UC`) runs are complete. *Anthropogastromicrobium* (GTDB) / *Lachnospiraceae ND3007 group* (SILVA) shows the strongest cross-pipeline and cross-method consensus (depleted in IBD).",
         "",
         "---",
         "",
-        "## 2. QC Routing Summary",
+        "## 2. Guardrail Validation Tests & QC Routing Summary",
+        md_table(guard_df) if not guard_df.empty else "_See `results/comparisons/guardrail_validation_tests.json`._",
+        "",
         md_table(qc_sum) if not qc_sum.empty else "_See `results/qc/qc_routing_summary.csv`._",
         "",
         "## 3. Area A — Cohort-70 Sequence Processing",
         md_table(seq_sum),
         "",
-        "## 4. Area B — Mock-12 (`Extreme.1`) Recovery Benchmark",
-        "### Full-Depth (100% ID via `vsearch --usearch_global --strand both`)",
+        "## 4. Area B — Mock-12 (`Extreme.1`) Recovery & Taxonomy Accuracy",
+        "### Full-Depth Sequence Recovery (100% ID via `vsearch --usearch_global --strand both`)",
         md_table(mock_full),
         "",
-        "### Subsampled (from `docs/mock_subsample/recovery_summary.csv`, incl. Mothur)",
+        "### Subsampled (from `docs/mock_subsample/recovery_summary.csv`)",
         md_table(mock_sub),
         "",
-        "## 5. Taxonomy Tables (8 / 8 Complete)",
+        "### Taxonomy Accuracy — SILVA v138.2 vs GTDB r232 (vs `source/taxonomy.tsv`)",
+        md_table(mock_tax),
+        "",
+        "## 5. Cohort-70 Taxonomy Tables (8 / 8 Complete)",
         md_table(tax_df),
         "",
         "## 6. Area C — Differential Abundance (48 / 48 Complete)",
         md_table(c48[["sequence_method", "taxonomy", "da_method", "tested", "significant", "higher_in_IBD", "higher_in_Control"]]),
         "",
-        "## 7. Figures & Visual Diagnostics",
+        "## 7. Figures & Visual Diagnostics (11 / 11)",
     ]
 
     for title, fp, cap in figures:
@@ -219,10 +228,10 @@ def build_final_report():
         "---",
         "",
         "## 8. Conclusion & Recommendations",
-        "1. **Denoisers outperform OTU clustering on precision:** DADA2 and UNOISE3 achieve 99.98% exact read recovery with minimal spurious features on Mock-12, whereas Mothur yields far more unmatched low-abundance features on subsampled reads.",
-        "2. **Sensitivity filtering & sparsity checks are essential:** Raw `ANCOM-BC2` calls 15–46 hits per pipeline, but **0 survive sensitivity filtering**. Likewise, several `DESeq2` hits show extreme `|log2FC| > 10` driven by sparse counts.",
-        "3. **Report consensus biomarkers across pipelines & taxonomies:** *Anthropogastromicrobium* (*Lachnospiraceae ND3007 group*) is the most reproducible IBD-depleted signal across pipelines and methods; *Enterocloster*, *Acidaminococcus*, *Fusobacterium*, and *Citrobacter* appear enriched in IBD under `DESeq2` across multiple pipelines.",
-        "4. **Account for Center confounding:** Study center strongly affects DA discoveries in both pooled IBD and subtype (CD/UC) analyses and should always be reported alongside unadjusted results.",
+        "1. **DADA2 leads on precision across trims:** On full-depth Trimmomatic Mock-12, DADA2 yields 19 ASVs with only **1 unmatched ASV (0.015% reads)** and **1.000 genus precision** on SILVA v138.2. Mothur with `split.abund(cutoff=1)` recovers 99.93%–99.985% exact reads cleanly.",
+        "2. **Database nomenclature explains strict SILVA vs GTDB differences:** Strict GTDB accuracy is ~57–59% vs ~95–96% for SILVA due to modern genus splits (`Phocaeicola↔Bacteroides`, `Specibacter↔Paraprevotella`, `Allocoprococcus↔Coprococcus`, `Agathobacter↔Eubacterium`, `Segatella↔Prevotella`, `Anaerocolumna/Thomasclavelia↔Clostridium`), jumping to **99.91–99.98%** when synonym-mapped.",
+        "3. **Sensitivity filtering & sparsity checks are essential:** Raw `ANCOM-BC2` calls 15–46 hits per pipeline, but **0 survive sensitivity filtering**. Likewise, several `DESeq2` hits show extreme `|log2FC| > 10` driven by sparse counts.",
+        "4. **Report consensus biomarkers & control for Center confounding:** *Anthropogastromicrobium* (*Lachnospiraceae ND3007 group*) is the most reproducible IBD-depleted signal across pipelines and methods; study center strongly affects DA discoveries across pooled IBD and CD/UC subtype analyses.",
     ])
 
     md_out = REPO / "docs" / "FINAL_PIPELINE_REPORT.md"

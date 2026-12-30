@@ -41,7 +41,7 @@ Contrast: **Pooled IBD (n = 50) vs Control (n = 20)**, 10% prevalence filter, pl
 | DADA2 | 0 | 23 | 25 | 1 | 1 | 6 |
 | Deblur | 2 | 13 | 25 | 3 | 4 | 4 |
 | Mothur | 8 | 22 | 19 | 5 | 2 | 6 |
-| UNOISE3 | 20 | 50 | 38 | 0 | 0 | 15 |
+| UNOISE3 | 20 | 50 | 38 | 16 | 0 | 15 |
 
 ## 4. Generated Differential Abundance Figures (`results/figures/da/`)
 1. `da_01_48combo_heatmap.png` — 48-combination significant feature heatmap + ANCOM-BC2 sensitivity panel

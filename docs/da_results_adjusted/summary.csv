@@ -88,6 +88,8 @@ IBD_adjusted_center,Mothur,DESeq2,359,0
 IBD_adjusted_center,Mothur,LinDA,359,0
 IBD_adjusted_center,Mothur,MaAsLin2,359,0
 IBD_adjusted_center,UNOISE3,ALDEx2,599,0
+IBD_adjusted_center,UNOISE3,ANCOM-BC2,425,2
+IBD_adjusted_center,UNOISE3,ANCOM-BC2 (no sensitivity filter),425,14
 IBD_adjusted_center,UNOISE3,DESeq2,599,0
 IBD_adjusted_center,UNOISE3,LinDA,599,0
 IBD_adjusted_center,UNOISE3,MaAsLin2,599,0
