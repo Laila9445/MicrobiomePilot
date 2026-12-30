@@ -1,0 +1,87 @@
+Linux version
+
+Using ReadLine,Boost,HDF5,GSL
+mothur v.1.48.5
+Last updated: 1/13/26
+by
+Patrick D. Schloss
+
+Department of Microbiology & Immunology
+
+University of Michigan
+http://www.mothur.org
+
+When using, please cite:
+Schloss, P.D., et al., Introducing mothur: Open-source, platform-independent, community-supported software for describing and comparing microbial communities. Appl Environ Microbiol, 2009. 75(23):7537-41.
+
+Distributed under the GNU General Public License
+
+Type 'help()' for information on the commands that are available
+
+For questions and analysis support, please visit our forum at https://forum.mothur.org
+
+Type 'quit()' to exit program
+
+[NOTE]: Setting random seed to 19760620.
+
+Batch Mode
+
+
+
+mothur > set.dir(input=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work, output=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work)
+Mothur's directories:
+outputDir=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/
+inputdir=
+	/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/
+
+
+mothur > cluster(fasta=run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.fasta, count=run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.count_table, method=dgc, cutoff=0.03, vsearch=/home/antigravity/mamba/envs/mm/bin/vsearch)
+
+Using 4 processors.
+
+0.03
+It took 0 seconds to cluster
+
+Output File Names: 
+/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.list
+
+
+mothur > make.shared(list=current, count=current, label=0.03)
+Using /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.count_table as input file for the count parameter.
+Using /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.list as input file for the list parameter.
+0.03
+
+Output File Names:
+/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.shared
+
+
+mothur > get.oturep(fasta=current, count=current, list=current, label=0.03, method=abundance)
+[WARNING]: label is not a valid parameter, ignoring.
+The valid parameters are: list, fasta, phylip, name, count, group, column, groups, cutoff, precision, weighted, sorted, method, rename, seed, inputdir, and outputdir.
+Using /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.count_table as input file for the count parameter.
+Using /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.fasta as input file for the fasta parameter.
+Using /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.list as input file for the list parameter.
+You did not provide a label, using 0.03.
+0.03	35
+
+Output File Names: 
+/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.0.03.rep.count_table
+/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/run.trim.contigs.good.unique.abund.precluster.denovo.vsearch.dgc.0.03.rep.fasta
+
+
+mothur > quit()
+
+
+It took 0 seconds to run 5 commands from /home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/mothur_cluster.txt batch file.
+
+Logfile : mothur.1798603468.logfile
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Detected 1 [WARNING] messages, please review.
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<^>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

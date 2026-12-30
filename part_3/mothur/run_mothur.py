@@ -98,11 +98,17 @@ def transpose_shared(shared_path: Path, out_tsv: Path, sample_order: list[str] |
 
 
 def decompress_if_needed(src: Path, dst: Path) -> Path:
-    if src.suffix == ".gz":
-        with gzip.open(src, "rb") as fi, open(dst, "wb") as fo:
-            shutil.copyfileobj(fi, fo)
-        return dst
-    return src
+    opener = gzip.open if src.suffix == ".gz" else open
+    with opener(src, "rt", encoding="utf-8", errors="replace") as fi, open(dst, "w", encoding="utf-8") as fo:
+        for i, line in enumerate(fi):
+            if i % 4 == 0 and line.startswith("@"):
+                tok = line[1:].strip().split()[0]
+                if tok.endswith((".1", ".2", "/1", "/2")):
+                    tok = tok[:-2]
+                fo.write(f"@{tok}\n")
+            else:
+                fo.write(line)
+    return dst
 
 
 def run_fresh_mothur(manifest_csv: Path, out_dir: Path, mothur_exe: str,

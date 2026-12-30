@@ -28,9 +28,9 @@ Batch Mode
 
 
 
-mothur > set.dir(input=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work, output=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work)
+mothur > set.dir(input=/tmp/mothur_test, output=/tmp/mothur_test)
 Mothur's directories:
-outputDir=/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/
+outputDir=/tmp/mothur_test/
 inputdir=
-	/home/antigravity/MicrobiomePilot/results/mock_12/mothur/work/
+	/tmp/mothur_test/
 

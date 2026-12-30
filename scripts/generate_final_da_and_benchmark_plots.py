@@ -557,6 +557,7 @@ def compute_mock_full_depth() -> pd.DataFrame:
     rows = []
     runs = [
         ("DADA2 (Full-Depth)", REPO / "results/mock_12/dada2/representative_sequences.fasta", REPO / "results/mock_12/dada2/dada2_mock12_counts.tsv"),
+        ("Mothur (Full-Depth)", REPO / "results/mock_12/mothur/mothur_rep_clean.fasta", REPO / "results/mock_12/mothur/mothur_counts.tsv"),
         ("UNOISE3 (Full-Depth)", REPO / "results/mock_12/unoise3/zotus_clean_headers.fasta", REPO / "results/mock_12/unoise3/unoise3_mock12_counts.tsv"),
         ("UNOISE3 (Trimmomatic)", REPO / "results/mock_12/unoise3_trimmomatic/zotus_clean_headers.fasta", REPO / "results/mock_12/unoise3_trimmomatic/unoise3_trimmomatic_counts.tsv"),
     ]
@@ -604,7 +605,7 @@ def plot_mock_recovery():
     full_df = compute_mock_full_depth()
     sub_df = pd.read_csv(MOCK_SUB)
 
-    fig, axes = plt.subplots(1, 3, figsize=(16.5, 5.2))
+    fig, axes = plt.subplots(1, 3, figsize=(17.0, 5.4))
 
     # Panel 1: Full-depth stacked features
     ax = axes[0]
@@ -612,16 +613,22 @@ def plot_mock_recovery():
     ax.bar(x, full_df["exact"], label="Exact (100% ID)", color="#27AE60")
     ax.bar(x, full_df["near_97"], bottom=full_df["exact"], label="Near (97–99.9%)", color="#F39C12")
     ax.bar(x, full_df["unmatched"], bottom=full_df["exact"] + full_df["near_97"], label="Unmatched (<97%)", color="#C0392B")
+    use_log = full_df["features"].max() > 100
+    if use_log:
+        ax.set_yscale("log")
+        ax.set_ylim(1, max(full_df["features"].max() * 3.0, 1500))
+    else:
+        ax.set_ylim(0, full_df["features"].max() * 1.28)
     for i, r in full_df.iterrows():
-        ax.text(i, r["features"] + 0.8, f"{int(r['features'])}\n({r['pct_reads_exact']:.2f}% reads)", ha="center", va="bottom", fontsize=8.3, fontweight="bold")
+        y_pos = r["features"] * 1.18 if use_log else r["features"] + 0.8
+        ax.text(i, y_pos, f"{int(r['features'])}\n({r['pct_reads_exact']:.2f}%)", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
     ax.set_xticks(x)
-    ax.set_xticklabels(full_df["run"], rotation=12, ha="right", fontsize=9)
-    ax.set_ylabel("Recovered Features")
-    ax.set_title("Full-Depth Mock-12 Features", fontweight="bold")
-    ax.set_ylim(0, full_df["features"].max() * 1.28)
-    ax.legend(fontsize=8, frameon=True)
+    ax.set_xticklabels(full_df["run"], rotation=16, ha="right", fontsize=8.8)
+    ax.set_ylabel("Recovered Features" + (" (log scale)" if use_log else ""))
+    ax.set_title("Full-Depth QC Mock-12 Features", fontweight="bold")
+    ax.legend(fontsize=8, frameon=True, loc="upper left")
 
-    # Panel 2: Subsampled mock-12 (log scale features to show Mothur's 528 vs DADA2's 12)
+    # Panel 2: Subsampled mock-12 (log scale features)
     ax = axes[1]
     x2 = np.arange(len(sub_df))
     ax.bar(x2, sub_df["exact"], label="Exact (100% ID)", color="#27AE60")
@@ -633,18 +640,21 @@ def plot_mock_recovery():
     ax.set_xticks(x2)
     ax.set_xticklabels(sub_df["method"], fontsize=9.5, fontweight="bold")
     ax.set_ylabel("Recovered Features (log scale)")
-    ax.set_title("Subsampled Mock-12 (incl. Mothur)", fontweight="bold")
+    ax.set_title("Subsampled Mock-12", fontweight="bold")
     ax.set_ylim(1, 1500)
 
     # Panel 3: Exact read recovery (%)
     ax = axes[2]
     all_labels = list(full_df["run"]) + [f"{m} (sub)" for m in sub_df["method"]]
     all_pct = list(full_df["pct_reads_exact"]) + list(sub_df["pct_reads_exact"])
-    cols = ["#1F618D", "#7D3C98", "#A569BD", "#27AE60", "#2ECC71", "#F39C12"][:len(all_labels)]
+    pal = ["#1F618D", "#117A65", "#7D3C98", "#A569BD", "#27AE60", "#2ECC71", "#F39C12", "#E67E22"]
+    cols = pal[:len(all_labels)]
     b = ax.barh(all_labels[::-1], all_pct[::-1], color=cols[::-1], edgecolor="white")
+    min_pct = min(all_pct) if all_pct else 98.0
+    x_lo = max(0.0, min(98.0, np.floor(min_pct - 1.0)))
+    ax.set_xlim(x_lo, 100.2)
     for bar in b:
-        ax.text(bar.get_width() - 0.15, bar.get_y() + bar.get_height() / 2, f"{bar.get_width():.2f}%", ha="right", va="center", color="white", fontsize=8.5, fontweight="bold")
-    ax.set_xlim(98.0, 100.1)
+        ax.text(bar.get_width() - (100.2 - x_lo) * 0.02, bar.get_y() + bar.get_height() / 2, f"{bar.get_width():.2f}%", ha="right", va="center", color="white", fontsize=8.2, fontweight="bold")
     ax.set_xlabel("Reads Matching Expected Mock-12 (100% ID, %)")
     ax.set_title("Exact Read Recovery (%)", fontweight="bold")
 

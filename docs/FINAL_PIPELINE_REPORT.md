@@ -37,6 +37,7 @@
 | run | features | exact | near_97 | unmatched | total_reads | pct_reads_exact | pct_reads_near_97 | pct_reads_unmatched |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DADA2 (Full-Depth) | 28 | 23 | 1 | 4 | 1307474 | 99.98 | 0.00 | 0.02 |
+| Mothur (Full-Depth) | 35 | 21 | 2 | 12 | 1203274 | 99.98 | 0 | 0.01 |
 | UNOISE3 (Full-Depth) | 27 | 21 | 1 | 5 | 1319701 | 99.98 | 0.00 | 0.02 |
 | UNOISE3 (Trimmomatic) | 36 | 21 | 1 | 14 | 1591137 | 99.91 | 0.00 | 0.09 |
 

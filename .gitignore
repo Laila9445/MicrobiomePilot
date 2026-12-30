@@ -75,3 +75,4 @@ MicrobiomePilot_Member4_UNOISE3.zip
 /results/standardized_inputs/*_counts.*
 quality control/trimmed_fastq/Extreme.1/
 **/__pycache__/
+results/mock_12/mothur/work/

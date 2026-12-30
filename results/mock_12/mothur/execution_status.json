@@ -1,0 +1,10 @@
+{
+  "method": "Mothur",
+  "status": "SUCCESS",
+  "mode": "FRESH_EXECUTION_SPLIT_ABUND_1",
+  "notes": "Normalized SRA .1/.2 headers; make.contigs -> screen.seqs (1,247,496) -> unique.seqs (57,436) -> split.abund(cutoff=1) -> pre.cluster(diffs=2) -> chimera.vsearch (732 checked, 5 chimeras removed) -> cluster(dgc, 0.03)",
+  "samples": 1,
+  "otus": 35,
+  "rep_sequences": 35,
+  "total_counts": 1203274
+}
