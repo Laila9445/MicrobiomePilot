@@ -1,12 +1,14 @@
 {
   "agent_name": "MicroBioPilot-16S Agent",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "scope": "16S rRNA amplicon analysis only",
   "inspiration": "MicroBioAgent (Li et al., 2026, HKBU — bioRxiv 10.64898/2026.11.17.767465v1)",
   "environment": {
     "primary_python": "python3 (Python 3.11+)",
-    "r_runtime": "Rscript (R 4.3+)",
+    "r_runtime": "Rscript (R 4.3+ / D:\\R-4.5.2\\bin\\Rscript.exe)",
     "windows_native_launcher": "scripts/run_stage1.ps1",
-    "privacy_policy": "All FASTQ reads and participant metadata stay strictly local; never uploaded to external LLMs."
+    "llm_backend": "Hybrid (Gemini API free tier via GEMINI_API_KEY -> OpenAI/Ollama -> Deterministic offline fallback)",
+    "privacy_policy": "All FASTQ reads and participant metadata stay strictly local; only compact (<1 KB) aggregate profiles and observations may reach an LLM."
   },
   "skills": [
     {
@@ -16,8 +18,9 @@
       "script": "tests/test_input_guardrails.py",
       "status": "READY",
       "runtime_est_s": 2,
+      "cached_artifacts": ["results/comparisons/guardrail_validation_tests.json"],
       "compatibility": { "cohort_70": true, "pilot_24": true, "mock_12": true },
-      "auto_checks": ["duplicate_sample_ids", "repeated_subject_ids", "missing_fastq", "metadata_mismatch", "mock_disease_da_block"]
+      "auto_checks": ["duplicate_sample_ids", "repeated_subject_ids", "mixed_body_sites", "missing_fastq", "metadata_mismatch", "mock_disease_da_block"]
     },
     {
       "id": "qc_routing",
@@ -26,6 +29,7 @@
       "script": "workflow/qc_manager.py",
       "status": "READY",
       "runtime_est_s": 15,
+      "cached_artifacts": ["results/qc/qc_routing_summary.csv"],
       "statuses": ["PASS_UNCHANGED", "PROCESS_REQUIRED", "FAIL_QC", "REVIEW_REQUIRED"],
       "auto_checks": ["pair_sync_strip_sra_suffix", "read_length_distribution", "n_base_count", "v4_overlap_ge20bp"]
     },
@@ -36,6 +40,7 @@
       "script": "part_3/dada2/run_dada2.R",
       "status": "READY",
       "runtime_est_s": 240,
+      "cached_artifacts": ["results/standardized_inputs/cohort_70_sequence_processing_summary.csv"],
       "input_constraint": "paired-end trimmed FASTQ",
       "supports_checkpoints": true
     },
@@ -46,7 +51,17 @@
       "script": "part_3/mothur/run_mothur.py",
       "status": "READY",
       "runtime_est_s": 180,
+      "cached_artifacts": ["results/standardized_inputs/cohort_70_sequence_processing_summary.csv"],
       "auto_fixes": ["strip_sra_dot1_dot2_at_header", "normalize_trimmomatic_plus_header", "split_abund_cutoff_1_for_deep_single_sample"]
+    },
+    {
+      "id": "unoise3",
+      "stage": 3,
+      "title": "UNOISE3 ZOTU Denoising (vsearch)",
+      "script": "part_4/unoise3/run_unoise3.py",
+      "status": "READY",
+      "runtime_est_s": 145,
+      "cached_artifacts": ["results/standardized_inputs/cohort_70_sequence_processing_summary.csv"]
     },
     {
       "id": "deblur",
@@ -55,15 +70,8 @@
       "script": "workflow/sequence_processing.py",
       "status": "NOT_SUPPORTED_FRESH",
       "cohort_70_cached": "EXISTING_VALID",
-      "note": "Legacy Python 3.8 CLI isolated from R 4.3 / Python 3.11 environment."
-    },
-    {
-      "id": "unoise3",
-      "stage": 3,
-      "title": "UNOISE3 ZOTU Denoising (vsearch)",
-      "script": "part_4/unoise3/run_unoise3.py",
-      "status": "READY",
-      "runtime_est_s": 145
+      "cached_artifacts": ["outputs_deblur_full/deblur/cohort_70/forward/runs/cohort_70_forward_full_cohort_20261212T193717898356Z/deblur_output/feature_table.tsv"],
+      "note": "Legacy Python 3.8 CLI isolated from R 4.5 / Python 3.11 Windows environment."
     },
     {
       "id": "silva_taxonomy",
@@ -72,6 +80,7 @@
       "script": "part_3/silva/run_silva.R",
       "status": "READY",
       "runtime_est_s": 120,
+      "cached_artifacts": ["results/comparisons/mock12_taxonomy_accuracy.csv"],
       "supports_batching": true
     },
     {
@@ -80,7 +89,8 @@
       "title": "GTDB r232 BLAST+ Taxonomy",
       "script": "part_4/gtdb/classify_gtdb.py",
       "status": "READY",
-      "runtime_est_s": 45
+      "runtime_est_s": 45,
+      "cached_artifacts": ["results/comparisons/mock12_taxonomy_accuracy.csv"]
     },
     {
       "id": "mock_calibration",
@@ -89,7 +99,18 @@
       "script": "scripts/score_mock12_taxonomy_accuracy.py",
       "status": "READY",
       "runtime_est_s": 12,
+      "cached_artifacts": ["results/comparisons/mock12_full_depth_recovery.csv", "results/comparisons/mock12_taxonomy_accuracy.csv"],
       "constraint": "NO disease-group differential abundance allowed on Mock-12"
+    },
+    {
+      "id": "community_confounding",
+      "stage": 5,
+      "title": "CLR-PCA & PERMANOVA Confounding Audit",
+      "script": "scripts/generate_comprehensive_benchmark_plots.py",
+      "status": "READY",
+      "runtime_est_s": 20,
+      "cached_artifacts": ["results/comparisons/cohort70_permanova_pca_summary.csv"],
+      "closed_loop_trigger": "If Center_R2 / Subtype_R2 > 1.2 -> automatically inject age+sex+center adjustment into pending da_multiverse"
     },
     {
       "id": "da_multiverse",
@@ -97,6 +118,8 @@
       "title": "Differential Abundance Multiverse (48 Combos)",
       "script": "workflow/differential_abundance.py",
       "status": "READY",
+      "runtime_est_s": 300,
+      "cached_artifacts": ["docs/da_results_windows/combinations_48_summary.csv", "docs/da_results_adjusted/summary.csv"],
       "methods": ["ALDEx2", "ANCOM-BC2", "DESeq2", "LinDA", "MaAsLin2", "LEfSe"],
       "critic_checks": ["ancombc2_sensitivity_filter", "deseq2_extreme_fc_gt10", "center_confounding_shift"]
     },
@@ -106,15 +129,17 @@
       "title": "Synthesis Benchmarks & 17 Figures",
       "script": "scripts/generate_comprehensive_benchmark_plots.py",
       "status": "READY",
-      "runtime_est_s": 25
+      "runtime_est_s": 25,
+      "cached_artifacts": ["results/figures/benchmark/bench_09_master_benchmark_scorecard.png"]
     },
     {
       "id": "report_builder",
       "stage": 8,
       "title": "Final MD / HTML / PDF Report Builder",
-      "script": "scripts/build_final_pdf_report.py",
+      "script": "scripts/build_ppt_companion_pdf.py",
       "status": "READY",
-      "runtime_est_s": 15
+      "runtime_est_s": 15,
+      "cached_artifacts": ["docs/MicrobiomePilot_Full_Project_Report.pdf", "docs/FINAL_PIPELINE_REPORT.pdf"]
     }
   ]
 }

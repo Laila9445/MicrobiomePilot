@@ -78,3 +78,8 @@ quality control/trimmed_fastq/Extreme.1/
 results/mock_12/mothur/work/
 results/mock_12/mothur_trimmomatic/work/
 results/mock_12/dada2_trimmomatic/*.rds
+
+# Stage 3 Agent secrets, runtime checkpoints & execution logs
+.env
+results/.agent_state/
+results/logs/agent/
